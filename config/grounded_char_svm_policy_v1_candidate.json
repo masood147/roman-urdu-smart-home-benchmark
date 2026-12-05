@@ -1,0 +1,106 @@
+{
+  "candidate_id": "grounded-char-svm-policy-v1",
+  "status": "frozen_post_hoc_candidate_no_independent_confirmation",
+  "frozen_date": "2026-11-27",
+  "data_scope": {
+    "development_file": "data/v1_2/frozen/synthetic_v1_2_freeze_1/development_commands.csv",
+    "development_sha256": "02629b1b52679f76c0b404afc69131cbac9ab0f81bd40708b1685ad84a3a9d05",
+    "training_split": "train",
+    "included_variations": [
+      "canonical",
+      "compact_spelling",
+      "polite",
+      "urdu_lexical",
+      "english_dominant",
+      "reordered",
+      "courteous_suffix",
+      "conversational_request",
+      "modal_question",
+      "discourse_marker",
+      "spoken_emphasis"
+    ],
+    "excluded_variation": "split_specific_colloquial_paraphrase",
+    "training_commands": 3850,
+    "training_semantic_groups": 350,
+    "protected_test_read": false
+  },
+  "linguistic_models": {
+    "targets": [
+      "device_type",
+      "location",
+      "action",
+      "parameter_value",
+      "validity"
+    ],
+    "artifacts": {
+      "device_type": {
+        "path": "results/phase2/validation_robustness_v1_grounded_char_svm/device_type.joblib",
+        "sha256": "445f66d94e0ad080218d701d23521e30de08b6a5e383d61106a6e9dc7effc728",
+        "bytes": 501200
+      },
+      "location": {
+        "path": "results/phase2/validation_robustness_v1_grounded_char_svm/location.joblib",
+        "sha256": "042013196c75fa52831466291de2af52a8929f3817143d6e8a8f9e62828f39ed",
+        "bytes": 501120
+      },
+      "action": {
+        "path": "results/phase2/validation_robustness_v1_grounded_char_svm/action.joblib",
+        "sha256": "6a5e092bc2098b285a5d0614381739cc242690a81a6c9f69190935de11839f57",
+        "bytes": 764712
+      },
+      "parameter_value": {
+        "path": "results/phase2/validation_robustness_v1_grounded_char_svm/parameter_value.joblib",
+        "sha256": "a63903486b126c824ec8cf5f985fe9e006348a0820a65f4d11464701095eb3be",
+        "bytes": 1441288
+      },
+      "validity": {
+        "path": "results/phase2/validation_robustness_v1_grounded_char_svm/validity.joblib",
+        "sha256": "2c96b9a466b40214e833516001809844531e1616123a14b25ce60d50d7f09cb2",
+        "bytes": 313048
+      }
+    },
+    "feature_extractor": {
+      "type": "TfidfVectorizer",
+      "analyzer": "char",
+      "ngram_range": [
+        3,
+        5
+      ],
+      "lowercase": true,
+      "min_df": 2
+    },
+    "classifier": {
+      "type": "LinearSVC",
+      "class_weight": "balanced",
+      "random_state": 2026
+    }
+  },
+  "decision_policy": {
+    "path": "config/virtual_home_v1_0_candidate.json",
+    "sha256": "5c9c65b9e1ab7af1f774d7e8a39c74804313796ff02d629023b5c2f65be6b574",
+    "rule_order": [
+      "preserve predicted ambiguous or malformed",
+      "require complete device/location/action",
+      "inventory device-location check",
+      "device capability check",
+      "parameter allowed-value check",
+      "otherwise valid"
+    ],
+    "parameter_normalization": "trim + casefold; parse signed integer when possible"
+  },
+  "output_schema": {
+    "device_type": "canonical label",
+    "location": "canonical label",
+    "action": "canonical label",
+    "parameter_value": "canonical value or empty",
+    "validity": "valid|ambiguous|unavailable_device|unsupported_action|invalid_parameter|malformed"
+  },
+  "evaluation_metric": "exact device_type, location, action, normalized parameter_value, and final validity",
+  "guardrails": [
+    "This candidate was composed after validation outcomes and is not confirmatory.",
+    "No remaining held-out test data may be consumed to validate or tune this candidate.",
+    "Any future evaluation must freeze its dataset and protocol before inference.",
+    "Claims remain limited to controlled researcher-authored synthetic Roman Urdu commands.",
+    "Any architecture, preprocessing, model, or policy change creates a new candidate version."
+  ]
+}

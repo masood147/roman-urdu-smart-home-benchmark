@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0-draft",
+  "status": "pre_collection_not_approved",
+  "columns": [
+    "response_id",
+    "participant_id",
+    "scenario_id",
+    "command_text",
+    "consent_confirmed",
+    "submission_batch"
+  ],
+  "controlled_values": {
+    "consent_confirmed": ["yes"]
+  },
+  "rules": {
+    "participant_id_pattern": "^p_[0-9]{4}$",
+    "response_id_pattern": "^resp_[0-9]{6}$",
+    "direct_identifiers_allowed": false,
+    "gold_labels_allowed": false,
+    "model_predictions_allowed": false
+  }
+}

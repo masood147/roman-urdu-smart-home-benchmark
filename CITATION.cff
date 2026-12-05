@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or code, please cite the associated manuscript and this repository."
+title: "Roman Urdu Smart-Home Benchmark"
+type: software
+authors:
+  - family-names: "Masood"
+    given-names: "Muhammad"
+  - family-names: "Ali"
+    given-names: "Hafiz Wasif"
+  - family-names: "Bin Hyderi"
+    given-names: "Hassan Ahmad"
+version: "1.2"
+date-released: "2026-12-01"
+repository-code: "https://github.com/masood147/roman-urdu-smart-home-benchmark"
+abstract: >-
+  A reproducibility artifact for safety-aware Roman Urdu-English smart-home
+  command understanding. It includes an author-developed controlled synthetic
+  benchmark containing 6,000 commands in 500 semantic groups and 12 balanced
+  variation families, evaluation code, configurations, and aggregate results.
+  The synthetic benchmark does not represent naturally occurring user-language
+  frequencies. Row-level participant-authored text is not included.
+keywords:
+  - Roman Urdu
+  - code-mixed language
+  - smart home
+  - natural language understanding
+  - safety evaluation

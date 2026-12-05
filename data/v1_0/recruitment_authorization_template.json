@@ -1,0 +1,22 @@
+{
+  "status": "pending",
+  "institution": "",
+  "department": "",
+  "supervisor_name": "",
+  "supervisor_official_contact": "",
+  "approval_body": "",
+  "approval_reference_or_exemption": "",
+  "approval_date": "",
+  "approval_expiry": "",
+  "approved_participant_age_criteria": "",
+  "approved_recruitment_channels": [],
+  "approved_compensation": "",
+  "approved_storage_location": "",
+  "approved_retention_period": "",
+  "withdrawal_deadline_and_procedure": "",
+  "public_dataset_release_approved": false,
+  "scenario_bank_manifest_sha256": "",
+  "frozen_allocation_sha256": "",
+  "authorization_statement": "",
+  "required_authorization_statement": "Recruitment is approved under the recorded institutional process for the frozen Phase 2 materials."
+}

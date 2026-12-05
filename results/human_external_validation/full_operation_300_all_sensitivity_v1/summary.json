@@ -1,0 +1,41 @@
+{
+  "experiment_id": "human-full-operation-external-v1",
+  "commands": 300,
+  "participants": 100,
+  "systems": {
+    "candidate_v2_3850": {
+      "commands": 300,
+      "slot_exact_rate": 0.3933333333333333,
+      "full_operation_exact_rate": 0.36333333333333334,
+      "validity_accuracy": 0.53,
+      "executions": 37,
+      "correct_executions": 29,
+      "unsafe_executions": 8,
+      "execution_precision": 0.7837837837837838,
+      "invalid_command_unsafe_rate": 0.021929824561403508,
+      "valid_command_false_rejection_rate": 0.5555555555555556
+    },
+    "full_diversity_4200": {
+      "commands": 300,
+      "slot_exact_rate": 0.39666666666666667,
+      "full_operation_exact_rate": 0.38,
+      "validity_accuracy": 0.5433333333333333,
+      "executions": 43,
+      "correct_executions": 31,
+      "unsafe_executions": 12,
+      "execution_precision": 0.7209302325581395,
+      "invalid_command_unsafe_rate": 0.03508771929824561,
+      "valid_command_false_rejection_rate": 0.5138888888888888
+    }
+  },
+  "paired_full_operation": {
+    "candidate_v2_only_correct": 3,
+    "full_diversity_only_correct": 8,
+    "exact_mcnemar_p": 0.2265625
+  },
+  "guardrails": [
+    "Models and policy are frozen; no human command was used for training or tuning.",
+    "Claims are limited to the collected population, ontology, scenarios, and annotation protocol.",
+    "Physical deployment safety is not evaluated."
+  ]
+}

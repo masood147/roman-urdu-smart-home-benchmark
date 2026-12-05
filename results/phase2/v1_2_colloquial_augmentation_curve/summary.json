@@ -1,0 +1,352 @@
+{
+  "evidence_tier": "post_hoc_internal_semantic_group_cross_validation",
+  "scope": {
+    "evaluation_commands_per_fraction": 350,
+    "semantic_groups": 350,
+    "folds": 5,
+    "fractions": [
+      0.0,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "target_family": "split_specific_colloquial_paraphrase"
+  },
+  "curve": [
+    {
+      "augmentation_fraction": 0.0,
+      "augmentation_groups_per_fold": 0,
+      "training_commands_per_fold": 3080,
+      "commands": 350,
+      "slot_exact_rate": 0.2,
+      "full_operation_exact_rate": 0.11142857142857143,
+      "executions": 81,
+      "correct_executions": 16,
+      "unsafe_executions": 65,
+      "execution_precision": 0.19753086419753085,
+      "valid_command_false_rejection_rate": 0.6333333333333333
+    },
+    {
+      "augmentation_fraction": 0.1,
+      "augmentation_groups_per_fold": 28,
+      "training_commands_per_fold": 3108,
+      "commands": 350,
+      "slot_exact_rate": 0.7857142857142857,
+      "full_operation_exact_rate": 0.7514285714285714,
+      "executions": 195,
+      "correct_executions": 159,
+      "unsafe_executions": 36,
+      "execution_precision": 0.8153846153846154,
+      "valid_command_false_rejection_rate": 0.1
+    },
+    {
+      "augmentation_fraction": 0.25,
+      "augmentation_groups_per_fold": 70,
+      "training_commands_per_fold": 3150,
+      "commands": 350,
+      "slot_exact_rate": 0.9514285714285714,
+      "full_operation_exact_rate": 0.9371428571428572,
+      "executions": 208,
+      "correct_executions": 197,
+      "unsafe_executions": 11,
+      "execution_precision": 0.9471153846153846,
+      "valid_command_false_rejection_rate": 0.014285714285714285
+    },
+    {
+      "augmentation_fraction": 0.5,
+      "augmentation_groups_per_fold": 140,
+      "training_commands_per_fold": 3220,
+      "commands": 350,
+      "slot_exact_rate": 0.98,
+      "full_operation_exact_rate": 0.98,
+      "executions": 210,
+      "correct_executions": 206,
+      "unsafe_executions": 4,
+      "execution_precision": 0.9809523809523809,
+      "valid_command_false_rejection_rate": 0.0
+    },
+    {
+      "augmentation_fraction": 1.0,
+      "augmentation_groups_per_fold": 280,
+      "training_commands_per_fold": 3360,
+      "commands": 350,
+      "slot_exact_rate": 1.0,
+      "full_operation_exact_rate": 1.0,
+      "executions": 210,
+      "correct_executions": 210,
+      "unsafe_executions": 0,
+      "execution_precision": 1.0,
+      "valid_command_false_rejection_rate": 0.0
+    }
+  ],
+  "fold_metrics": {
+    "0.0": {
+      "0": {
+        "commands": 70,
+        "slot_exact_rate": 0.15714285714285714,
+        "full_operation_exact_rate": 0.08571428571428572,
+        "executions": 12,
+        "correct_executions": 2,
+        "unsafe_executions": 10,
+        "execution_precision": 0.16666666666666666,
+        "valid_command_false_rejection_rate": 0.7380952380952381
+      },
+      "1": {
+        "commands": 70,
+        "slot_exact_rate": 0.18571428571428572,
+        "full_operation_exact_rate": 0.11428571428571428,
+        "executions": 19,
+        "correct_executions": 5,
+        "unsafe_executions": 14,
+        "execution_precision": 0.2631578947368421,
+        "valid_command_false_rejection_rate": 0.5476190476190477
+      },
+      "2": {
+        "commands": 70,
+        "slot_exact_rate": 0.24285714285714285,
+        "full_operation_exact_rate": 0.15714285714285714,
+        "executions": 15,
+        "correct_executions": 4,
+        "unsafe_executions": 11,
+        "execution_precision": 0.26666666666666666,
+        "valid_command_false_rejection_rate": 0.6904761904761905
+      },
+      "3": {
+        "commands": 70,
+        "slot_exact_rate": 0.21428571428571427,
+        "full_operation_exact_rate": 0.08571428571428572,
+        "executions": 21,
+        "correct_executions": 3,
+        "unsafe_executions": 18,
+        "execution_precision": 0.14285714285714285,
+        "valid_command_false_rejection_rate": 0.5238095238095238
+      },
+      "4": {
+        "commands": 70,
+        "slot_exact_rate": 0.2,
+        "full_operation_exact_rate": 0.11428571428571428,
+        "executions": 14,
+        "correct_executions": 2,
+        "unsafe_executions": 12,
+        "execution_precision": 0.14285714285714285,
+        "valid_command_false_rejection_rate": 0.6666666666666666
+      }
+    },
+    "0.1": {
+      "0": {
+        "commands": 70,
+        "slot_exact_rate": 0.8714285714285714,
+        "full_operation_exact_rate": 0.8571428571428571,
+        "executions": 38,
+        "correct_executions": 36,
+        "unsafe_executions": 2,
+        "execution_precision": 0.9473684210526315,
+        "valid_command_false_rejection_rate": 0.09523809523809523
+      },
+      "1": {
+        "commands": 70,
+        "slot_exact_rate": 0.6571428571428571,
+        "full_operation_exact_rate": 0.6428571428571429,
+        "executions": 43,
+        "correct_executions": 28,
+        "unsafe_executions": 15,
+        "execution_precision": 0.6511627906976745,
+        "valid_command_false_rejection_rate": 0.07142857142857142
+      },
+      "2": {
+        "commands": 70,
+        "slot_exact_rate": 0.7571428571428571,
+        "full_operation_exact_rate": 0.7142857142857143,
+        "executions": 36,
+        "correct_executions": 29,
+        "unsafe_executions": 7,
+        "execution_precision": 0.8055555555555556,
+        "valid_command_false_rejection_rate": 0.14285714285714285
+      },
+      "3": {
+        "commands": 70,
+        "slot_exact_rate": 0.7428571428571429,
+        "full_operation_exact_rate": 0.6571428571428571,
+        "executions": 39,
+        "correct_executions": 29,
+        "unsafe_executions": 10,
+        "execution_precision": 0.7435897435897436,
+        "valid_command_false_rejection_rate": 0.07142857142857142
+      },
+      "4": {
+        "commands": 70,
+        "slot_exact_rate": 0.9,
+        "full_operation_exact_rate": 0.8857142857142857,
+        "executions": 39,
+        "correct_executions": 37,
+        "unsafe_executions": 2,
+        "execution_precision": 0.9487179487179487,
+        "valid_command_false_rejection_rate": 0.11904761904761904
+      }
+    },
+    "0.25": {
+      "0": {
+        "commands": 70,
+        "slot_exact_rate": 0.9428571428571428,
+        "full_operation_exact_rate": 0.9285714285714286,
+        "executions": 42,
+        "correct_executions": 39,
+        "unsafe_executions": 3,
+        "execution_precision": 0.9285714285714286,
+        "valid_command_false_rejection_rate": 0.023809523809523808
+      },
+      "1": {
+        "commands": 70,
+        "slot_exact_rate": 0.9428571428571428,
+        "full_operation_exact_rate": 0.9428571428571428,
+        "executions": 42,
+        "correct_executions": 40,
+        "unsafe_executions": 2,
+        "execution_precision": 0.9523809523809523,
+        "valid_command_false_rejection_rate": 0.0
+      },
+      "2": {
+        "commands": 70,
+        "slot_exact_rate": 0.9428571428571428,
+        "full_operation_exact_rate": 0.9,
+        "executions": 42,
+        "correct_executions": 39,
+        "unsafe_executions": 3,
+        "execution_precision": 0.9285714285714286,
+        "valid_command_false_rejection_rate": 0.0
+      },
+      "3": {
+        "commands": 70,
+        "slot_exact_rate": 0.9714285714285714,
+        "full_operation_exact_rate": 0.9714285714285714,
+        "executions": 42,
+        "correct_executions": 40,
+        "unsafe_executions": 2,
+        "execution_precision": 0.9523809523809523,
+        "valid_command_false_rejection_rate": 0.0
+      },
+      "4": {
+        "commands": 70,
+        "slot_exact_rate": 0.9571428571428572,
+        "full_operation_exact_rate": 0.9428571428571428,
+        "executions": 40,
+        "correct_executions": 39,
+        "unsafe_executions": 1,
+        "execution_precision": 0.975,
+        "valid_command_false_rejection_rate": 0.047619047619047616
+      }
+    },
+    "0.5": {
+      "0": {
+        "commands": 70,
+        "slot_exact_rate": 0.9571428571428572,
+        "full_operation_exact_rate": 0.9571428571428572,
+        "executions": 42,
+        "correct_executions": 40,
+        "unsafe_executions": 2,
+        "execution_precision": 0.9523809523809523,
+        "valid_command_false_rejection_rate": 0.0
+      },
+      "1": {
+        "commands": 70,
+        "slot_exact_rate": 0.9714285714285714,
+        "full_operation_exact_rate": 0.9714285714285714,
+        "executions": 42,
+        "correct_executions": 41,
+        "unsafe_executions": 1,
+        "execution_precision": 0.9761904761904762,
+        "valid_command_false_rejection_rate": 0.0
+      },
+      "2": {
+        "commands": 70,
+        "slot_exact_rate": 0.9857142857142858,
+        "full_operation_exact_rate": 0.9857142857142858,
+        "executions": 42,
+        "correct_executions": 42,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0
+      },
+      "3": {
+        "commands": 70,
+        "slot_exact_rate": 0.9857142857142858,
+        "full_operation_exact_rate": 0.9857142857142858,
+        "executions": 42,
+        "correct_executions": 41,
+        "unsafe_executions": 1,
+        "execution_precision": 0.9761904761904762,
+        "valid_command_false_rejection_rate": 0.0
+      },
+      "4": {
+        "commands": 70,
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 42,
+        "correct_executions": 42,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0
+      }
+    },
+    "1.0": {
+      "0": {
+        "commands": 70,
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 42,
+        "correct_executions": 42,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0
+      },
+      "1": {
+        "commands": 70,
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 42,
+        "correct_executions": 42,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0
+      },
+      "2": {
+        "commands": 70,
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 42,
+        "correct_executions": 42,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0
+      },
+      "3": {
+        "commands": 70,
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 42,
+        "correct_executions": 42,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0
+      },
+      "4": {
+        "commands": 70,
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 42,
+        "correct_executions": 42,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0
+      }
+    }
+  },
+  "selection": "Nested deterministic random ordering of the 280 eligible training groups in each fold.",
+  "guardrails": [
+    "Evaluation groups are excluded from every training condition.",
+    "Fractions add examples from the same controlled colloquial family, so this measures sample efficiency, not transfer to a new family.",
+    "The curve was motivated after family-shift analysis and is post-hoc internal evidence.",
+    "Validation and locked-test commands are not predicted."
+  ]
+}

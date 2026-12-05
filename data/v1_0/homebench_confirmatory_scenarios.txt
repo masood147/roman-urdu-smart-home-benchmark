@@ -1,0 +1,51 @@
+# Category|normalization applicability|gold operations|Roman Urdu-English command
+VS|changed|main_entrance_light:set_brightness:20|Main gate ki batti ki roshni bees feesad pe rakh do
+VS|changed|patio_speaker:set_volume:40|Sehan mein speaker ki awaz chalees pe laga do
+VS|changed|living_room_thermostat:set_temperature:24|Drawing room ka thermostat chaubees degree par kar dena
+VS|changed|dining_room_fan:set_speed:3|Khanay walay kamray ka pankha teen number par rakhna
+VS|changed|study_air_conditioner:set_temperature:22|Study walay AC ka temperature baees degree pe chahiye
+VS|unchanged|garage_door_lock:unlock|Garage ke darwazay ka taala khol dena
+VS|unchanged|patio_smart_plug:turn_off|Sehan mein laga smart plug band karna
+VS|unchanged|dining_room_curtain:open|Khanay ke kamray wala parda khol do zara
+VS|unchanged|bedroom_fan:set_speed:5|Sone walay kamray ke fan ki speed 5 pe laga dena
+VS|unchanged|back_entrance_camera:stop_recording|Peechay ke gate walay camera ki recording rok dena
+IS|changed|patio_fan:set_speed:12:invalid_parameter|Patio ke fan ki speed barah number pe kar dena
+IS|changed|living_room_heater:set_temperature:45:invalid_parameter|Drawing room ka heater paintalees degree par set kar dena
+IS|changed|garage_thermostat:set_temperature:22:unavailable_device|Garage mein jo thermostat hai usko baees degree par rakhna
+IS|changed|bedroom_smart_plug:set_volume:20:unsupported_action|Bedroom walay smart plug ka volume bees pe laga do
+IS|changed|_:open::ambiguous|Parda open krdo zara
+IS|unchanged|main_entrance_light:set_brightness:150:invalid_parameter|Samnay ke gate ki light ki brightness 150 percent karna
+IS|unchanged|hallway_air_conditioner:set_mode:cool:unavailable_device|Raahdari ke AC ko cool mode mein daal do
+IS|unchanged|study_smart_plug:set_temperature:24:unsupported_action|Study mein smart plug ka temperature 24 pe rakhna
+IS|unchanged|_:turn_on::ambiguous|TV chala dena zara
+IS|unchanged|patio_camera:set_position:25:unsupported_action|Sehan walay camera ki position 25 percent pe set karna
+VM|changed|kitchen_light:set_brightness:80;living_room_fan:set_speed:5|Rasoi ki batti assi feesad pe karo aur drawing room ka pankha paanch number par rakhna
+VM|changed|bedroom_heater:set_temperature:18;hallway_light:turn_on|Bedroom ka heater athara degree par karo aur raahdari ki light jala dena
+VM|changed|dining_room_speaker:set_volume:10;study_curtain:set_position:50|Dining speaker ki awaz das pe aur study ka parda pachaas percent par kar do
+VM|changed|bedroom_television:set_channel:100;patio_light:turn_off|Bedroom TV par channel ek sau pe jao aur sehan ki batti bujha do
+VM|changed|study_fan:set_speed:4;garage_camera:start_recording|Study ka pankha chaar number par rakho aur garage ki camera recording start krdo
+VM|unchanged|living_room_air_conditioner:set_mode:dry;bedroom_smart_plug:turn_on|Drawing room ke AC mein dry mode lagao, bedroom ka smart plug bhi chala do
+VM|unchanged|patio_smart_plug:turn_on;back_entrance_light:set_brightness:50|Sehan ka smart plug chala dena aur back gate ki light 50 percent par rakhna
+VM|unchanged|garage_door_lock:lock;study_heater:set_temperature:30|Garage ka lock laga do aur study walay heater ko 30 degree pe rakhna
+VM|unchanged|kitchen_speaker:pause;living_room_curtain:open|Rasoi mein speaker pause karna aur drawing room mein parda kholna
+VM|unchanged|dining_room_television:turn_off;patio_fan:set_speed:1;hallway_light:turn_on|Dining ka TV band, sehan ka fan speed 1 pe, aur hallway ki light on kar dena
+IM|changed|garage_speaker:set_volume:40:unavailable_device;living_room_thermostat:set_temperature:45:invalid_parameter|Garage speaker ki awaz chalees pe karo aur drawing room ka thermostat paintalees degree par rakhna
+IM|changed|patio_fan:set_speed:12:invalid_parameter;study_camera:start_recording::unavailable_device|Sehan walay fan ko barah number par set karo aur study camera ki recording shuru karo
+IM|changed|dining_room_curtain:set_position:200:invalid_parameter;hallway_light:pause::unsupported_action|Khanay walay kamray ka parda do sau percent pe set karo aur hallway light pause kar do
+IM|changed|garage_light:set_brightness:200:invalid_parameter;back_entrance_door_lock:set_volume:20:unsupported_action|Garage ki batti ki roshni do sau feesad pe karna aur back gate lock ki awaz bees pe lagana
+IM|changed|kitchen_thermostat:set_temperature:22:unavailable_device;study_speaker:set_volume:140:invalid_parameter|Kitchen thermostat baees degree par lagao aur study speaker ki awaz ek sau chalees pe karo
+IM|unchanged|main_entrance_camera:set_channel:50:unsupported_action;patio_air_conditioner:turn_on::unavailable_device|Main gate ke camera par channel 50 laga do aur sehan ka AC chala dena
+IM|unchanged|bedroom_fan:set_speed:9:invalid_parameter;garage_heater:set_mode:dry:unsupported_action|Bedroom fan ki speed 9 par aur garage heater dry mode par set karna
+IM|unchanged|hallway_television:turn_off::unavailable_device;kitchen_speaker:set_brightness:50:unsupported_action|Hallway ka TV band karo aur kitchen speaker ki brightness 50 pe rakhna
+IM|unchanged|dining_room_thermostat:set_temperature:5:invalid_parameter;back_entrance_light:set_volume:10:unsupported_action|Dining thermostat 5 degree pe aur back gate ki batti ka volume 10 pe karna
+IM|unchanged|patio_camera:set_speed:4:unsupported_action;study_heater:set_temperature:45:invalid_parameter|Patio camera ki speed 4 karo aur study heater 45 degree par chalao
+MM|changed|bedroom_light:set_brightness:50;dining_room_heater:set_temperature:24:unavailable_device|Bedroom ki batti pachaas feesad pe karna aur dining ka heater chaubees degree par rakhna
+MM|changed|garage_heater:set_temperature:30;hallway_fan:set_speed:3:unavailable_device|Garage heater tees degree par rakho aur hallway ka pankha teen number pe karo
+MM|changed|study_speaker:set_volume:70;patio_curtain:set_position:140:invalid_parameter|Study ke speaker ka volume sattar pe karna aur sehan ka parda ek sau chalees percent pe lagana
+MM|changed|patio_fan:set_speed:5;kitchen_smart_plug:set_brightness:80:unsupported_action|Sehan ka pankha paanch number pe kar do aur kitchen ke plug ki roshni assi feesad pe rakh do
+MM|changed|dining_room_television:set_volume:40;main_entrance_camera:set_speed:4:unsupported_action|Dining ke TV ki awaz chalees pe karo aur samnay ke camera ki speed chaar number par lagao
+MM|unchanged|living_room_speaker:play;bedroom_air_conditioner:set_temperature:45:invalid_parameter|Drawing room speaker pe music chalao aur bedroom AC 45 degree pe karna
+MM|unchanged|kitchen_smart_plug:turn_off;garage_curtain:open::unavailable_device|Kitchen ka plug band karna aur garage wala parda khol dena
+MM|unchanged|back_entrance_door_lock:lock;patio_camera:set_volume:40:unsupported_action|Back gate lock karo aur patio ke camera ka volume 40 par lagao
+MM|unchanged|hallway_light:set_brightness:100;study_fan:set_speed:9:invalid_parameter;bedroom_curtain:close|Hallway ki batti 100 percent par rakho, study fan 9 pe aur bedroom ka parda band karna
+MM|unchanged|study_air_conditioner:turn_off;kitchen_television:set_channel:10:unavailable_device|Study ka AC band karo aur rasoi ke TV par channel 10 lagana

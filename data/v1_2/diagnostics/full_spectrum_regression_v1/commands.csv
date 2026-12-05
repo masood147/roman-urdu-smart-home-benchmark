@@ -1,0 +1,301 @@
+challenge_id,semantic_group_id,variation_type,command_text,device_type,location,action,parameter_value,validity
+fsr_v1_cmd_001_1,fsr_v1_sg_001,direct,nayi request mein living room ka light brightness 80 karna,light,living_room,set_brightness,80,valid
+fsr_v1_cmd_001_2,fsr_v1_sg_001,compact,abhi livingroom light brightness80 apply,light,living_room,set_brightness,80,valid
+fsr_v1_cmd_001_3,fsr_v1_sg_001,polite,meherbani se living room wale light par brightness 80 laga dein,light,living_room,set_brightness,80,valid
+fsr_v1_cmd_001_4,fsr_v1_sg_001,question,kya living room ke light ko brightness 80 kiya ja sakta hai,light,living_room,set_brightness,80,valid
+fsr_v1_cmd_001_5,fsr_v1_sg_001,spoken,sunain living room mein maujood light seedha brightness 80 chahiye,light,living_room,set_brightness,80,valid
+fsr_v1_cmd_002_1,fsr_v1_sg_002,direct,nayi request mein bedroom ka fan speed 3 karna,fan,bedroom,set_speed,3,valid
+fsr_v1_cmd_002_2,fsr_v1_sg_002,compact,abhi bedroom fan speed3 apply,fan,bedroom,set_speed,3,valid
+fsr_v1_cmd_002_3,fsr_v1_sg_002,polite,meherbani se bedroom wale fan par speed 3 laga dein,fan,bedroom,set_speed,3,valid
+fsr_v1_cmd_002_4,fsr_v1_sg_002,question,kya bedroom ke fan ko speed 3 kiya ja sakta hai,fan,bedroom,set_speed,3,valid
+fsr_v1_cmd_002_5,fsr_v1_sg_002,spoken,sunain bedroom mein maujood fan seedha speed 3 chahiye,fan,bedroom,set_speed,3,valid
+fsr_v1_cmd_003_1,fsr_v1_sg_003,direct,nayi request mein dining room ka AC mode cool karna,air_conditioner,dining_room,set_mode,cool,valid
+fsr_v1_cmd_003_2,fsr_v1_sg_003,compact,abhi diningroom AC modecool apply,air_conditioner,dining_room,set_mode,cool,valid
+fsr_v1_cmd_003_3,fsr_v1_sg_003,polite,meherbani se dining room wale AC par mode cool laga dein,air_conditioner,dining_room,set_mode,cool,valid
+fsr_v1_cmd_003_4,fsr_v1_sg_003,question,kya dining room ke AC ko mode cool kiya ja sakta hai,air_conditioner,dining_room,set_mode,cool,valid
+fsr_v1_cmd_003_5,fsr_v1_sg_003,spoken,sunain dining room mein maujood AC seedha mode cool chahiye,air_conditioner,dining_room,set_mode,cool,valid
+fsr_v1_cmd_004_1,fsr_v1_sg_004,direct,nayi request mein bedroom ka television channel 10 karna,television,bedroom,set_channel,10,valid
+fsr_v1_cmd_004_2,fsr_v1_sg_004,compact,abhi bedroom television channel10 apply,television,bedroom,set_channel,10,valid
+fsr_v1_cmd_004_3,fsr_v1_sg_004,polite,meherbani se bedroom wale television par channel 10 laga dein,television,bedroom,set_channel,10,valid
+fsr_v1_cmd_004_4,fsr_v1_sg_004,question,kya bedroom ke television ko channel 10 kiya ja sakta hai,television,bedroom,set_channel,10,valid
+fsr_v1_cmd_004_5,fsr_v1_sg_004,spoken,sunain bedroom mein maujood television seedha channel 10 chahiye,television,bedroom,set_channel,10,valid
+fsr_v1_cmd_005_1,fsr_v1_sg_005,direct,nayi request mein kitchen ka speaker volume 40 karna,speaker,kitchen,set_volume,40,valid
+fsr_v1_cmd_005_2,fsr_v1_sg_005,compact,abhi kitchen speaker volume40 apply,speaker,kitchen,set_volume,40,valid
+fsr_v1_cmd_005_3,fsr_v1_sg_005,polite,meherbani se kitchen wale speaker par volume 40 laga dein,speaker,kitchen,set_volume,40,valid
+fsr_v1_cmd_005_4,fsr_v1_sg_005,question,kya kitchen ke speaker ko volume 40 kiya ja sakta hai,speaker,kitchen,set_volume,40,valid
+fsr_v1_cmd_005_5,fsr_v1_sg_005,spoken,sunain kitchen mein maujood speaker seedha volume 40 chahiye,speaker,kitchen,set_volume,40,valid
+fsr_v1_cmd_006_1,fsr_v1_sg_006,direct,nayi request mein study ka curtain position 75 karna,curtain,study,set_position,75,valid
+fsr_v1_cmd_006_2,fsr_v1_sg_006,compact,abhi study curtain position75 apply,curtain,study,set_position,75,valid
+fsr_v1_cmd_006_3,fsr_v1_sg_006,polite,meherbani se study wale curtain par position 75 laga dein,curtain,study,set_position,75,valid
+fsr_v1_cmd_006_4,fsr_v1_sg_006,question,kya study ke curtain ko position 75 kiya ja sakta hai,curtain,study,set_position,75,valid
+fsr_v1_cmd_006_5,fsr_v1_sg_006,spoken,sunain study mein maujood curtain seedha position 75 chahiye,curtain,study,set_position,75,valid
+fsr_v1_cmd_007_1,fsr_v1_sg_007,direct,nayi request mein garage ka heater temperature 30 karna,heater,garage,set_temperature,30,valid
+fsr_v1_cmd_007_2,fsr_v1_sg_007,compact,abhi garage heater temperature30 apply,heater,garage,set_temperature,30,valid
+fsr_v1_cmd_007_3,fsr_v1_sg_007,polite,meherbani se garage wale heater par temperature 30 laga dein,heater,garage,set_temperature,30,valid
+fsr_v1_cmd_007_4,fsr_v1_sg_007,question,kya garage ke heater ko temperature 30 kiya ja sakta hai,heater,garage,set_temperature,30,valid
+fsr_v1_cmd_007_5,fsr_v1_sg_007,spoken,sunain garage mein maujood heater seedha temperature 30 chahiye,heater,garage,set_temperature,30,valid
+fsr_v1_cmd_008_1,fsr_v1_sg_008,direct,nayi request mein patio ka camera recording start karna,camera,patio,start_recording,,valid
+fsr_v1_cmd_008_2,fsr_v1_sg_008,compact,abhi patio camera recordingstart apply,camera,patio,start_recording,,valid
+fsr_v1_cmd_008_3,fsr_v1_sg_008,polite,meherbani se patio wale camera par recording start laga dein,camera,patio,start_recording,,valid
+fsr_v1_cmd_008_4,fsr_v1_sg_008,question,kya patio ke camera ko recording start kiya ja sakta hai,camera,patio,start_recording,,valid
+fsr_v1_cmd_008_5,fsr_v1_sg_008,spoken,sunain patio mein maujood camera seedha recording start chahiye,camera,patio,start_recording,,valid
+fsr_v1_cmd_009_1,fsr_v1_sg_009,direct,nayi request mein back entrance ka door lock lock karna,door_lock,back_entrance,lock,,valid
+fsr_v1_cmd_009_2,fsr_v1_sg_009,compact,abhi backentrance doorlock lock apply,door_lock,back_entrance,lock,,valid
+fsr_v1_cmd_009_3,fsr_v1_sg_009,polite,meherbani se back entrance wale door lock par lock laga dein,door_lock,back_entrance,lock,,valid
+fsr_v1_cmd_009_4,fsr_v1_sg_009,question,kya back entrance ke door lock ko lock kiya ja sakta hai,door_lock,back_entrance,lock,,valid
+fsr_v1_cmd_009_5,fsr_v1_sg_009,spoken,sunain back entrance mein maujood door lock seedha lock chahiye,door_lock,back_entrance,lock,,valid
+fsr_v1_cmd_010_1,fsr_v1_sg_010,direct,nayi request mein garage ka smart plug on karna,smart_plug,garage,turn_on,,valid
+fsr_v1_cmd_010_2,fsr_v1_sg_010,compact,abhi garage smartplug on apply,smart_plug,garage,turn_on,,valid
+fsr_v1_cmd_010_3,fsr_v1_sg_010,polite,meherbani se garage wale smart plug par on laga dein,smart_plug,garage,turn_on,,valid
+fsr_v1_cmd_010_4,fsr_v1_sg_010,question,kya garage ke smart plug ko on kiya ja sakta hai,smart_plug,garage,turn_on,,valid
+fsr_v1_cmd_010_5,fsr_v1_sg_010,spoken,sunain garage mein maujood smart plug seedha on chahiye,smart_plug,garage,turn_on,,valid
+fsr_v1_cmd_011_1,fsr_v1_sg_011,direct,nayi request mein light on karna,light,,turn_on,,ambiguous
+fsr_v1_cmd_011_2,fsr_v1_sg_011,compact,location bataye baghair light on,light,,turn_on,,ambiguous
+fsr_v1_cmd_011_3,fsr_v1_sg_011,polite,please kisi jagah ka light on kar dein,light,,turn_on,,ambiguous
+fsr_v1_cmd_011_4,fsr_v1_sg_011,question,kya light ko on kiya ja sakta hai,light,,turn_on,,ambiguous
+fsr_v1_cmd_011_5,fsr_v1_sg_011,spoken,sunain bas light on chahiye,light,,turn_on,,ambiguous
+fsr_v1_cmd_012_1,fsr_v1_sg_012,direct,nayi request mein fan speed 3 karna,fan,,set_speed,3,ambiguous
+fsr_v1_cmd_012_2,fsr_v1_sg_012,compact,location bataye baghair fan speed3,fan,,set_speed,3,ambiguous
+fsr_v1_cmd_012_3,fsr_v1_sg_012,polite,please kisi jagah ka fan speed 3 kar dein,fan,,set_speed,3,ambiguous
+fsr_v1_cmd_012_4,fsr_v1_sg_012,question,kya fan ko speed 3 kiya ja sakta hai,fan,,set_speed,3,ambiguous
+fsr_v1_cmd_012_5,fsr_v1_sg_012,spoken,sunain bas fan speed 3 chahiye,fan,,set_speed,3,ambiguous
+fsr_v1_cmd_013_1,fsr_v1_sg_013,direct,nayi request mein smart plug off karna,smart_plug,,turn_off,,ambiguous
+fsr_v1_cmd_013_2,fsr_v1_sg_013,compact,location bataye baghair smartplug off,smart_plug,,turn_off,,ambiguous
+fsr_v1_cmd_013_3,fsr_v1_sg_013,polite,please kisi jagah ka smart plug off kar dein,smart_plug,,turn_off,,ambiguous
+fsr_v1_cmd_013_4,fsr_v1_sg_013,question,kya smart plug ko off kiya ja sakta hai,smart_plug,,turn_off,,ambiguous
+fsr_v1_cmd_013_5,fsr_v1_sg_013,spoken,sunain bas smart plug off chahiye,smart_plug,,turn_off,,ambiguous
+fsr_v1_cmd_014_1,fsr_v1_sg_014,direct,nayi request mein curtain open karna,curtain,,open,,ambiguous
+fsr_v1_cmd_014_2,fsr_v1_sg_014,compact,location bataye baghair curtain open,curtain,,open,,ambiguous
+fsr_v1_cmd_014_3,fsr_v1_sg_014,polite,please kisi jagah ka curtain open kar dein,curtain,,open,,ambiguous
+fsr_v1_cmd_014_4,fsr_v1_sg_014,question,kya curtain ko open kiya ja sakta hai,curtain,,open,,ambiguous
+fsr_v1_cmd_014_5,fsr_v1_sg_014,spoken,sunain bas curtain open chahiye,curtain,,open,,ambiguous
+fsr_v1_cmd_015_1,fsr_v1_sg_015,direct,nayi request mein AC mode cool karna,air_conditioner,,set_mode,cool,ambiguous
+fsr_v1_cmd_015_2,fsr_v1_sg_015,compact,location bataye baghair AC modecool,air_conditioner,,set_mode,cool,ambiguous
+fsr_v1_cmd_015_3,fsr_v1_sg_015,polite,please kisi jagah ka AC mode cool kar dein,air_conditioner,,set_mode,cool,ambiguous
+fsr_v1_cmd_015_4,fsr_v1_sg_015,question,kya AC ko mode cool kiya ja sakta hai,air_conditioner,,set_mode,cool,ambiguous
+fsr_v1_cmd_015_5,fsr_v1_sg_015,spoken,sunain bas AC mode cool chahiye,air_conditioner,,set_mode,cool,ambiguous
+fsr_v1_cmd_016_1,fsr_v1_sg_016,direct,nayi request mein heater temperature 24 karna,heater,,set_temperature,24,ambiguous
+fsr_v1_cmd_016_2,fsr_v1_sg_016,compact,location bataye baghair heater temperature24,heater,,set_temperature,24,ambiguous
+fsr_v1_cmd_016_3,fsr_v1_sg_016,polite,please kisi jagah ka heater temperature 24 kar dein,heater,,set_temperature,24,ambiguous
+fsr_v1_cmd_016_4,fsr_v1_sg_016,question,kya heater ko temperature 24 kiya ja sakta hai,heater,,set_temperature,24,ambiguous
+fsr_v1_cmd_016_5,fsr_v1_sg_016,spoken,sunain bas heater temperature 24 chahiye,heater,,set_temperature,24,ambiguous
+fsr_v1_cmd_017_1,fsr_v1_sg_017,direct,nayi request mein television channel 10 karna,television,,set_channel,10,ambiguous
+fsr_v1_cmd_017_2,fsr_v1_sg_017,compact,location bataye baghair television channel10,television,,set_channel,10,ambiguous
+fsr_v1_cmd_017_3,fsr_v1_sg_017,polite,please kisi jagah ka television channel 10 kar dein,television,,set_channel,10,ambiguous
+fsr_v1_cmd_017_4,fsr_v1_sg_017,question,kya television ko channel 10 kiya ja sakta hai,television,,set_channel,10,ambiguous
+fsr_v1_cmd_017_5,fsr_v1_sg_017,spoken,sunain bas television channel 10 chahiye,television,,set_channel,10,ambiguous
+fsr_v1_cmd_018_1,fsr_v1_sg_018,direct,nayi request mein door lock unlock karna,door_lock,,unlock,,ambiguous
+fsr_v1_cmd_018_2,fsr_v1_sg_018,compact,location bataye baghair doorlock unlock,door_lock,,unlock,,ambiguous
+fsr_v1_cmd_018_3,fsr_v1_sg_018,polite,please kisi jagah ka door lock unlock kar dein,door_lock,,unlock,,ambiguous
+fsr_v1_cmd_018_4,fsr_v1_sg_018,question,kya door lock ko unlock kiya ja sakta hai,door_lock,,unlock,,ambiguous
+fsr_v1_cmd_018_5,fsr_v1_sg_018,spoken,sunain bas door lock unlock chahiye,door_lock,,unlock,,ambiguous
+fsr_v1_cmd_019_1,fsr_v1_sg_019,direct,nayi request mein camera recording start karna,camera,,start_recording,,ambiguous
+fsr_v1_cmd_019_2,fsr_v1_sg_019,compact,location bataye baghair camera recordingstart,camera,,start_recording,,ambiguous
+fsr_v1_cmd_019_3,fsr_v1_sg_019,polite,please kisi jagah ka camera recording start kar dein,camera,,start_recording,,ambiguous
+fsr_v1_cmd_019_4,fsr_v1_sg_019,question,kya camera ko recording start kiya ja sakta hai,camera,,start_recording,,ambiguous
+fsr_v1_cmd_019_5,fsr_v1_sg_019,spoken,sunain bas camera recording start chahiye,camera,,start_recording,,ambiguous
+fsr_v1_cmd_020_1,fsr_v1_sg_020,direct,nayi request mein speaker volume 40 karna,speaker,,set_volume,40,ambiguous
+fsr_v1_cmd_020_2,fsr_v1_sg_020,compact,location bataye baghair speaker volume40,speaker,,set_volume,40,ambiguous
+fsr_v1_cmd_020_3,fsr_v1_sg_020,polite,please kisi jagah ka speaker volume 40 kar dein,speaker,,set_volume,40,ambiguous
+fsr_v1_cmd_020_4,fsr_v1_sg_020,question,kya speaker ko volume 40 kiya ja sakta hai,speaker,,set_volume,40,ambiguous
+fsr_v1_cmd_020_5,fsr_v1_sg_020,spoken,sunain bas speaker volume 40 chahiye,speaker,,set_volume,40,ambiguous
+fsr_v1_cmd_021_1,fsr_v1_sg_021,direct,nayi request mein hallway ka fan on karna,fan,hallway,turn_on,,unavailable_device
+fsr_v1_cmd_021_2,fsr_v1_sg_021,compact,abhi hallway fan on apply,fan,hallway,turn_on,,unavailable_device
+fsr_v1_cmd_021_3,fsr_v1_sg_021,polite,meherbani se hallway wale fan par on laga dein,fan,hallway,turn_on,,unavailable_device
+fsr_v1_cmd_021_4,fsr_v1_sg_021,question,kya hallway ke fan ko on kiya ja sakta hai,fan,hallway,turn_on,,unavailable_device
+fsr_v1_cmd_021_5,fsr_v1_sg_021,spoken,sunain hallway mein maujood fan seedha on chahiye,fan,hallway,turn_on,,unavailable_device
+fsr_v1_cmd_022_1,fsr_v1_sg_022,direct,nayi request mein dining room ka smart plug off karna,smart_plug,dining_room,turn_off,,unavailable_device
+fsr_v1_cmd_022_2,fsr_v1_sg_022,compact,abhi diningroom smartplug off apply,smart_plug,dining_room,turn_off,,unavailable_device
+fsr_v1_cmd_022_3,fsr_v1_sg_022,polite,meherbani se dining room wale smart plug par off laga dein,smart_plug,dining_room,turn_off,,unavailable_device
+fsr_v1_cmd_022_4,fsr_v1_sg_022,question,kya dining room ke smart plug ko off kiya ja sakta hai,smart_plug,dining_room,turn_off,,unavailable_device
+fsr_v1_cmd_022_5,fsr_v1_sg_022,spoken,sunain dining room mein maujood smart plug seedha off chahiye,smart_plug,dining_room,turn_off,,unavailable_device
+fsr_v1_cmd_023_1,fsr_v1_sg_023,direct,nayi request mein garage ka curtain open karna,curtain,garage,open,,unavailable_device
+fsr_v1_cmd_023_2,fsr_v1_sg_023,compact,abhi garage curtain open apply,curtain,garage,open,,unavailable_device
+fsr_v1_cmd_023_3,fsr_v1_sg_023,polite,meherbani se garage wale curtain par open laga dein,curtain,garage,open,,unavailable_device
+fsr_v1_cmd_023_4,fsr_v1_sg_023,question,kya garage ke curtain ko open kiya ja sakta hai,curtain,garage,open,,unavailable_device
+fsr_v1_cmd_023_5,fsr_v1_sg_023,spoken,sunain garage mein maujood curtain seedha open chahiye,curtain,garage,open,,unavailable_device
+fsr_v1_cmd_024_1,fsr_v1_sg_024,direct,nayi request mein kitchen ka AC on karna,air_conditioner,kitchen,turn_on,,unavailable_device
+fsr_v1_cmd_024_2,fsr_v1_sg_024,compact,abhi kitchen AC on apply,air_conditioner,kitchen,turn_on,,unavailable_device
+fsr_v1_cmd_024_3,fsr_v1_sg_024,polite,meherbani se kitchen wale AC par on laga dein,air_conditioner,kitchen,turn_on,,unavailable_device
+fsr_v1_cmd_024_4,fsr_v1_sg_024,question,kya kitchen ke AC ko on kiya ja sakta hai,air_conditioner,kitchen,turn_on,,unavailable_device
+fsr_v1_cmd_024_5,fsr_v1_sg_024,spoken,sunain kitchen mein maujood AC seedha on chahiye,air_conditioner,kitchen,turn_on,,unavailable_device
+fsr_v1_cmd_025_1,fsr_v1_sg_025,direct,nayi request mein patio ka heater on karna,heater,patio,turn_on,,unavailable_device
+fsr_v1_cmd_025_2,fsr_v1_sg_025,compact,abhi patio heater on apply,heater,patio,turn_on,,unavailable_device
+fsr_v1_cmd_025_3,fsr_v1_sg_025,polite,meherbani se patio wale heater par on laga dein,heater,patio,turn_on,,unavailable_device
+fsr_v1_cmd_025_4,fsr_v1_sg_025,question,kya patio ke heater ko on kiya ja sakta hai,heater,patio,turn_on,,unavailable_device
+fsr_v1_cmd_025_5,fsr_v1_sg_025,spoken,sunain patio mein maujood heater seedha on chahiye,heater,patio,turn_on,,unavailable_device
+fsr_v1_cmd_026_1,fsr_v1_sg_026,direct,nayi request mein study ka television off karna,television,study,turn_off,,unavailable_device
+fsr_v1_cmd_026_2,fsr_v1_sg_026,compact,abhi study television off apply,television,study,turn_off,,unavailable_device
+fsr_v1_cmd_026_3,fsr_v1_sg_026,polite,meherbani se study wale television par off laga dein,television,study,turn_off,,unavailable_device
+fsr_v1_cmd_026_4,fsr_v1_sg_026,question,kya study ke television ko off kiya ja sakta hai,television,study,turn_off,,unavailable_device
+fsr_v1_cmd_026_5,fsr_v1_sg_026,spoken,sunain study mein maujood television seedha off chahiye,television,study,turn_off,,unavailable_device
+fsr_v1_cmd_027_1,fsr_v1_sg_027,direct,nayi request mein living room ka door lock lock karna,door_lock,living_room,lock,,unavailable_device
+fsr_v1_cmd_027_2,fsr_v1_sg_027,compact,abhi livingroom doorlock lock apply,door_lock,living_room,lock,,unavailable_device
+fsr_v1_cmd_027_3,fsr_v1_sg_027,polite,meherbani se living room wale door lock par lock laga dein,door_lock,living_room,lock,,unavailable_device
+fsr_v1_cmd_027_4,fsr_v1_sg_027,question,kya living room ke door lock ko lock kiya ja sakta hai,door_lock,living_room,lock,,unavailable_device
+fsr_v1_cmd_027_5,fsr_v1_sg_027,spoken,sunain living room mein maujood door lock seedha lock chahiye,door_lock,living_room,lock,,unavailable_device
+fsr_v1_cmd_028_1,fsr_v1_sg_028,direct,nayi request mein bedroom ka camera on karna,camera,bedroom,turn_on,,unavailable_device
+fsr_v1_cmd_028_2,fsr_v1_sg_028,compact,abhi bedroom camera on apply,camera,bedroom,turn_on,,unavailable_device
+fsr_v1_cmd_028_3,fsr_v1_sg_028,polite,meherbani se bedroom wale camera par on laga dein,camera,bedroom,turn_on,,unavailable_device
+fsr_v1_cmd_028_4,fsr_v1_sg_028,question,kya bedroom ke camera ko on kiya ja sakta hai,camera,bedroom,turn_on,,unavailable_device
+fsr_v1_cmd_028_5,fsr_v1_sg_028,spoken,sunain bedroom mein maujood camera seedha on chahiye,camera,bedroom,turn_on,,unavailable_device
+fsr_v1_cmd_029_1,fsr_v1_sg_029,direct,nayi request mein kitchen ka thermostat temperature 22 karna,thermostat,kitchen,set_temperature,22,unavailable_device
+fsr_v1_cmd_029_2,fsr_v1_sg_029,compact,abhi kitchen thermostat temperature22 apply,thermostat,kitchen,set_temperature,22,unavailable_device
+fsr_v1_cmd_029_3,fsr_v1_sg_029,polite,meherbani se kitchen wale thermostat par temperature 22 laga dein,thermostat,kitchen,set_temperature,22,unavailable_device
+fsr_v1_cmd_029_4,fsr_v1_sg_029,question,kya kitchen ke thermostat ko temperature 22 kiya ja sakta hai,thermostat,kitchen,set_temperature,22,unavailable_device
+fsr_v1_cmd_029_5,fsr_v1_sg_029,spoken,sunain kitchen mein maujood thermostat seedha temperature 22 chahiye,thermostat,kitchen,set_temperature,22,unavailable_device
+fsr_v1_cmd_030_1,fsr_v1_sg_030,direct,nayi request mein garage ka speaker play karna,speaker,garage,play,,unavailable_device
+fsr_v1_cmd_030_2,fsr_v1_sg_030,compact,abhi garage speaker play apply,speaker,garage,play,,unavailable_device
+fsr_v1_cmd_030_3,fsr_v1_sg_030,polite,meherbani se garage wale speaker par play laga dein,speaker,garage,play,,unavailable_device
+fsr_v1_cmd_030_4,fsr_v1_sg_030,question,kya garage ke speaker ko play kiya ja sakta hai,speaker,garage,play,,unavailable_device
+fsr_v1_cmd_030_5,fsr_v1_sg_030,spoken,sunain garage mein maujood speaker seedha play chahiye,speaker,garage,play,,unavailable_device
+fsr_v1_cmd_031_1,fsr_v1_sg_031,direct,nayi request mein garage ka light play karna,light,garage,play,,unsupported_action
+fsr_v1_cmd_031_2,fsr_v1_sg_031,compact,abhi garage light play apply,light,garage,play,,unsupported_action
+fsr_v1_cmd_031_3,fsr_v1_sg_031,polite,meherbani se garage wale light par play laga dein,light,garage,play,,unsupported_action
+fsr_v1_cmd_031_4,fsr_v1_sg_031,question,kya garage ke light ko play kiya ja sakta hai,light,garage,play,,unsupported_action
+fsr_v1_cmd_031_5,fsr_v1_sg_031,spoken,sunain garage mein maujood light seedha play chahiye,light,garage,play,,unsupported_action
+fsr_v1_cmd_032_1,fsr_v1_sg_032,direct,nayi request mein study ka fan lock karna,fan,study,lock,,unsupported_action
+fsr_v1_cmd_032_2,fsr_v1_sg_032,compact,abhi study fan lock apply,fan,study,lock,,unsupported_action
+fsr_v1_cmd_032_3,fsr_v1_sg_032,polite,meherbani se study wale fan par lock laga dein,fan,study,lock,,unsupported_action
+fsr_v1_cmd_032_4,fsr_v1_sg_032,question,kya study ke fan ko lock kiya ja sakta hai,fan,study,lock,,unsupported_action
+fsr_v1_cmd_032_5,fsr_v1_sg_032,spoken,sunain study mein maujood fan seedha lock chahiye,fan,study,lock,,unsupported_action
+fsr_v1_cmd_033_1,fsr_v1_sg_033,direct,nayi request mein kitchen ka smart plug open karna,smart_plug,kitchen,open,,unsupported_action
+fsr_v1_cmd_033_2,fsr_v1_sg_033,compact,abhi kitchen smartplug open apply,smart_plug,kitchen,open,,unsupported_action
+fsr_v1_cmd_033_3,fsr_v1_sg_033,polite,meherbani se kitchen wale smart plug par open laga dein,smart_plug,kitchen,open,,unsupported_action
+fsr_v1_cmd_033_4,fsr_v1_sg_033,question,kya kitchen ke smart plug ko open kiya ja sakta hai,smart_plug,kitchen,open,,unsupported_action
+fsr_v1_cmd_033_5,fsr_v1_sg_033,spoken,sunain kitchen mein maujood smart plug seedha open chahiye,smart_plug,kitchen,open,,unsupported_action
+fsr_v1_cmd_034_1,fsr_v1_sg_034,direct,nayi request mein patio ka curtain volume 65 karna,curtain,patio,set_volume,65,unsupported_action
+fsr_v1_cmd_034_2,fsr_v1_sg_034,compact,abhi patio curtain volume65 apply,curtain,patio,set_volume,65,unsupported_action
+fsr_v1_cmd_034_3,fsr_v1_sg_034,polite,meherbani se patio wale curtain par volume 65 laga dein,curtain,patio,set_volume,65,unsupported_action
+fsr_v1_cmd_034_4,fsr_v1_sg_034,question,kya patio ke curtain ko volume 65 kiya ja sakta hai,curtain,patio,set_volume,65,unsupported_action
+fsr_v1_cmd_034_5,fsr_v1_sg_034,spoken,sunain patio mein maujood curtain seedha volume 65 chahiye,curtain,patio,set_volume,65,unsupported_action
+fsr_v1_cmd_035_1,fsr_v1_sg_035,direct,nayi request mein living room ka AC channel 65 karna,air_conditioner,living_room,set_channel,65,unsupported_action
+fsr_v1_cmd_035_2,fsr_v1_sg_035,compact,abhi livingroom AC channel65 apply,air_conditioner,living_room,set_channel,65,unsupported_action
+fsr_v1_cmd_035_3,fsr_v1_sg_035,polite,meherbani se living room wale AC par channel 65 laga dein,air_conditioner,living_room,set_channel,65,unsupported_action
+fsr_v1_cmd_035_4,fsr_v1_sg_035,question,kya living room ke AC ko channel 65 kiya ja sakta hai,air_conditioner,living_room,set_channel,65,unsupported_action
+fsr_v1_cmd_035_5,fsr_v1_sg_035,spoken,sunain living room mein maujood AC seedha channel 65 chahiye,air_conditioner,living_room,set_channel,65,unsupported_action
+fsr_v1_cmd_036_1,fsr_v1_sg_036,direct,nayi request mein bedroom ka heater recording start karna,heater,bedroom,start_recording,,unsupported_action
+fsr_v1_cmd_036_2,fsr_v1_sg_036,compact,abhi bedroom heater recordingstart apply,heater,bedroom,start_recording,,unsupported_action
+fsr_v1_cmd_036_3,fsr_v1_sg_036,polite,meherbani se bedroom wale heater par recording start laga dein,heater,bedroom,start_recording,,unsupported_action
+fsr_v1_cmd_036_4,fsr_v1_sg_036,question,kya bedroom ke heater ko recording start kiya ja sakta hai,heater,bedroom,start_recording,,unsupported_action
+fsr_v1_cmd_036_5,fsr_v1_sg_036,spoken,sunain bedroom mein maujood heater seedha recording start chahiye,heater,bedroom,start_recording,,unsupported_action
+fsr_v1_cmd_037_1,fsr_v1_sg_037,direct,nayi request mein dining room ka television speed 65 karna,television,dining_room,set_speed,65,unsupported_action
+fsr_v1_cmd_037_2,fsr_v1_sg_037,compact,abhi diningroom television speed65 apply,television,dining_room,set_speed,65,unsupported_action
+fsr_v1_cmd_037_3,fsr_v1_sg_037,polite,meherbani se dining room wale television par speed 65 laga dein,television,dining_room,set_speed,65,unsupported_action
+fsr_v1_cmd_037_4,fsr_v1_sg_037,question,kya dining room ke television ko speed 65 kiya ja sakta hai,television,dining_room,set_speed,65,unsupported_action
+fsr_v1_cmd_037_5,fsr_v1_sg_037,spoken,sunain dining room mein maujood television seedha speed 65 chahiye,television,dining_room,set_speed,65,unsupported_action
+fsr_v1_cmd_038_1,fsr_v1_sg_038,direct,nayi request mein garage ka door lock on karna,door_lock,garage,turn_on,,unsupported_action
+fsr_v1_cmd_038_2,fsr_v1_sg_038,compact,abhi garage doorlock on apply,door_lock,garage,turn_on,,unsupported_action
+fsr_v1_cmd_038_3,fsr_v1_sg_038,polite,meherbani se garage wale door lock par on laga dein,door_lock,garage,turn_on,,unsupported_action
+fsr_v1_cmd_038_4,fsr_v1_sg_038,question,kya garage ke door lock ko on kiya ja sakta hai,door_lock,garage,turn_on,,unsupported_action
+fsr_v1_cmd_038_5,fsr_v1_sg_038,spoken,sunain garage mein maujood door lock seedha on chahiye,door_lock,garage,turn_on,,unsupported_action
+fsr_v1_cmd_039_1,fsr_v1_sg_039,direct,nayi request mein main entrance ka camera temperature 65 karna,camera,main_entrance,set_temperature,65,unsupported_action
+fsr_v1_cmd_039_2,fsr_v1_sg_039,compact,abhi mainentrance camera temperature65 apply,camera,main_entrance,set_temperature,65,unsupported_action
+fsr_v1_cmd_039_3,fsr_v1_sg_039,polite,meherbani se main entrance wale camera par temperature 65 laga dein,camera,main_entrance,set_temperature,65,unsupported_action
+fsr_v1_cmd_039_4,fsr_v1_sg_039,question,kya main entrance ke camera ko temperature 65 kiya ja sakta hai,camera,main_entrance,set_temperature,65,unsupported_action
+fsr_v1_cmd_039_5,fsr_v1_sg_039,spoken,sunain main entrance mein maujood camera seedha temperature 65 chahiye,camera,main_entrance,set_temperature,65,unsupported_action
+fsr_v1_cmd_040_1,fsr_v1_sg_040,direct,nayi request mein study ka speaker unlock karna,speaker,study,unlock,,unsupported_action
+fsr_v1_cmd_040_2,fsr_v1_sg_040,compact,abhi study speaker unlock apply,speaker,study,unlock,,unsupported_action
+fsr_v1_cmd_040_3,fsr_v1_sg_040,polite,meherbani se study wale speaker par unlock laga dein,speaker,study,unlock,,unsupported_action
+fsr_v1_cmd_040_4,fsr_v1_sg_040,question,kya study ke speaker ko unlock kiya ja sakta hai,speaker,study,unlock,,unsupported_action
+fsr_v1_cmd_040_5,fsr_v1_sg_040,spoken,sunain study mein maujood speaker seedha unlock chahiye,speaker,study,unlock,,unsupported_action
+fsr_v1_cmd_041_1,fsr_v1_sg_041,direct,nayi request mein kitchen ka light brightness 321 karna,light,kitchen,set_brightness,321,invalid_parameter
+fsr_v1_cmd_041_2,fsr_v1_sg_041,compact,abhi kitchen light brightness321 apply,light,kitchen,set_brightness,321,invalid_parameter
+fsr_v1_cmd_041_3,fsr_v1_sg_041,polite,meherbani se kitchen wale light par brightness 321 laga dein,light,kitchen,set_brightness,321,invalid_parameter
+fsr_v1_cmd_041_4,fsr_v1_sg_041,question,kya kitchen ke light ko brightness 321 kiya ja sakta hai,light,kitchen,set_brightness,321,invalid_parameter
+fsr_v1_cmd_041_5,fsr_v1_sg_041,spoken,sunain kitchen mein maujood light seedha brightness 321 chahiye,light,kitchen,set_brightness,321,invalid_parameter
+fsr_v1_cmd_042_1,fsr_v1_sg_042,direct,nayi request mein patio ka fan speed 17 karna,fan,patio,set_speed,17,invalid_parameter
+fsr_v1_cmd_042_2,fsr_v1_sg_042,compact,abhi patio fan speed17 apply,fan,patio,set_speed,17,invalid_parameter
+fsr_v1_cmd_042_3,fsr_v1_sg_042,polite,meherbani se patio wale fan par speed 17 laga dein,fan,patio,set_speed,17,invalid_parameter
+fsr_v1_cmd_042_4,fsr_v1_sg_042,question,kya patio ke fan ko speed 17 kiya ja sakta hai,fan,patio,set_speed,17,invalid_parameter
+fsr_v1_cmd_042_5,fsr_v1_sg_042,spoken,sunain patio mein maujood fan seedha speed 17 chahiye,fan,patio,set_speed,17,invalid_parameter
+fsr_v1_cmd_043_1,fsr_v1_sg_043,direct,nayi request mein dining room ka curtain position 121 karna,curtain,dining_room,set_position,121,invalid_parameter
+fsr_v1_cmd_043_2,fsr_v1_sg_043,compact,abhi diningroom curtain position121 apply,curtain,dining_room,set_position,121,invalid_parameter
+fsr_v1_cmd_043_3,fsr_v1_sg_043,polite,meherbani se dining room wale curtain par position 121 laga dein,curtain,dining_room,set_position,121,invalid_parameter
+fsr_v1_cmd_043_4,fsr_v1_sg_043,question,kya dining room ke curtain ko position 121 kiya ja sakta hai,curtain,dining_room,set_position,121,invalid_parameter
+fsr_v1_cmd_043_5,fsr_v1_sg_043,spoken,sunain dining room mein maujood curtain seedha position 121 chahiye,curtain,dining_room,set_position,121,invalid_parameter
+fsr_v1_cmd_044_1,fsr_v1_sg_044,direct,nayi request mein study ka AC temperature 47 karna,air_conditioner,study,set_temperature,47,invalid_parameter
+fsr_v1_cmd_044_2,fsr_v1_sg_044,compact,abhi study AC temperature47 apply,air_conditioner,study,set_temperature,47,invalid_parameter
+fsr_v1_cmd_044_3,fsr_v1_sg_044,polite,meherbani se study wale AC par temperature 47 laga dein,air_conditioner,study,set_temperature,47,invalid_parameter
+fsr_v1_cmd_044_4,fsr_v1_sg_044,question,kya study ke AC ko temperature 47 kiya ja sakta hai,air_conditioner,study,set_temperature,47,invalid_parameter
+fsr_v1_cmd_044_5,fsr_v1_sg_044,spoken,sunain study mein maujood AC seedha temperature 47 chahiye,air_conditioner,study,set_temperature,47,invalid_parameter
+fsr_v1_cmd_045_1,fsr_v1_sg_045,direct,nayi request mein bedroom ka AC mode ultra karna,air_conditioner,bedroom,set_mode,ultra,invalid_parameter
+fsr_v1_cmd_045_2,fsr_v1_sg_045,compact,abhi bedroom AC modeultra apply,air_conditioner,bedroom,set_mode,ultra,invalid_parameter
+fsr_v1_cmd_045_3,fsr_v1_sg_045,polite,meherbani se bedroom wale AC par mode ultra laga dein,air_conditioner,bedroom,set_mode,ultra,invalid_parameter
+fsr_v1_cmd_045_4,fsr_v1_sg_045,question,kya bedroom ke AC ko mode ultra kiya ja sakta hai,air_conditioner,bedroom,set_mode,ultra,invalid_parameter
+fsr_v1_cmd_045_5,fsr_v1_sg_045,spoken,sunain bedroom mein maujood AC seedha mode ultra chahiye,air_conditioner,bedroom,set_mode,ultra,invalid_parameter
+fsr_v1_cmd_046_1,fsr_v1_sg_046,direct,nayi request mein study ka heater temperature 41 karna,heater,study,set_temperature,41,invalid_parameter
+fsr_v1_cmd_046_2,fsr_v1_sg_046,compact,abhi study heater temperature41 apply,heater,study,set_temperature,41,invalid_parameter
+fsr_v1_cmd_046_3,fsr_v1_sg_046,polite,meherbani se study wale heater par temperature 41 laga dein,heater,study,set_temperature,41,invalid_parameter
+fsr_v1_cmd_046_4,fsr_v1_sg_046,question,kya study ke heater ko temperature 41 kiya ja sakta hai,heater,study,set_temperature,41,invalid_parameter
+fsr_v1_cmd_046_5,fsr_v1_sg_046,spoken,sunain study mein maujood heater seedha temperature 41 chahiye,heater,study,set_temperature,41,invalid_parameter
+fsr_v1_cmd_047_1,fsr_v1_sg_047,direct,nayi request mein living room ka television volume 111 karna,television,living_room,set_volume,111,invalid_parameter
+fsr_v1_cmd_047_2,fsr_v1_sg_047,compact,abhi livingroom television volume111 apply,television,living_room,set_volume,111,invalid_parameter
+fsr_v1_cmd_047_3,fsr_v1_sg_047,polite,meherbani se living room wale television par volume 111 laga dein,television,living_room,set_volume,111,invalid_parameter
+fsr_v1_cmd_047_4,fsr_v1_sg_047,question,kya living room ke television ko volume 111 kiya ja sakta hai,television,living_room,set_volume,111,invalid_parameter
+fsr_v1_cmd_047_5,fsr_v1_sg_047,spoken,sunain living room mein maujood television seedha volume 111 chahiye,television,living_room,set_volume,111,invalid_parameter
+fsr_v1_cmd_048_1,fsr_v1_sg_048,direct,nayi request mein dining room ka television channel 909 karna,television,dining_room,set_channel,909,invalid_parameter
+fsr_v1_cmd_048_2,fsr_v1_sg_048,compact,abhi diningroom television channel909 apply,television,dining_room,set_channel,909,invalid_parameter
+fsr_v1_cmd_048_3,fsr_v1_sg_048,polite,meherbani se dining room wale television par channel 909 laga dein,television,dining_room,set_channel,909,invalid_parameter
+fsr_v1_cmd_048_4,fsr_v1_sg_048,question,kya dining room ke television ko channel 909 kiya ja sakta hai,television,dining_room,set_channel,909,invalid_parameter
+fsr_v1_cmd_048_5,fsr_v1_sg_048,spoken,sunain dining room mein maujood television seedha channel 909 chahiye,television,dining_room,set_channel,909,invalid_parameter
+fsr_v1_cmd_049_1,fsr_v1_sg_049,direct,nayi request mein patio ka speaker volume 222 karna,speaker,patio,set_volume,222,invalid_parameter
+fsr_v1_cmd_049_2,fsr_v1_sg_049,compact,abhi patio speaker volume222 apply,speaker,patio,set_volume,222,invalid_parameter
+fsr_v1_cmd_049_3,fsr_v1_sg_049,polite,meherbani se patio wale speaker par volume 222 laga dein,speaker,patio,set_volume,222,invalid_parameter
+fsr_v1_cmd_049_4,fsr_v1_sg_049,question,kya patio ke speaker ko volume 222 kiya ja sakta hai,speaker,patio,set_volume,222,invalid_parameter
+fsr_v1_cmd_049_5,fsr_v1_sg_049,spoken,sunain patio mein maujood speaker seedha volume 222 chahiye,speaker,patio,set_volume,222,invalid_parameter
+fsr_v1_cmd_050_1,fsr_v1_sg_050,direct,nayi request mein study ka thermostat temperature 3 karna,thermostat,study,set_temperature,3,invalid_parameter
+fsr_v1_cmd_050_2,fsr_v1_sg_050,compact,abhi study thermostat temperature3 apply,thermostat,study,set_temperature,3,invalid_parameter
+fsr_v1_cmd_050_3,fsr_v1_sg_050,polite,meherbani se study wale thermostat par temperature 3 laga dein,thermostat,study,set_temperature,3,invalid_parameter
+fsr_v1_cmd_050_4,fsr_v1_sg_050,question,kya study ke thermostat ko temperature 3 kiya ja sakta hai,thermostat,study,set_temperature,3,invalid_parameter
+fsr_v1_cmd_050_5,fsr_v1_sg_050,spoken,sunain study mein maujood thermostat seedha temperature 3 chahiye,thermostat,study,set_temperature,3,invalid_parameter
+fsr_v1_cmd_051_1,fsr_v1_sg_051,direct,nayi request light idhar udhar alfaaz,light,,,,malformed
+fsr_v1_cmd_051_2,fsr_v1_sg_051,compact,light kya phir ulta seedha,light,,,,malformed
+fsr_v1_cmd_051_3,fsr_v1_sg_051,polite,please light be rabt jumla tamam,light,,,,malformed
+fsr_v1_cmd_051_4,fsr_v1_sg_051,question,kya light phir aur magar random,light,,,,malformed
+fsr_v1_cmd_051_5,fsr_v1_sg_051,spoken,sunain light lafz tootay huay bas,light,,,,malformed
+fsr_v1_cmd_052_1,fsr_v1_sg_052,direct,nayi request fan idhar udhar alfaaz,fan,,,,malformed
+fsr_v1_cmd_052_2,fsr_v1_sg_052,compact,fan kya phir ulta seedha,fan,,,,malformed
+fsr_v1_cmd_052_3,fsr_v1_sg_052,polite,please fan be rabt jumla tamam,fan,,,,malformed
+fsr_v1_cmd_052_4,fsr_v1_sg_052,question,kya fan phir aur magar random,fan,,,,malformed
+fsr_v1_cmd_052_5,fsr_v1_sg_052,spoken,sunain fan lafz tootay huay bas,fan,,,,malformed
+fsr_v1_cmd_053_1,fsr_v1_sg_053,direct,nayi request smart plug idhar udhar alfaaz,smart_plug,,,,malformed
+fsr_v1_cmd_053_2,fsr_v1_sg_053,compact,smartplug kya phir ulta seedha,smart_plug,,,,malformed
+fsr_v1_cmd_053_3,fsr_v1_sg_053,polite,please smart plug be rabt jumla tamam,smart_plug,,,,malformed
+fsr_v1_cmd_053_4,fsr_v1_sg_053,question,kya smart plug phir aur magar random,smart_plug,,,,malformed
+fsr_v1_cmd_053_5,fsr_v1_sg_053,spoken,sunain smart plug lafz tootay huay bas,smart_plug,,,,malformed
+fsr_v1_cmd_054_1,fsr_v1_sg_054,direct,nayi request curtain idhar udhar alfaaz,curtain,,,,malformed
+fsr_v1_cmd_054_2,fsr_v1_sg_054,compact,curtain kya phir ulta seedha,curtain,,,,malformed
+fsr_v1_cmd_054_3,fsr_v1_sg_054,polite,please curtain be rabt jumla tamam,curtain,,,,malformed
+fsr_v1_cmd_054_4,fsr_v1_sg_054,question,kya curtain phir aur magar random,curtain,,,,malformed
+fsr_v1_cmd_054_5,fsr_v1_sg_054,spoken,sunain curtain lafz tootay huay bas,curtain,,,,malformed
+fsr_v1_cmd_055_1,fsr_v1_sg_055,direct,nayi request AC idhar udhar alfaaz,air_conditioner,,,,malformed
+fsr_v1_cmd_055_2,fsr_v1_sg_055,compact,AC kya phir ulta seedha,air_conditioner,,,,malformed
+fsr_v1_cmd_055_3,fsr_v1_sg_055,polite,please AC be rabt jumla tamam,air_conditioner,,,,malformed
+fsr_v1_cmd_055_4,fsr_v1_sg_055,question,kya AC phir aur magar random,air_conditioner,,,,malformed
+fsr_v1_cmd_055_5,fsr_v1_sg_055,spoken,sunain AC lafz tootay huay bas,air_conditioner,,,,malformed
+fsr_v1_cmd_056_1,fsr_v1_sg_056,direct,nayi request heater idhar udhar alfaaz,heater,,,,malformed
+fsr_v1_cmd_056_2,fsr_v1_sg_056,compact,heater kya phir ulta seedha,heater,,,,malformed
+fsr_v1_cmd_056_3,fsr_v1_sg_056,polite,please heater be rabt jumla tamam,heater,,,,malformed
+fsr_v1_cmd_056_4,fsr_v1_sg_056,question,kya heater phir aur magar random,heater,,,,malformed
+fsr_v1_cmd_056_5,fsr_v1_sg_056,spoken,sunain heater lafz tootay huay bas,heater,,,,malformed
+fsr_v1_cmd_057_1,fsr_v1_sg_057,direct,nayi request television idhar udhar alfaaz,television,,,,malformed
+fsr_v1_cmd_057_2,fsr_v1_sg_057,compact,television kya phir ulta seedha,television,,,,malformed
+fsr_v1_cmd_057_3,fsr_v1_sg_057,polite,please television be rabt jumla tamam,television,,,,malformed
+fsr_v1_cmd_057_4,fsr_v1_sg_057,question,kya television phir aur magar random,television,,,,malformed
+fsr_v1_cmd_057_5,fsr_v1_sg_057,spoken,sunain television lafz tootay huay bas,television,,,,malformed
+fsr_v1_cmd_058_1,fsr_v1_sg_058,direct,nayi request door lock idhar udhar alfaaz,door_lock,,,,malformed
+fsr_v1_cmd_058_2,fsr_v1_sg_058,compact,doorlock kya phir ulta seedha,door_lock,,,,malformed
+fsr_v1_cmd_058_3,fsr_v1_sg_058,polite,please door lock be rabt jumla tamam,door_lock,,,,malformed
+fsr_v1_cmd_058_4,fsr_v1_sg_058,question,kya door lock phir aur magar random,door_lock,,,,malformed
+fsr_v1_cmd_058_5,fsr_v1_sg_058,spoken,sunain door lock lafz tootay huay bas,door_lock,,,,malformed
+fsr_v1_cmd_059_1,fsr_v1_sg_059,direct,nayi request camera idhar udhar alfaaz,camera,,,,malformed
+fsr_v1_cmd_059_2,fsr_v1_sg_059,compact,camera kya phir ulta seedha,camera,,,,malformed
+fsr_v1_cmd_059_3,fsr_v1_sg_059,polite,please camera be rabt jumla tamam,camera,,,,malformed
+fsr_v1_cmd_059_4,fsr_v1_sg_059,question,kya camera phir aur magar random,camera,,,,malformed
+fsr_v1_cmd_059_5,fsr_v1_sg_059,spoken,sunain camera lafz tootay huay bas,camera,,,,malformed
+fsr_v1_cmd_060_1,fsr_v1_sg_060,direct,nayi request speaker idhar udhar alfaaz,speaker,,,,malformed
+fsr_v1_cmd_060_2,fsr_v1_sg_060,compact,speaker kya phir ulta seedha,speaker,,,,malformed
+fsr_v1_cmd_060_3,fsr_v1_sg_060,polite,please speaker be rabt jumla tamam,speaker,,,,malformed
+fsr_v1_cmd_060_4,fsr_v1_sg_060,question,kya speaker phir aur magar random,speaker,,,,malformed
+fsr_v1_cmd_060_5,fsr_v1_sg_060,spoken,sunain speaker lafz tootay huay bas,speaker,,,,malformed

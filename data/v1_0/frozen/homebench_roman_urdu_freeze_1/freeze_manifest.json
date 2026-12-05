@@ -1,0 +1,21 @@
+{
+  "status": "ai_checked_dataset_frozen",
+  "reviewer": "Codex (AI)",
+  "review_date": "2026-11-25",
+  "command_count": 100,
+  "semantic_group_count": 50,
+  "category_counts": {
+    "VS": 20,
+    "IS": 20,
+    "VM": 20,
+    "IM": 20,
+    "MM": 20
+  },
+  "independent_human_review": false,
+  "sha256": {
+    "test_commands.csv": "49af027198c54bb3d1925a40ca328b7cd75d5bb7576232eacaf1f2fb3b91f022",
+    "homebench_roman_urdu_candidate.csv": "65433c23f8dd1db0f72aada1e12278659cf560c1bf602fb4c5247a126dec999f",
+    "homebench_roman_urdu_development.csv": "ff4ece298d0fcd064b2acd7a39092de23bd11b97a3725b5637ac05c9b77c0cb8",
+    "virtual_home_v1_0_candidate.json": "5c9c65b9e1ab7af1f774d7e8a39c74804313796ff02d629023b5c2f65be6b574"
+  }
+}

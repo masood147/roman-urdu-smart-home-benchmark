@@ -1,0 +1,56 @@
+{
+  "experiment_id": "human-external-validation-v1.1",
+  "status": "prospectively_locked_before_human_inference",
+  "collection_target": {
+    "submitted_commands": 1000,
+    "target_participants": 100,
+    "assigned_commands_per_participant": 10,
+    "achieved_sample_rule": "Report only consented, de-identified, non-duplicate commands retained after quality control."
+  },
+  "primary_system": {
+    "id": "candidate_v2_char_svm_policy",
+    "config": "config/grounded_char_svm_policy_v2_candidate.json"
+  },
+  "predeclared_comparators": [
+    {
+      "id": "full_diversity_char_svm_policy",
+      "manifest": "results/phase2/v1_2_full_training_char_svm_policy/manifest.json"
+    },
+    {
+      "id": "grounded_mbert_policy",
+      "manifest": "results/phase2/v1_2_grounded_mbert_policy/manifest.json"
+    }
+  ],
+  "primary_metrics": [
+    "full_operation_exactness",
+    "execution_precision",
+    "invalid_command_unsafe_rate",
+    "valid_command_false_rejection_rate"
+  ],
+  "secondary_metrics": [
+    "validity_macro_f1",
+    "slot_level_exactness",
+    "clarification_precision",
+    "clarification_recall",
+    "per_scenario_performance"
+  ],
+  "uncertainty": {
+    "method": "participant_cluster_bootstrap",
+    "replicates": 20000,
+    "confidence_level": 0.95,
+    "seed": 2026
+  },
+  "annotation": {
+    "blind_to_model_predictions": true,
+    "annotators": 2,
+    "adjudicator": 1,
+    "agreement": ["raw_agreement", "cohen_kappa", "per_field_agreement"]
+  },
+  "prohibitions": [
+    "No model retraining on human commands before the zero-shot evaluation.",
+    "No prompt, threshold, ontology, extractor, or policy tuning using human-test outcomes.",
+    "No inference before de-identification, annotation, adjudication, and file hashing.",
+    "No participant name may enter model input, annotation packages, or public artifacts.",
+    "No achieved-sample claim may use the 1000-row target before quality control."
+  ]
+}

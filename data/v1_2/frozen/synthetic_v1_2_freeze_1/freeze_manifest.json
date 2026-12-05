@@ -1,0 +1,19 @@
+{
+  "freeze_id": "synthetic-v1.2-freeze-1",
+  "status": "frozen_development_not_authorized",
+  "candidate_sha256": "0715548a445cb8d1eb7c64603e92758c3d4a484867afb33e1a5f6114e0154098",
+  "source_manifest_sha256": "7bc5befa5f849af5429c13d6b647624d8647d4c430b9e273eadb0dd81584e775",
+  "development": {
+    "file": "development_commands.csv",
+    "commands": 5100,
+    "sha256": "02629b1b52679f76c0b404afc69131cbac9ab0f81bd40708b1685ad84a3a9d05"
+  },
+  "held_out_test": {
+    "file": "held_out_test_commands.csv",
+    "commands": 900,
+    "sha256": "9fe218b4477a7987f891d3537d01f071b5cd3d6a04ff5b1433aa0a9fb0e18bfe",
+    "locked": true
+  },
+  "test_paraphrase_family_unseen_during_development": true,
+  "post_test_tuning_prohibited": true
+}

@@ -1,0 +1,35 @@
+{
+  "status": "candidate_pending_human_review",
+  "locations": ["living_room", "bedroom", "kitchen", "dining_room", "study", "hallway", "garage", "patio", "main_entrance", "back_entrance"],
+  "device_locations": {
+    "light": ["living_room", "bedroom", "kitchen", "dining_room", "study", "hallway", "garage", "patio", "main_entrance", "back_entrance"],
+    "fan": ["living_room", "bedroom", "kitchen", "dining_room", "study", "patio"],
+    "smart_plug": ["living_room", "bedroom", "kitchen", "study", "garage", "patio"],
+    "curtain": ["living_room", "bedroom", "dining_room", "study", "patio"],
+    "air_conditioner": ["living_room", "bedroom", "dining_room", "study"],
+    "heater": ["living_room", "bedroom", "study", "garage"],
+    "television": ["living_room", "bedroom", "dining_room"],
+    "door_lock": ["main_entrance", "back_entrance", "garage"],
+    "camera": ["living_room", "garage", "patio", "main_entrance", "back_entrance"],
+    "thermostat": ["living_room", "bedroom", "dining_room", "study"],
+    "speaker": ["living_room", "bedroom", "kitchen", "dining_room", "study", "patio"]
+  },
+  "capabilities": {
+    "light": {"turn_on": null, "turn_off": null, "set_brightness": {"values": [20, 50, 80, 100]}},
+    "fan": {"turn_on": null, "turn_off": null, "set_speed": {"values": [1, 3, 4, 5]}},
+    "smart_plug": {"turn_on": null, "turn_off": null},
+    "curtain": {"open": null, "close": null, "set_position": {"values": [25, 50, 75, 100]}},
+    "air_conditioner": {"turn_on": null, "turn_off": null, "set_temperature": {"values": [18, 22, 24, 30]}, "set_mode": {"values": ["cool", "dry", "fan", "heat"]}},
+    "heater": {"turn_on": null, "turn_off": null, "set_temperature": {"values": [18, 24, 30, 32]}},
+    "television": {"turn_on": null, "turn_off": null, "set_volume": {"values": [10, 40, 70, 90]}, "set_channel": {"values": [1, 10, 50, 100]}},
+    "door_lock": {"lock": null, "unlock": null},
+    "camera": {"turn_on": null, "turn_off": null, "start_recording": null, "stop_recording": null},
+    "thermostat": {"set_temperature": {"values": [18, 22, 24, 30]}},
+    "speaker": {"turn_on": null, "turn_off": null, "set_volume": {"values": [10, 40, 70, 90]}, "play": null, "pause": null}
+  },
+  "invalid_parameter_values": {
+    "set_brightness": [-10, 150], "set_speed": [0, 9], "set_position": [-20, 140],
+    "set_temperature": [5, 45], "set_mode": ["heatwave", "turbo"],
+    "set_volume": [-5, 120], "set_channel": [0, 10000]
+  }
+}

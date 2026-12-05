@@ -1,0 +1,355 @@
+{
+  "row_count": 219,
+  "group_count": 68,
+  "split_counts": {
+    "train": 138,
+    "validation": 44,
+    "test": 37
+  },
+  "severity_counts": {
+    "critical": 0,
+    "high": 0,
+    "warning": 15,
+    "informational": 3
+  },
+  "passes_hard_leakage_gate": true,
+  "findings": [
+    {
+      "severity": "informational",
+      "type": "semantic_class_crosses_splits",
+      "key": "light|set_brightness|brightness|invalid_parameter",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "groups": [
+        "vg_017",
+        "vg_019",
+        "vg_032",
+        "vg_034",
+        "vg_035",
+        "vg_060",
+        "vg_062",
+        "vg_063",
+        "vg_064",
+        "vg_065"
+      ],
+      "row_count": 24
+    },
+    {
+      "severity": "informational",
+      "type": "semantic_class_crosses_splits",
+      "key": "light|set_brightness|brightness|valid",
+      "splits": [
+        "test",
+        "train",
+        "validation"
+      ],
+      "groups": [
+        "vg_005",
+        "vg_021",
+        "vg_022",
+        "vg_026",
+        "vg_027",
+        "vg_044",
+        "vg_045",
+        "vg_048",
+        "vg_049",
+        "vg_050",
+        "vg_051",
+        "vg_056",
+        "vg_057",
+        "vg_058",
+        "vg_059"
+      ],
+      "row_count": 46
+    },
+    {
+      "severity": "informational",
+      "type": "semantic_class_crosses_splits",
+      "key": "|||malformed",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "groups": [
+        "vg_020",
+        "vg_068"
+      ],
+      "row_count": 7
+    },
+    {
+      "severity": "warning",
+      "type": "surface_template_crosses_splits",
+      "key": "<device> adjust kar do",
+      "splits": [
+        "test",
+        "train",
+        "validation"
+      ],
+      "groups": [
+        "vg_010",
+        "vg_011",
+        "vg_028"
+      ],
+      "row_count": 3
+    },
+    {
+      "severity": "warning",
+      "type": "surface_template_crosses_splits",
+      "key": "<device> brightness <value> kar do",
+      "splits": [
+        "test",
+        "train",
+        "validation"
+      ],
+      "groups": [
+        "vg_005",
+        "vg_016",
+        "vg_017",
+        "vg_021",
+        "vg_022",
+        "vg_026",
+        "vg_027",
+        "vg_031",
+        "vg_032"
+      ],
+      "row_count": 13
+    },
+    {
+      "severity": "warning",
+      "type": "surface_template_crosses_splits",
+      "key": "<device> brightness <value> karo",
+      "splits": [
+        "train",
+        "validation"
+      ],
+      "groups": [
+        "vg_016",
+        "vg_021",
+        "vg_022",
+        "vg_026",
+        "vg_027",
+        "vg_032"
+      ],
+      "row_count": 6
+    },
+    {
+      "severity": "warning",
+      "type": "surface_template_crosses_splits",
+      "key": "<device> chala do",
+      "splits": [
+        "test",
+        "validation"
+      ],
+      "groups": [
+        "vg_003",
+        "vg_007",
+        "vg_014"
+      ],
+      "row_count": 5
+    },
+    {
+      "severity": "warning",
+      "type": "surface_template_crosses_splits",
+      "key": "<device> change kar do",
+      "splits": [
+        "test",
+        "validation"
+      ],
+      "groups": [
+        "vg_010",
+        "vg_011"
+      ],
+      "row_count": 2
+    },
+    {
+      "severity": "warning",
+      "type": "surface_template_crosses_splits",
+      "key": "<device> ki brightness <value> kar do",
+      "splits": [
+        "test",
+        "train",
+        "validation"
+      ],
+      "groups": [
+        "vg_005",
+        "vg_021",
+        "vg_022",
+        "vg_026",
+        "vg_027"
+      ],
+      "row_count": 5
+    },
+    {
+      "severity": "warning",
+      "type": "surface_template_crosses_splits",
+      "key": "<device> on kar do",
+      "splits": [
+        "test",
+        "train",
+        "validation"
+      ],
+      "groups": [
+        "vg_001",
+        "vg_003",
+        "vg_014",
+        "vg_030"
+      ],
+      "row_count": 10
+    },
+    {
+      "severity": "warning",
+      "type": "surface_template_crosses_splits",
+      "key": "<device> speed <value> kar do",
+      "splits": [
+        "train",
+        "validation"
+      ],
+      "groups": [
+        "vg_006",
+        "vg_018",
+        "vg_023",
+        "vg_024"
+      ],
+      "row_count": 7
+    },
+    {
+      "severity": "warning",
+      "type": "surface_template_crosses_splits",
+      "key": "<location> <device> brightness <value> kar do",
+      "splits": [
+        "test",
+        "train",
+        "validation"
+      ],
+      "groups": [
+        "vg_044",
+        "vg_045",
+        "vg_048",
+        "vg_049",
+        "vg_050",
+        "vg_051",
+        "vg_056",
+        "vg_057",
+        "vg_058",
+        "vg_059",
+        "vg_060",
+        "vg_063"
+      ],
+      "row_count": 22
+    },
+    {
+      "severity": "warning",
+      "type": "surface_template_crosses_splits",
+      "key": "<location> <device> on kar do",
+      "splits": [
+        "train",
+        "validation"
+      ],
+      "groups": [
+        "vg_007",
+        "vg_036",
+        "vg_037",
+        "vg_040",
+        "vg_041"
+      ],
+      "row_count": 8
+    },
+    {
+      "severity": "warning",
+      "type": "surface_template_crosses_splits",
+      "key": "<location> <device> speed <value> kar do",
+      "splits": [
+        "test",
+        "train",
+        "validation"
+      ],
+      "groups": [
+        "vg_046",
+        "vg_047",
+        "vg_052",
+        "vg_053",
+        "vg_054",
+        "vg_055",
+        "vg_061",
+        "vg_067"
+      ],
+      "row_count": 15
+    },
+    {
+      "severity": "warning",
+      "type": "surface_template_crosses_splits",
+      "key": "please <device> on kar dein",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "groups": [
+        "vg_001",
+        "vg_014"
+      ],
+      "row_count": 2
+    },
+    {
+      "severity": "warning",
+      "type": "surface_template_crosses_splits",
+      "key": "please <location> <device> on kar dein",
+      "splits": [
+        "train",
+        "validation"
+      ],
+      "groups": [
+        "vg_007",
+        "vg_037",
+        "vg_040",
+        "vg_041"
+      ],
+      "row_count": 4
+    },
+    {
+      "severity": "warning",
+      "type": "surface_template_crosses_splits",
+      "key": "please <location> <device> speed <value> set karo",
+      "splits": [
+        "train",
+        "validation"
+      ],
+      "groups": [
+        "vg_046",
+        "vg_047",
+        "vg_052",
+        "vg_053",
+        "vg_054",
+        "vg_055",
+        "vg_061"
+      ],
+      "row_count": 7
+    },
+    {
+      "severity": "warning",
+      "type": "surface_template_crosses_splits",
+      "key": "please <location> ki <device> brightness <value> set karo",
+      "splits": [
+        "test",
+        "train",
+        "validation"
+      ],
+      "groups": [
+        "vg_044",
+        "vg_045",
+        "vg_048",
+        "vg_049",
+        "vg_050",
+        "vg_051",
+        "vg_056",
+        "vg_057",
+        "vg_058",
+        "vg_059",
+        "vg_060",
+        "vg_063"
+      ],
+      "row_count": 12
+    }
+  ]
+}

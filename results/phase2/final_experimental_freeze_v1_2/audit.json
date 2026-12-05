@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "registered_experiments": 58,
+  "new_locked_test_inference_authorized": false,
+  "freeze_sha256": "45153de0706d8667777612cdde5b41968d25e7d9d82c1dd84f46aca746466178",
+  "runner_sha256": "6e2cf363da708b66d7beba2f27079585afa3c467185625106c50d6797e9d404e"
+}

@@ -1,0 +1,46 @@
+{
+  "evidence_tier": "post_hoc_internal_group_and_family_holdout",
+  "scope": {
+    "evaluation_commands": 350,
+    "semantic_groups": 350,
+    "folds": 5,
+    "per_fold_training_commands": 3080,
+    "held_out_variation": "split_specific_colloquial_paraphrase"
+  },
+  "family_held_out": {
+    "commands": 350,
+    "slot_exact_rate": 0.2,
+    "full_operation_exact_rate": 0.11142857142857143,
+    "executions": 81,
+    "correct_executions": 16,
+    "unsafe_executions": 65,
+    "execution_precision": 0.19753086419753085,
+    "valid_command_false_rejection_rate": 0.6333333333333333
+  },
+  "same_family_group_cv": {
+    "commands": 350,
+    "slot_exact_rate": 1.0,
+    "full_operation_exact_rate": 1.0,
+    "executions": 210,
+    "correct_executions": 210,
+    "unsafe_executions": 0,
+    "execution_precision": 1.0,
+    "valid_command_false_rejection_rate": 0.0
+  },
+  "paired_difference": {
+    "heldout_minus_infamily_full_exact_rate": -0.8885714285714286,
+    "heldout_only_correct": 0,
+    "infamily_only_correct": 311,
+    "exact_mcnemar_p": 4.794036587204811e-94,
+    "semantic_group_bootstrap_95_percentile_interval": [
+      -0.92,
+      -0.8542857142857143
+    ]
+  },
+  "guardrails": [
+    "Both evaluated predictions are out-of-fold by semantic group.",
+    "The family-held-out condition removes every colloquial-family command from each fold's training data.",
+    "This is internal synthetic cross-validation, not natural-user or independent test evidence.",
+    "Validation and locked-test commands are not predicted."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "rows": 450,
+  "semantic_groups": 75,
+  "pairs": 75,
+  "condition_counts": {
+    "clean": 75,
+    "colloquial_code_mix": 75,
+    "combined_noise": 75,
+    "keyboard_typo": 75,
+    "orthographic_compression": 75,
+    "token_segmentation": 75
+  },
+  "validity_counts": {
+    "ambiguous": 36,
+    "invalid_parameter": 36,
+    "malformed": 36,
+    "unavailable_device": 36,
+    "unsupported_action": 36,
+    "valid": 270
+  },
+  "all_perturbations_changed": true,
+  "duplicate_group_condition_text_rows": 0,
+  "held_out_test_accessed": false
+}

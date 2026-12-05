@@ -1,0 +1,13 @@
+{
+  "activated_utc": "2026-11-19T05:22:42.531741+00:00",
+  "activation_id": "pilot-v0.4.0-activation-1",
+  "approval_source": "researcher_explicit_chat_authorization",
+  "approval_text": "I approve freeze `pilot-v0.4.0-candidate-freeze-1` as the candidate dataset for the controlled pilot, with the documented synthetic-data and annotation limitations.",
+  "candidate_activation_authorized": true,
+  "dataset_version": "pilot-0.4.0-candidate",
+  "final_experiment_authorized": false,
+  "freeze_id": "pilot-v0.4.0-candidate-freeze-1",
+  "freeze_manifest_sha256": "f56c782a7bbed5aa48c697ac61d8d4465294ba6d5d8a7411ac9b2c0e9335c651",
+  "held_out_test_processed": false,
+  "status": "active_for_controlled_pilot_test_locked"
+}

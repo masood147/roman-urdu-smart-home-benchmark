@@ -1,0 +1,35 @@
+{
+  "dataset_version": "pilot-0.2.0",
+  "row_count": 120,
+  "variation_group_count": 35,
+  "source_type": {
+    "synthetic_manual": 120
+  },
+  "split": {
+    "test": 22,
+    "train": 72,
+    "validation": 26
+  },
+  "validity": {
+    "ambiguous": 16,
+    "invalid_parameter": 12,
+    "malformed": 4,
+    "unavailable_device": 8,
+    "unsupported_action": 8,
+    "valid": 72
+  },
+  "variation_type": {
+    "abbreviation": 9,
+    "canonical": 24,
+    "code_mixed": 5,
+    "lexical_variant": 11,
+    "malformed_noise": 4,
+    "numeric_word": 14,
+    "paraphrase": 6,
+    "politeness": 6,
+    "token_deletion": 4,
+    "vague_verb": 5,
+    "vowel_omission": 7,
+    "word_join": 25
+  }
+}

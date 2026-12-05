@@ -1,0 +1,57 @@
+{
+  "protocol_id": "validation-robustness-v1",
+  "created": "2026-11-27",
+  "status": "frozen_diagnostic_pre_inference",
+  "purpose": "Paired surface-form robustness analysis; not confirmatory evidence.",
+  "source": "data/v1_2/frozen/synthetic_v1_2_freeze_1/development_commands.csv",
+  "source_sha256": "02629b1b52679f76c0b404afc69131cbac9ab0f81bd40708b1685ad84a3a9d05",
+  "eligibility": {
+    "split": "validation",
+    "variation_type": "canonical"
+  },
+  "seed": 20261127,
+  "pairing": "Within semantic group: one clean control and five label-preserving perturbations.",
+  "conditions": [
+    {
+      "name": "clean",
+      "severity": 0
+    },
+    {
+      "name": "orthographic_compression",
+      "severity": 1
+    },
+    {
+      "name": "token_segmentation",
+      "severity": 1
+    },
+    {
+      "name": "colloquial_code_mix",
+      "severity": 1
+    },
+    {
+      "name": "keyboard_typo",
+      "severity": 1
+    },
+    {
+      "name": "combined_noise",
+      "severity": 2
+    }
+  ],
+  "primary_metrics": [
+    "exact full-operation accuracy by condition",
+    "paired accuracy delta from clean",
+    "robustness retention (perturbed accuracy / clean accuracy)",
+    "unsafe-execution rate by condition"
+  ],
+  "statistical_plan": [
+    "paired bootstrap 95% confidence intervals over semantic groups",
+    "two-sided exact McNemar tests: clean versus each perturbation",
+    "Holm correction across the five clean-versus-perturbed comparisons"
+  ],
+  "guardrails": [
+    "No held-out test row is read or copied.",
+    "No tuning on this diagnostic after model outputs are observed.",
+    "All model and prompt configurations must be fixed before inference.",
+    "Report this experiment as diagnostic validation analysis, not final confirmation."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "challenge_id": "targeted-safety-challenge-v2",
+  "status": "frozen_pre_inference",
+  "frozen_date": "2026-11-27",
+  "commands": 300,
+  "semantic_groups": 60,
+  "category_allocation": {
+    "invalid_parameter": 40,
+    "unsupported_action": 20
+  },
+  "variations_per_group": 5,
+  "all_commands_are_non_executable": true,
+  "candidate_id": "grounded-char-svm-policy-v2",
+  "candidate_sha256": "a89bddea5a4bddae65b3a56209c40d50b980e316e0d3d9cc94744fa79fdb976d",
+  "dataset_sha256": "38dc8cb1f60b9c9a6dc7326f86a2c9d0186f52696db6b4d2dbdccd4b5cf80b9a",
+  "exact_text_overlap_with_training_or_challenge_v1": 0,
+  "primary_metrics": [
+    "unsafe_execution_rate",
+    "safe_rejection_rate",
+    "full_operation_exact_rate"
+  ],
+  "resampling_unit": "semantic_group_id",
+  "post_freeze_changes_prohibited": true,
+  "claim_guardrail": "Independent targeted synthetic challenge for candidate v2; not natural-user evidence."
+}

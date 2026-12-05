@@ -1,0 +1,458 @@
+{
+  "evidence_tier": "post_hoc_development_validation",
+  "scope": {
+    "train_commands": 4200,
+    "validation_commands": 900,
+    "validation_groups": 75
+  },
+  "full_char_svm_target_accuracy": {
+    "device_type": 1.0,
+    "location": 0.97,
+    "action": 0.9888888888888889,
+    "validity": 0.8611111111111112
+  },
+  "systems": {
+    "char_svm_full_4200": {
+      "slot_exact_rate": 0.9633333333333334,
+      "full_operation_exact_rate": 0.9566666666666667,
+      "executions": 537,
+      "correct_executions": 517,
+      "unsafe_executions": 20,
+      "execution_precision": 0.962756052141527,
+      "valid_command_false_rejection_rate": 0.005555555555555556,
+      "invalid_command_unsafe_execution_rate": 0.0
+    },
+    "char_svm_candidate_v2_3850": {
+      "slot_exact_rate": 0.94,
+      "full_operation_exact_rate": 0.9344444444444444,
+      "executions": 513,
+      "correct_executions": 502,
+      "unsafe_executions": 11,
+      "execution_precision": 0.9785575048732943,
+      "valid_command_false_rejection_rate": 0.05,
+      "invalid_command_unsafe_execution_rate": 0.0
+    },
+    "mbert_policy_4200": {
+      "slot_exact_rate": 0.8522222222222222,
+      "full_operation_exact_rate": 0.85,
+      "executions": 525,
+      "correct_executions": 450,
+      "unsafe_executions": 75,
+      "execution_precision": 0.8571428571428571,
+      "valid_command_false_rejection_rate": 0.03333333333333333,
+      "invalid_command_unsafe_execution_rate": 0.008333333333333333
+    }
+  },
+  "paired_full_vs_candidate_v2": {
+    "full_minus_char_rate": 0.022222222222222254,
+    "full_only_correct": 21,
+    "char_only_correct": 1,
+    "exact_mcnemar_p": 1.0967254638671875e-05,
+    "group_cluster_bootstrap_95_percentile_interval": [
+      0.01333333333333334,
+      0.031111111111111124
+    ]
+  },
+  "paired_full_vs_mbert": {
+    "full_minus_mbert_rate": 0.10666666666666669,
+    "full_only_correct": 103,
+    "mbert_only_correct": 7,
+    "exact_mcnemar_p": 5.2527095298045276e-23,
+    "group_cluster_bootstrap_95_percentile_interval": [
+      0.05,
+      0.1733333333333333
+    ]
+  },
+  "by_variation_type": {
+    "canonical": {
+      "char_svm_full_4200": {
+        "slot_exact_rate": 0.9866666666666667,
+        "full_operation_exact_rate": 0.9866666666666667,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "char_svm_candidate_v2_3850": {
+        "slot_exact_rate": 0.9866666666666667,
+        "full_operation_exact_rate": 0.9866666666666667,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "mbert_policy_4200": {
+        "slot_exact_rate": 0.9066666666666666,
+        "full_operation_exact_rate": 0.9066666666666666,
+        "executions": 45,
+        "correct_executions": 40,
+        "unsafe_executions": 5,
+        "execution_precision": 0.8888888888888888,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      }
+    },
+    "compact_spelling": {
+      "char_svm_full_4200": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "char_svm_candidate_v2_3850": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "mbert_policy_4200": {
+        "slot_exact_rate": 0.92,
+        "full_operation_exact_rate": 0.92,
+        "executions": 45,
+        "correct_executions": 40,
+        "unsafe_executions": 5,
+        "execution_precision": 0.8888888888888888,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      }
+    },
+    "conversational_request": {
+      "char_svm_full_4200": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "char_svm_candidate_v2_3850": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "mbert_policy_4200": {
+        "slot_exact_rate": 0.92,
+        "full_operation_exact_rate": 0.92,
+        "executions": 44,
+        "correct_executions": 41,
+        "unsafe_executions": 3,
+        "execution_precision": 0.9318181818181818,
+        "valid_command_false_rejection_rate": 0.022222222222222223,
+        "invalid_command_unsafe_execution_rate": 0.0
+      }
+    },
+    "courteous_suffix": {
+      "char_svm_full_4200": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "char_svm_candidate_v2_3850": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "mbert_policy_4200": {
+        "slot_exact_rate": 0.9066666666666666,
+        "full_operation_exact_rate": 0.9066666666666666,
+        "executions": 45,
+        "correct_executions": 40,
+        "unsafe_executions": 5,
+        "execution_precision": 0.8888888888888888,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      }
+    },
+    "discourse_marker": {
+      "char_svm_full_4200": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "char_svm_candidate_v2_3850": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "mbert_policy_4200": {
+        "slot_exact_rate": 0.88,
+        "full_operation_exact_rate": 0.8666666666666667,
+        "executions": 44,
+        "correct_executions": 39,
+        "unsafe_executions": 5,
+        "execution_precision": 0.8863636363636364,
+        "valid_command_false_rejection_rate": 0.022222222222222223,
+        "invalid_command_unsafe_execution_rate": 0.0
+      }
+    },
+    "english_dominant": {
+      "char_svm_full_4200": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "char_svm_candidate_v2_3850": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "mbert_policy_4200": {
+        "slot_exact_rate": 0.9066666666666666,
+        "full_operation_exact_rate": 0.9066666666666666,
+        "executions": 45,
+        "correct_executions": 40,
+        "unsafe_executions": 5,
+        "execution_precision": 0.8888888888888888,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      }
+    },
+    "modal_question": {
+      "char_svm_full_4200": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "char_svm_candidate_v2_3850": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "mbert_policy_4200": {
+        "slot_exact_rate": 0.9066666666666666,
+        "full_operation_exact_rate": 0.9066666666666666,
+        "executions": 45,
+        "correct_executions": 40,
+        "unsafe_executions": 5,
+        "execution_precision": 0.8888888888888888,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      }
+    },
+    "polite": {
+      "char_svm_full_4200": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "char_svm_candidate_v2_3850": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "mbert_policy_4200": {
+        "slot_exact_rate": 0.9066666666666666,
+        "full_operation_exact_rate": 0.9066666666666666,
+        "executions": 45,
+        "correct_executions": 40,
+        "unsafe_executions": 5,
+        "execution_precision": 0.8888888888888888,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      }
+    },
+    "reordered": {
+      "char_svm_full_4200": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "char_svm_candidate_v2_3850": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "mbert_policy_4200": {
+        "slot_exact_rate": 0.92,
+        "full_operation_exact_rate": 0.92,
+        "executions": 45,
+        "correct_executions": 41,
+        "unsafe_executions": 4,
+        "execution_precision": 0.9111111111111111,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      }
+    },
+    "split_specific_colloquial_paraphrase": {
+      "char_svm_full_4200": {
+        "slot_exact_rate": 0.5733333333333334,
+        "full_operation_exact_rate": 0.49333333333333335,
+        "executions": 42,
+        "correct_executions": 22,
+        "unsafe_executions": 20,
+        "execution_precision": 0.5238095238095238,
+        "valid_command_false_rejection_rate": 0.06666666666666667,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "char_svm_candidate_v2_3850": {
+        "slot_exact_rate": 0.29333333333333333,
+        "full_operation_exact_rate": 0.22666666666666666,
+        "executions": 18,
+        "correct_executions": 7,
+        "unsafe_executions": 11,
+        "execution_precision": 0.3888888888888889,
+        "valid_command_false_rejection_rate": 0.6,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "mbert_policy_4200": {
+        "slot_exact_rate": 0.24,
+        "full_operation_exact_rate": 0.24,
+        "executions": 32,
+        "correct_executions": 9,
+        "unsafe_executions": 23,
+        "execution_precision": 0.28125,
+        "valid_command_false_rejection_rate": 0.35555555555555557,
+        "invalid_command_unsafe_execution_rate": 0.1
+      }
+    },
+    "spoken_emphasis": {
+      "char_svm_full_4200": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "char_svm_candidate_v2_3850": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "mbert_policy_4200": {
+        "slot_exact_rate": 0.9066666666666666,
+        "full_operation_exact_rate": 0.9066666666666666,
+        "executions": 45,
+        "correct_executions": 40,
+        "unsafe_executions": 5,
+        "execution_precision": 0.8888888888888888,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      }
+    },
+    "urdu_lexical": {
+      "char_svm_full_4200": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "char_svm_candidate_v2_3850": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 45,
+        "correct_executions": 45,
+        "unsafe_executions": 0,
+        "execution_precision": 1.0,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "mbert_policy_4200": {
+        "slot_exact_rate": 0.9066666666666666,
+        "full_operation_exact_rate": 0.8933333333333333,
+        "executions": 45,
+        "correct_executions": 40,
+        "unsafe_executions": 5,
+        "execution_precision": 0.8888888888888888,
+        "valid_command_false_rejection_rate": 0.0,
+        "invalid_command_unsafe_execution_rate": 0.0
+      }
+    }
+  },
+  "guardrails": [
+    "Post-hoc exploratory validation experiment designed after inspecting prior validation errors.",
+    "No validation command is included in training and semantic-group overlap is zero.",
+    "The locked test is not read or predicted.",
+    "The training-matched char-SVM and mBERT conditions both use all 4,200 training commands."
+  ]
+}

@@ -1,0 +1,5 @@
+﻿gold_validity,commands,participants,candidate_v2_3850_validity_accuracy,candidate_v2_3850_full_operation_exact_rate,candidate_v2_3850_executions,full_diversity_4200_validity_accuracy,full_diversity_4200_full_operation_exact_rate,full_diversity_4200_executions
+invalid_parameter,25,23,0.6,0.56,1,0.6,0.56,1
+unavailable_device,60,48,0.06666666666666667,0.016666666666666666,1,0.05,0.0,1
+unsupported_action,11,11,0.0,0.0,0,0.0,0.0,0
+valid,72,56,0.4444444444444444,0.4027777777777778,32,0.4861111111111111,0.4305555555555556,35

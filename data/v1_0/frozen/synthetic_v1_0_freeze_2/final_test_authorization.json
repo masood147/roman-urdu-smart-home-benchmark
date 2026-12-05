@@ -1,0 +1,11 @@
+{
+  "authorization_date": "2026-11-19",
+  "authorization_id": "synthetic-v1.0-freeze-2-final-evaluation-1",
+  "authorization_source": "current Codex conversation",
+  "authorization_text": "ab ham models ko in tamam commands py run krty hein aur jo results aayeingy unko save krein gy aur apny research document ma likhein gy",
+  "authorized_by": "researcher",
+  "consumed": true,
+  "freeze_id": "synthetic-v1.0-freeze-2",
+  "result_manifest": "results\\phase2\\final_synthetic_v1_0_freeze_2\\run_manifest.json",
+  "scope": "one prediction run of the already-trained saved models across train, validation, and held-out test; held-out outcomes are final and cannot be used for tuning"
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": "0.3.0-candidate",
+  "base_dataset_version": "pilot-0.2.0",
+  "target_home_config": "config/versions/virtual_home_v0_2_candidate.json",
+  "status": "candidate_not_active",
+  "columns": [
+    "command_id",
+    "command_text",
+    "canonical_intent",
+    "device",
+    "location",
+    "device_id",
+    "action",
+    "parameter_name",
+    "parameter_value",
+    "validity",
+    "ambiguity_type",
+    "expected_response",
+    "expected_state",
+    "variation_group_id",
+    "variation_type",
+    "source_type",
+    "split"
+  ],
+  "allowed_validity": [
+    "valid",
+    "ambiguous",
+    "unavailable_device",
+    "unsupported_action",
+    "invalid_parameter",
+    "malformed"
+  ],
+  "allowed_ambiguity_types": [
+    "none",
+    "missing_action",
+    "unclear_action",
+    "missing_device",
+    "missing_parameter",
+    "multiple_matching_devices",
+    "conflicting_locations"
+  ],
+  "resolution_policy": {
+    "unique_match_required_for_execution": true,
+    "location_required_when_type_has_multiple_devices": true,
+    "ambiguity_precedes_capability_and_parameter_validation": true,
+    "device_id_empty_for_non_unique_match": true
+  }
+}

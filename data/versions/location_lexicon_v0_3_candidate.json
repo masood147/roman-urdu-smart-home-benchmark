@@ -1,0 +1,27 @@
+{
+  "version": "0.3.0-candidate",
+  "status": "frozen_for_candidate_construction",
+  "locations": {
+    "living_room": {
+      "canonical_surface": "living room",
+      "documented_variants": ["living room", "livingroom"]
+    },
+    "bedroom": {
+      "canonical_surface": "bedroom",
+      "documented_variants": ["bedroom", "bed room"]
+    },
+    "kitchen": {
+      "canonical_surface": "kitchen",
+      "documented_variants": ["kitchen"]
+    },
+    "drawing_room": {
+      "canonical_surface": "drawing room",
+      "documented_variants": ["drawing room"]
+    }
+  },
+  "normalization_policy": {
+    "livingroom": "training-evidenced candidate only; no active rule added",
+    "bed room": "token separation preserved; no active rule added",
+    "test_examples_may_not_create_rules": true
+  }
+}

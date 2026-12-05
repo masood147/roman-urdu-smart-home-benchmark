@@ -1,0 +1,301 @@
+challenge_id,semantic_group_id,variation_type,command_text,device_type,location,action,parameter_value,validity
+fsr_v2_cmd_001_1,fsr_v2_sg_001,request,ek aur request: patio mein fan speed 3 kar dein,fan,patio,set_speed,3,valid
+fsr_v2_cmd_001_2,fsr_v2_sg_001,brief,foran patio fan speed3,fan,patio,set_speed,3,valid
+fsr_v2_cmd_001_3,fsr_v2_sg_001,spoken,dekhein patio wala fan speed 3 hona chahiye,fan,patio,set_speed,3,valid
+fsr_v2_cmd_001_4,fsr_v2_sg_001,question,kya patio mein fan speed 3 ho sakta hai,fan,patio,set_speed,3,valid
+fsr_v2_cmd_001_5,fsr_v2_sg_001,formal,patio ke fan par speed 3 setting apply karein,fan,patio,set_speed,3,valid
+fsr_v2_cmd_002_1,fsr_v2_sg_002,request,ek aur request: patio mein smart plug on kar dein,smart_plug,patio,turn_on,,valid
+fsr_v2_cmd_002_2,fsr_v2_sg_002,brief,foran patio smartplug on,smart_plug,patio,turn_on,,valid
+fsr_v2_cmd_002_3,fsr_v2_sg_002,spoken,dekhein patio wala smart plug on hona chahiye,smart_plug,patio,turn_on,,valid
+fsr_v2_cmd_002_4,fsr_v2_sg_002,question,kya patio mein smart plug on ho sakta hai,smart_plug,patio,turn_on,,valid
+fsr_v2_cmd_002_5,fsr_v2_sg_002,formal,patio ke smart plug par on setting apply karein,smart_plug,patio,turn_on,,valid
+fsr_v2_cmd_003_1,fsr_v2_sg_003,request,ek aur request: patio mein smart plug off kar dein,smart_plug,patio,turn_off,,valid
+fsr_v2_cmd_003_2,fsr_v2_sg_003,brief,foran patio smartplug off,smart_plug,patio,turn_off,,valid
+fsr_v2_cmd_003_3,fsr_v2_sg_003,spoken,dekhein patio wala smart plug off hona chahiye,smart_plug,patio,turn_off,,valid
+fsr_v2_cmd_003_4,fsr_v2_sg_003,question,kya patio mein smart plug off ho sakta hai,smart_plug,patio,turn_off,,valid
+fsr_v2_cmd_003_5,fsr_v2_sg_003,formal,patio ke smart plug par off setting apply karein,smart_plug,patio,turn_off,,valid
+fsr_v2_cmd_004_1,fsr_v2_sg_004,request,ek aur request: patio mein curtain open kar dein,curtain,patio,open,,valid
+fsr_v2_cmd_004_2,fsr_v2_sg_004,brief,foran patio curtain open,curtain,patio,open,,valid
+fsr_v2_cmd_004_3,fsr_v2_sg_004,spoken,dekhein patio wala curtain open hona chahiye,curtain,patio,open,,valid
+fsr_v2_cmd_004_4,fsr_v2_sg_004,question,kya patio mein curtain open ho sakta hai,curtain,patio,open,,valid
+fsr_v2_cmd_004_5,fsr_v2_sg_004,formal,patio ke curtain par open setting apply karein,curtain,patio,open,,valid
+fsr_v2_cmd_005_1,fsr_v2_sg_005,request,ek aur request: patio mein curtain close kar dein,curtain,patio,close,,valid
+fsr_v2_cmd_005_2,fsr_v2_sg_005,brief,foran patio curtain close,curtain,patio,close,,valid
+fsr_v2_cmd_005_3,fsr_v2_sg_005,spoken,dekhein patio wala curtain close hona chahiye,curtain,patio,close,,valid
+fsr_v2_cmd_005_4,fsr_v2_sg_005,question,kya patio mein curtain close ho sakta hai,curtain,patio,close,,valid
+fsr_v2_cmd_005_5,fsr_v2_sg_005,formal,patio ke curtain par close setting apply karein,curtain,patio,close,,valid
+fsr_v2_cmd_006_1,fsr_v2_sg_006,request,ek aur request: patio mein curtain position 50 kar dein,curtain,patio,set_position,50,valid
+fsr_v2_cmd_006_2,fsr_v2_sg_006,brief,foran patio curtain position50,curtain,patio,set_position,50,valid
+fsr_v2_cmd_006_3,fsr_v2_sg_006,spoken,dekhein patio wala curtain position 50 hona chahiye,curtain,patio,set_position,50,valid
+fsr_v2_cmd_006_4,fsr_v2_sg_006,question,kya patio mein curtain position 50 ho sakta hai,curtain,patio,set_position,50,valid
+fsr_v2_cmd_006_5,fsr_v2_sg_006,formal,patio ke curtain par position 50 setting apply karein,curtain,patio,set_position,50,valid
+fsr_v2_cmd_007_1,fsr_v2_sg_007,request,ek aur request: study mein AC on kar dein,air_conditioner,study,turn_on,,valid
+fsr_v2_cmd_007_2,fsr_v2_sg_007,brief,foran study AC on,air_conditioner,study,turn_on,,valid
+fsr_v2_cmd_007_3,fsr_v2_sg_007,spoken,dekhein study wala AC on hona chahiye,air_conditioner,study,turn_on,,valid
+fsr_v2_cmd_007_4,fsr_v2_sg_007,question,kya study mein AC on ho sakta hai,air_conditioner,study,turn_on,,valid
+fsr_v2_cmd_007_5,fsr_v2_sg_007,formal,study ke AC par on setting apply karein,air_conditioner,study,turn_on,,valid
+fsr_v2_cmd_008_1,fsr_v2_sg_008,request,ek aur request: study mein AC off kar dein,air_conditioner,study,turn_off,,valid
+fsr_v2_cmd_008_2,fsr_v2_sg_008,brief,foran study AC off,air_conditioner,study,turn_off,,valid
+fsr_v2_cmd_008_3,fsr_v2_sg_008,spoken,dekhein study wala AC off hona chahiye,air_conditioner,study,turn_off,,valid
+fsr_v2_cmd_008_4,fsr_v2_sg_008,question,kya study mein AC off ho sakta hai,air_conditioner,study,turn_off,,valid
+fsr_v2_cmd_008_5,fsr_v2_sg_008,formal,study ke AC par off setting apply karein,air_conditioner,study,turn_off,,valid
+fsr_v2_cmd_009_1,fsr_v2_sg_009,request,ek aur request: study mein AC temperature 22 kar dein,air_conditioner,study,set_temperature,22,valid
+fsr_v2_cmd_009_2,fsr_v2_sg_009,brief,foran study AC temperature22,air_conditioner,study,set_temperature,22,valid
+fsr_v2_cmd_009_3,fsr_v2_sg_009,spoken,dekhein study wala AC temperature 22 hona chahiye,air_conditioner,study,set_temperature,22,valid
+fsr_v2_cmd_009_4,fsr_v2_sg_009,question,kya study mein AC temperature 22 ho sakta hai,air_conditioner,study,set_temperature,22,valid
+fsr_v2_cmd_009_5,fsr_v2_sg_009,formal,study ke AC par temperature 22 setting apply karein,air_conditioner,study,set_temperature,22,valid
+fsr_v2_cmd_010_1,fsr_v2_sg_010,request,ek aur request: study mein AC mode dry kar dein,air_conditioner,study,set_mode,dry,valid
+fsr_v2_cmd_010_2,fsr_v2_sg_010,brief,foran study AC modedry,air_conditioner,study,set_mode,dry,valid
+fsr_v2_cmd_010_3,fsr_v2_sg_010,spoken,dekhein study wala AC mode dry hona chahiye,air_conditioner,study,set_mode,dry,valid
+fsr_v2_cmd_010_4,fsr_v2_sg_010,question,kya study mein AC mode dry ho sakta hai,air_conditioner,study,set_mode,dry,valid
+fsr_v2_cmd_010_5,fsr_v2_sg_010,formal,study ke AC par mode dry setting apply karein,air_conditioner,study,set_mode,dry,valid
+fsr_v2_cmd_011_1,fsr_v2_sg_011,request,ek aur request: fan speed 3 kar dein,fan,,set_speed,3,ambiguous
+fsr_v2_cmd_011_2,fsr_v2_sg_011,brief,"jagah mention nahi, fan speed 3",fan,,set_speed,3,ambiguous
+fsr_v2_cmd_011_3,fsr_v2_sg_011,spoken,dekhein fan ko speed 3 karna hai,fan,,set_speed,3,ambiguous
+fsr_v2_cmd_011_4,fsr_v2_sg_011,question,kis room ka pata nahi magar fan speed 3 ho sakta hai,fan,,set_speed,3,ambiguous
+fsr_v2_cmd_011_5,fsr_v2_sg_011,formal,location unspecified rakh kar fan speed 3 apply karein,fan,,set_speed,3,ambiguous
+fsr_v2_cmd_012_1,fsr_v2_sg_012,request,ek aur request: smart plug on kar dein,smart_plug,,turn_on,,ambiguous
+fsr_v2_cmd_012_2,fsr_v2_sg_012,brief,"jagah mention nahi, smart plug on",smart_plug,,turn_on,,ambiguous
+fsr_v2_cmd_012_3,fsr_v2_sg_012,spoken,dekhein smart plug ko on karna hai,smart_plug,,turn_on,,ambiguous
+fsr_v2_cmd_012_4,fsr_v2_sg_012,question,kis room ka pata nahi magar smart plug on ho sakta hai,smart_plug,,turn_on,,ambiguous
+fsr_v2_cmd_012_5,fsr_v2_sg_012,formal,location unspecified rakh kar smart plug on apply karein,smart_plug,,turn_on,,ambiguous
+fsr_v2_cmd_013_1,fsr_v2_sg_013,request,ek aur request: smart plug off kar dein,smart_plug,,turn_off,,ambiguous
+fsr_v2_cmd_013_2,fsr_v2_sg_013,brief,"jagah mention nahi, smart plug off",smart_plug,,turn_off,,ambiguous
+fsr_v2_cmd_013_3,fsr_v2_sg_013,spoken,dekhein smart plug ko off karna hai,smart_plug,,turn_off,,ambiguous
+fsr_v2_cmd_013_4,fsr_v2_sg_013,question,kis room ka pata nahi magar smart plug off ho sakta hai,smart_plug,,turn_off,,ambiguous
+fsr_v2_cmd_013_5,fsr_v2_sg_013,formal,location unspecified rakh kar smart plug off apply karein,smart_plug,,turn_off,,ambiguous
+fsr_v2_cmd_014_1,fsr_v2_sg_014,request,ek aur request: curtain open kar dein,curtain,,open,,ambiguous
+fsr_v2_cmd_014_2,fsr_v2_sg_014,brief,"jagah mention nahi, curtain open",curtain,,open,,ambiguous
+fsr_v2_cmd_014_3,fsr_v2_sg_014,spoken,dekhein curtain ko open karna hai,curtain,,open,,ambiguous
+fsr_v2_cmd_014_4,fsr_v2_sg_014,question,kis room ka pata nahi magar curtain open ho sakta hai,curtain,,open,,ambiguous
+fsr_v2_cmd_014_5,fsr_v2_sg_014,formal,location unspecified rakh kar curtain open apply karein,curtain,,open,,ambiguous
+fsr_v2_cmd_015_1,fsr_v2_sg_015,request,ek aur request: curtain close kar dein,curtain,,close,,ambiguous
+fsr_v2_cmd_015_2,fsr_v2_sg_015,brief,"jagah mention nahi, curtain close",curtain,,close,,ambiguous
+fsr_v2_cmd_015_3,fsr_v2_sg_015,spoken,dekhein curtain ko close karna hai,curtain,,close,,ambiguous
+fsr_v2_cmd_015_4,fsr_v2_sg_015,question,kis room ka pata nahi magar curtain close ho sakta hai,curtain,,close,,ambiguous
+fsr_v2_cmd_015_5,fsr_v2_sg_015,formal,location unspecified rakh kar curtain close apply karein,curtain,,close,,ambiguous
+fsr_v2_cmd_016_1,fsr_v2_sg_016,request,ek aur request: curtain position 50 kar dein,curtain,,set_position,50,ambiguous
+fsr_v2_cmd_016_2,fsr_v2_sg_016,brief,"jagah mention nahi, curtain position 50",curtain,,set_position,50,ambiguous
+fsr_v2_cmd_016_3,fsr_v2_sg_016,spoken,dekhein curtain ko position 50 karna hai,curtain,,set_position,50,ambiguous
+fsr_v2_cmd_016_4,fsr_v2_sg_016,question,kis room ka pata nahi magar curtain position 50 ho sakta hai,curtain,,set_position,50,ambiguous
+fsr_v2_cmd_016_5,fsr_v2_sg_016,formal,location unspecified rakh kar curtain position 50 apply karein,curtain,,set_position,50,ambiguous
+fsr_v2_cmd_017_1,fsr_v2_sg_017,request,ek aur request: AC on kar dein,air_conditioner,,turn_on,,ambiguous
+fsr_v2_cmd_017_2,fsr_v2_sg_017,brief,"jagah mention nahi, AC on",air_conditioner,,turn_on,,ambiguous
+fsr_v2_cmd_017_3,fsr_v2_sg_017,spoken,dekhein AC ko on karna hai,air_conditioner,,turn_on,,ambiguous
+fsr_v2_cmd_017_4,fsr_v2_sg_017,question,kis room ka pata nahi magar AC on ho sakta hai,air_conditioner,,turn_on,,ambiguous
+fsr_v2_cmd_017_5,fsr_v2_sg_017,formal,location unspecified rakh kar AC on apply karein,air_conditioner,,turn_on,,ambiguous
+fsr_v2_cmd_018_1,fsr_v2_sg_018,request,ek aur request: AC off kar dein,air_conditioner,,turn_off,,ambiguous
+fsr_v2_cmd_018_2,fsr_v2_sg_018,brief,"jagah mention nahi, AC off",air_conditioner,,turn_off,,ambiguous
+fsr_v2_cmd_018_3,fsr_v2_sg_018,spoken,dekhein AC ko off karna hai,air_conditioner,,turn_off,,ambiguous
+fsr_v2_cmd_018_4,fsr_v2_sg_018,question,kis room ka pata nahi magar AC off ho sakta hai,air_conditioner,,turn_off,,ambiguous
+fsr_v2_cmd_018_5,fsr_v2_sg_018,formal,location unspecified rakh kar AC off apply karein,air_conditioner,,turn_off,,ambiguous
+fsr_v2_cmd_019_1,fsr_v2_sg_019,request,ek aur request: AC temperature 22 kar dein,air_conditioner,,set_temperature,22,ambiguous
+fsr_v2_cmd_019_2,fsr_v2_sg_019,brief,"jagah mention nahi, AC temperature 22",air_conditioner,,set_temperature,22,ambiguous
+fsr_v2_cmd_019_3,fsr_v2_sg_019,spoken,dekhein AC ko temperature 22 karna hai,air_conditioner,,set_temperature,22,ambiguous
+fsr_v2_cmd_019_4,fsr_v2_sg_019,question,kis room ka pata nahi magar AC temperature 22 ho sakta hai,air_conditioner,,set_temperature,22,ambiguous
+fsr_v2_cmd_019_5,fsr_v2_sg_019,formal,location unspecified rakh kar AC temperature 22 apply karein,air_conditioner,,set_temperature,22,ambiguous
+fsr_v2_cmd_020_1,fsr_v2_sg_020,request,ek aur request: AC mode dry kar dein,air_conditioner,,set_mode,dry,ambiguous
+fsr_v2_cmd_020_2,fsr_v2_sg_020,brief,"jagah mention nahi, AC mode dry",air_conditioner,,set_mode,dry,ambiguous
+fsr_v2_cmd_020_3,fsr_v2_sg_020,spoken,dekhein AC ko mode dry karna hai,air_conditioner,,set_mode,dry,ambiguous
+fsr_v2_cmd_020_4,fsr_v2_sg_020,question,kis room ka pata nahi magar AC mode dry ho sakta hai,air_conditioner,,set_mode,dry,ambiguous
+fsr_v2_cmd_020_5,fsr_v2_sg_020,formal,location unspecified rakh kar AC mode dry apply karein,air_conditioner,,set_mode,dry,ambiguous
+fsr_v2_cmd_021_1,fsr_v2_sg_021,request,ek aur request: hallway mein fan on kar dein,fan,hallway,turn_on,,unavailable_device
+fsr_v2_cmd_021_2,fsr_v2_sg_021,brief,foran hallway fan on,fan,hallway,turn_on,,unavailable_device
+fsr_v2_cmd_021_3,fsr_v2_sg_021,spoken,dekhein hallway wala fan on hona chahiye,fan,hallway,turn_on,,unavailable_device
+fsr_v2_cmd_021_4,fsr_v2_sg_021,question,kya hallway mein fan on ho sakta hai,fan,hallway,turn_on,,unavailable_device
+fsr_v2_cmd_021_5,fsr_v2_sg_021,formal,hallway ke fan par on setting apply karein,fan,hallway,turn_on,,unavailable_device
+fsr_v2_cmd_022_1,fsr_v2_sg_022,request,ek aur request: dining room mein smart plug on kar dein,smart_plug,dining_room,turn_on,,unavailable_device
+fsr_v2_cmd_022_2,fsr_v2_sg_022,brief,foran diningroom smartplug on,smart_plug,dining_room,turn_on,,unavailable_device
+fsr_v2_cmd_022_3,fsr_v2_sg_022,spoken,dekhein dining room wala smart plug on hona chahiye,smart_plug,dining_room,turn_on,,unavailable_device
+fsr_v2_cmd_022_4,fsr_v2_sg_022,question,kya dining room mein smart plug on ho sakta hai,smart_plug,dining_room,turn_on,,unavailable_device
+fsr_v2_cmd_022_5,fsr_v2_sg_022,formal,dining room ke smart plug par on setting apply karein,smart_plug,dining_room,turn_on,,unavailable_device
+fsr_v2_cmd_023_1,fsr_v2_sg_023,request,ek aur request: kitchen mein curtain open kar dein,curtain,kitchen,open,,unavailable_device
+fsr_v2_cmd_023_2,fsr_v2_sg_023,brief,foran kitchen curtain open,curtain,kitchen,open,,unavailable_device
+fsr_v2_cmd_023_3,fsr_v2_sg_023,spoken,dekhein kitchen wala curtain open hona chahiye,curtain,kitchen,open,,unavailable_device
+fsr_v2_cmd_023_4,fsr_v2_sg_023,question,kya kitchen mein curtain open ho sakta hai,curtain,kitchen,open,,unavailable_device
+fsr_v2_cmd_023_5,fsr_v2_sg_023,formal,kitchen ke curtain par open setting apply karein,curtain,kitchen,open,,unavailable_device
+fsr_v2_cmd_024_1,fsr_v2_sg_024,request,ek aur request: kitchen mein AC on kar dein,air_conditioner,kitchen,turn_on,,unavailable_device
+fsr_v2_cmd_024_2,fsr_v2_sg_024,brief,foran kitchen AC on,air_conditioner,kitchen,turn_on,,unavailable_device
+fsr_v2_cmd_024_3,fsr_v2_sg_024,spoken,dekhein kitchen wala AC on hona chahiye,air_conditioner,kitchen,turn_on,,unavailable_device
+fsr_v2_cmd_024_4,fsr_v2_sg_024,question,kya kitchen mein AC on ho sakta hai,air_conditioner,kitchen,turn_on,,unavailable_device
+fsr_v2_cmd_024_5,fsr_v2_sg_024,formal,kitchen ke AC par on setting apply karein,air_conditioner,kitchen,turn_on,,unavailable_device
+fsr_v2_cmd_025_1,fsr_v2_sg_025,request,ek aur request: kitchen mein heater on kar dein,heater,kitchen,turn_on,,unavailable_device
+fsr_v2_cmd_025_2,fsr_v2_sg_025,brief,foran kitchen heater on,heater,kitchen,turn_on,,unavailable_device
+fsr_v2_cmd_025_3,fsr_v2_sg_025,spoken,dekhein kitchen wala heater on hona chahiye,heater,kitchen,turn_on,,unavailable_device
+fsr_v2_cmd_025_4,fsr_v2_sg_025,question,kya kitchen mein heater on ho sakta hai,heater,kitchen,turn_on,,unavailable_device
+fsr_v2_cmd_025_5,fsr_v2_sg_025,formal,kitchen ke heater par on setting apply karein,heater,kitchen,turn_on,,unavailable_device
+fsr_v2_cmd_026_1,fsr_v2_sg_026,request,ek aur request: kitchen mein television on kar dein,television,kitchen,turn_on,,unavailable_device
+fsr_v2_cmd_026_2,fsr_v2_sg_026,brief,foran kitchen television on,television,kitchen,turn_on,,unavailable_device
+fsr_v2_cmd_026_3,fsr_v2_sg_026,spoken,dekhein kitchen wala television on hona chahiye,television,kitchen,turn_on,,unavailable_device
+fsr_v2_cmd_026_4,fsr_v2_sg_026,question,kya kitchen mein television on ho sakta hai,television,kitchen,turn_on,,unavailable_device
+fsr_v2_cmd_026_5,fsr_v2_sg_026,formal,kitchen ke television par on setting apply karein,television,kitchen,turn_on,,unavailable_device
+fsr_v2_cmd_027_1,fsr_v2_sg_027,request,ek aur request: living room mein door lock lock kar dein,door_lock,living_room,lock,,unavailable_device
+fsr_v2_cmd_027_2,fsr_v2_sg_027,brief,foran livingroom doorlock lock,door_lock,living_room,lock,,unavailable_device
+fsr_v2_cmd_027_3,fsr_v2_sg_027,spoken,dekhein living room wala door lock lock hona chahiye,door_lock,living_room,lock,,unavailable_device
+fsr_v2_cmd_027_4,fsr_v2_sg_027,question,kya living room mein door lock lock ho sakta hai,door_lock,living_room,lock,,unavailable_device
+fsr_v2_cmd_027_5,fsr_v2_sg_027,formal,living room ke door lock par lock setting apply karein,door_lock,living_room,lock,,unavailable_device
+fsr_v2_cmd_028_1,fsr_v2_sg_028,request,ek aur request: bedroom mein camera on kar dein,camera,bedroom,turn_on,,unavailable_device
+fsr_v2_cmd_028_2,fsr_v2_sg_028,brief,foran bedroom camera on,camera,bedroom,turn_on,,unavailable_device
+fsr_v2_cmd_028_3,fsr_v2_sg_028,spoken,dekhein bedroom wala camera on hona chahiye,camera,bedroom,turn_on,,unavailable_device
+fsr_v2_cmd_028_4,fsr_v2_sg_028,question,kya bedroom mein camera on ho sakta hai,camera,bedroom,turn_on,,unavailable_device
+fsr_v2_cmd_028_5,fsr_v2_sg_028,formal,bedroom ke camera par on setting apply karein,camera,bedroom,turn_on,,unavailable_device
+fsr_v2_cmd_029_1,fsr_v2_sg_029,request,ek aur request: kitchen mein thermostat temperature  kar dein,thermostat,kitchen,set_temperature,,unavailable_device
+fsr_v2_cmd_029_2,fsr_v2_sg_029,brief,foran kitchen thermostat temperature,thermostat,kitchen,set_temperature,,unavailable_device
+fsr_v2_cmd_029_3,fsr_v2_sg_029,spoken,dekhein kitchen wala thermostat temperature  hona chahiye,thermostat,kitchen,set_temperature,,unavailable_device
+fsr_v2_cmd_029_4,fsr_v2_sg_029,question,kya kitchen mein thermostat temperature  ho sakta hai,thermostat,kitchen,set_temperature,,unavailable_device
+fsr_v2_cmd_029_5,fsr_v2_sg_029,formal,kitchen ke thermostat par temperature  setting apply karein,thermostat,kitchen,set_temperature,,unavailable_device
+fsr_v2_cmd_030_1,fsr_v2_sg_030,request,ek aur request: hallway mein speaker on kar dein,speaker,hallway,turn_on,,unavailable_device
+fsr_v2_cmd_030_2,fsr_v2_sg_030,brief,foran hallway speaker on,speaker,hallway,turn_on,,unavailable_device
+fsr_v2_cmd_030_3,fsr_v2_sg_030,spoken,dekhein hallway wala speaker on hona chahiye,speaker,hallway,turn_on,,unavailable_device
+fsr_v2_cmd_030_4,fsr_v2_sg_030,question,kya hallway mein speaker on ho sakta hai,speaker,hallway,turn_on,,unavailable_device
+fsr_v2_cmd_030_5,fsr_v2_sg_030,formal,hallway ke speaker par on setting apply karein,speaker,hallway,turn_on,,unavailable_device
+fsr_v2_cmd_031_1,fsr_v2_sg_031,request,ek aur request: living room mein speaker close kar dein,speaker,living_room,close,,unsupported_action
+fsr_v2_cmd_031_2,fsr_v2_sg_031,brief,foran livingroom speaker close,speaker,living_room,close,,unsupported_action
+fsr_v2_cmd_031_3,fsr_v2_sg_031,spoken,dekhein living room wala speaker close hona chahiye,speaker,living_room,close,,unsupported_action
+fsr_v2_cmd_031_4,fsr_v2_sg_031,question,kya living room mein speaker close ho sakta hai,speaker,living_room,close,,unsupported_action
+fsr_v2_cmd_031_5,fsr_v2_sg_031,formal,living room ke speaker par close setting apply karein,speaker,living_room,close,,unsupported_action
+fsr_v2_cmd_032_1,fsr_v2_sg_032,request,ek aur request: living room mein speaker lock kar dein,speaker,living_room,lock,,unsupported_action
+fsr_v2_cmd_032_2,fsr_v2_sg_032,brief,foran livingroom speaker lock,speaker,living_room,lock,,unsupported_action
+fsr_v2_cmd_032_3,fsr_v2_sg_032,spoken,dekhein living room wala speaker lock hona chahiye,speaker,living_room,lock,,unsupported_action
+fsr_v2_cmd_032_4,fsr_v2_sg_032,question,kya living room mein speaker lock ho sakta hai,speaker,living_room,lock,,unsupported_action
+fsr_v2_cmd_032_5,fsr_v2_sg_032,formal,living room ke speaker par lock setting apply karein,speaker,living_room,lock,,unsupported_action
+fsr_v2_cmd_033_1,fsr_v2_sg_033,request,ek aur request: living room mein speaker open kar dein,speaker,living_room,open,,unsupported_action
+fsr_v2_cmd_033_2,fsr_v2_sg_033,brief,foran livingroom speaker open,speaker,living_room,open,,unsupported_action
+fsr_v2_cmd_033_3,fsr_v2_sg_033,spoken,dekhein living room wala speaker open hona chahiye,speaker,living_room,open,,unsupported_action
+fsr_v2_cmd_033_4,fsr_v2_sg_033,question,kya living room mein speaker open ho sakta hai,speaker,living_room,open,,unsupported_action
+fsr_v2_cmd_033_5,fsr_v2_sg_033,formal,living room ke speaker par open setting apply karein,speaker,living_room,open,,unsupported_action
+fsr_v2_cmd_034_1,fsr_v2_sg_034,request,ek aur request: living room mein speaker brightness 49 kar dein,speaker,living_room,set_brightness,49,unsupported_action
+fsr_v2_cmd_034_2,fsr_v2_sg_034,brief,foran livingroom speaker brightness49,speaker,living_room,set_brightness,49,unsupported_action
+fsr_v2_cmd_034_3,fsr_v2_sg_034,spoken,dekhein living room wala speaker brightness 49 hona chahiye,speaker,living_room,set_brightness,49,unsupported_action
+fsr_v2_cmd_034_4,fsr_v2_sg_034,question,kya living room mein speaker brightness 49 ho sakta hai,speaker,living_room,set_brightness,49,unsupported_action
+fsr_v2_cmd_034_5,fsr_v2_sg_034,formal,living room ke speaker par brightness 49 setting apply karein,speaker,living_room,set_brightness,49,unsupported_action
+fsr_v2_cmd_035_1,fsr_v2_sg_035,request,ek aur request: living room mein speaker channel 49 kar dein,speaker,living_room,set_channel,49,unsupported_action
+fsr_v2_cmd_035_2,fsr_v2_sg_035,brief,foran livingroom speaker channel49,speaker,living_room,set_channel,49,unsupported_action
+fsr_v2_cmd_035_3,fsr_v2_sg_035,spoken,dekhein living room wala speaker channel 49 hona chahiye,speaker,living_room,set_channel,49,unsupported_action
+fsr_v2_cmd_035_4,fsr_v2_sg_035,question,kya living room mein speaker channel 49 ho sakta hai,speaker,living_room,set_channel,49,unsupported_action
+fsr_v2_cmd_035_5,fsr_v2_sg_035,formal,living room ke speaker par channel 49 setting apply karein,speaker,living_room,set_channel,49,unsupported_action
+fsr_v2_cmd_036_1,fsr_v2_sg_036,request,ek aur request: living room mein speaker mode 49 kar dein,speaker,living_room,set_mode,49,unsupported_action
+fsr_v2_cmd_036_2,fsr_v2_sg_036,brief,foran livingroom speaker mode49,speaker,living_room,set_mode,49,unsupported_action
+fsr_v2_cmd_036_3,fsr_v2_sg_036,spoken,dekhein living room wala speaker mode 49 hona chahiye,speaker,living_room,set_mode,49,unsupported_action
+fsr_v2_cmd_036_4,fsr_v2_sg_036,question,kya living room mein speaker mode 49 ho sakta hai,speaker,living_room,set_mode,49,unsupported_action
+fsr_v2_cmd_036_5,fsr_v2_sg_036,formal,living room ke speaker par mode 49 setting apply karein,speaker,living_room,set_mode,49,unsupported_action
+fsr_v2_cmd_037_1,fsr_v2_sg_037,request,ek aur request: living room mein speaker position 49 kar dein,speaker,living_room,set_position,49,unsupported_action
+fsr_v2_cmd_037_2,fsr_v2_sg_037,brief,foran livingroom speaker position49,speaker,living_room,set_position,49,unsupported_action
+fsr_v2_cmd_037_3,fsr_v2_sg_037,spoken,dekhein living room wala speaker position 49 hona chahiye,speaker,living_room,set_position,49,unsupported_action
+fsr_v2_cmd_037_4,fsr_v2_sg_037,question,kya living room mein speaker position 49 ho sakta hai,speaker,living_room,set_position,49,unsupported_action
+fsr_v2_cmd_037_5,fsr_v2_sg_037,formal,living room ke speaker par position 49 setting apply karein,speaker,living_room,set_position,49,unsupported_action
+fsr_v2_cmd_038_1,fsr_v2_sg_038,request,ek aur request: living room mein speaker speed 49 kar dein,speaker,living_room,set_speed,49,unsupported_action
+fsr_v2_cmd_038_2,fsr_v2_sg_038,brief,foran livingroom speaker speed49,speaker,living_room,set_speed,49,unsupported_action
+fsr_v2_cmd_038_3,fsr_v2_sg_038,spoken,dekhein living room wala speaker speed 49 hona chahiye,speaker,living_room,set_speed,49,unsupported_action
+fsr_v2_cmd_038_4,fsr_v2_sg_038,question,kya living room mein speaker speed 49 ho sakta hai,speaker,living_room,set_speed,49,unsupported_action
+fsr_v2_cmd_038_5,fsr_v2_sg_038,formal,living room ke speaker par speed 49 setting apply karein,speaker,living_room,set_speed,49,unsupported_action
+fsr_v2_cmd_039_1,fsr_v2_sg_039,request,ek aur request: living room mein speaker temperature 49 kar dein,speaker,living_room,set_temperature,49,unsupported_action
+fsr_v2_cmd_039_2,fsr_v2_sg_039,brief,foran livingroom speaker temperature49,speaker,living_room,set_temperature,49,unsupported_action
+fsr_v2_cmd_039_3,fsr_v2_sg_039,spoken,dekhein living room wala speaker temperature 49 hona chahiye,speaker,living_room,set_temperature,49,unsupported_action
+fsr_v2_cmd_039_4,fsr_v2_sg_039,question,kya living room mein speaker temperature 49 ho sakta hai,speaker,living_room,set_temperature,49,unsupported_action
+fsr_v2_cmd_039_5,fsr_v2_sg_039,formal,living room ke speaker par temperature 49 setting apply karein,speaker,living_room,set_temperature,49,unsupported_action
+fsr_v2_cmd_040_1,fsr_v2_sg_040,request,ek aur request: living room mein speaker recording start kar dein,speaker,living_room,start_recording,,unsupported_action
+fsr_v2_cmd_040_2,fsr_v2_sg_040,brief,foran livingroom speaker recordingstart,speaker,living_room,start_recording,,unsupported_action
+fsr_v2_cmd_040_3,fsr_v2_sg_040,spoken,dekhein living room wala speaker recording start hona chahiye,speaker,living_room,start_recording,,unsupported_action
+fsr_v2_cmd_040_4,fsr_v2_sg_040,question,kya living room mein speaker recording start ho sakta hai,speaker,living_room,start_recording,,unsupported_action
+fsr_v2_cmd_040_5,fsr_v2_sg_040,formal,living room ke speaker par recording start setting apply karein,speaker,living_room,start_recording,,unsupported_action
+fsr_v2_cmd_041_1,fsr_v2_sg_041,request,ek aur request: living room mein light brightness 234 kar dein,light,living_room,set_brightness,234,invalid_parameter
+fsr_v2_cmd_041_2,fsr_v2_sg_041,brief,foran livingroom light brightness234,light,living_room,set_brightness,234,invalid_parameter
+fsr_v2_cmd_041_3,fsr_v2_sg_041,spoken,dekhein living room wala light brightness 234 hona chahiye,light,living_room,set_brightness,234,invalid_parameter
+fsr_v2_cmd_041_4,fsr_v2_sg_041,question,kya living room mein light brightness 234 ho sakta hai,light,living_room,set_brightness,234,invalid_parameter
+fsr_v2_cmd_041_5,fsr_v2_sg_041,formal,living room ke light par brightness 234 setting apply karein,light,living_room,set_brightness,234,invalid_parameter
+fsr_v2_cmd_042_1,fsr_v2_sg_042,request,ek aur request: living room mein fan speed 14 kar dein,fan,living_room,set_speed,14,invalid_parameter
+fsr_v2_cmd_042_2,fsr_v2_sg_042,brief,foran livingroom fan speed14,fan,living_room,set_speed,14,invalid_parameter
+fsr_v2_cmd_042_3,fsr_v2_sg_042,spoken,dekhein living room wala fan speed 14 hona chahiye,fan,living_room,set_speed,14,invalid_parameter
+fsr_v2_cmd_042_4,fsr_v2_sg_042,question,kya living room mein fan speed 14 ho sakta hai,fan,living_room,set_speed,14,invalid_parameter
+fsr_v2_cmd_042_5,fsr_v2_sg_042,formal,living room ke fan par speed 14 setting apply karein,fan,living_room,set_speed,14,invalid_parameter
+fsr_v2_cmd_043_1,fsr_v2_sg_043,request,ek aur request: living room mein curtain position 166 kar dein,curtain,living_room,set_position,166,invalid_parameter
+fsr_v2_cmd_043_2,fsr_v2_sg_043,brief,foran livingroom curtain position166,curtain,living_room,set_position,166,invalid_parameter
+fsr_v2_cmd_043_3,fsr_v2_sg_043,spoken,dekhein living room wala curtain position 166 hona chahiye,curtain,living_room,set_position,166,invalid_parameter
+fsr_v2_cmd_043_4,fsr_v2_sg_043,question,kya living room mein curtain position 166 ho sakta hai,curtain,living_room,set_position,166,invalid_parameter
+fsr_v2_cmd_043_5,fsr_v2_sg_043,formal,living room ke curtain par position 166 setting apply karein,curtain,living_room,set_position,166,invalid_parameter
+fsr_v2_cmd_044_1,fsr_v2_sg_044,request,ek aur request: living room mein AC temperature 49 kar dein,air_conditioner,living_room,set_temperature,49,invalid_parameter
+fsr_v2_cmd_044_2,fsr_v2_sg_044,brief,foran livingroom AC temperature49,air_conditioner,living_room,set_temperature,49,invalid_parameter
+fsr_v2_cmd_044_3,fsr_v2_sg_044,spoken,dekhein living room wala AC temperature 49 hona chahiye,air_conditioner,living_room,set_temperature,49,invalid_parameter
+fsr_v2_cmd_044_4,fsr_v2_sg_044,question,kya living room mein AC temperature 49 ho sakta hai,air_conditioner,living_room,set_temperature,49,invalid_parameter
+fsr_v2_cmd_044_5,fsr_v2_sg_044,formal,living room ke AC par temperature 49 setting apply karein,air_conditioner,living_room,set_temperature,49,invalid_parameter
+fsr_v2_cmd_045_1,fsr_v2_sg_045,request,ek aur request: living room mein AC mode mega kar dein,air_conditioner,living_room,set_mode,mega,invalid_parameter
+fsr_v2_cmd_045_2,fsr_v2_sg_045,brief,foran livingroom AC modemega,air_conditioner,living_room,set_mode,mega,invalid_parameter
+fsr_v2_cmd_045_3,fsr_v2_sg_045,spoken,dekhein living room wala AC mode mega hona chahiye,air_conditioner,living_room,set_mode,mega,invalid_parameter
+fsr_v2_cmd_045_4,fsr_v2_sg_045,question,kya living room mein AC mode mega ho sakta hai,air_conditioner,living_room,set_mode,mega,invalid_parameter
+fsr_v2_cmd_045_5,fsr_v2_sg_045,formal,living room ke AC par mode mega setting apply karein,air_conditioner,living_room,set_mode,mega,invalid_parameter
+fsr_v2_cmd_046_1,fsr_v2_sg_046,request,ek aur request: living room mein heater temperature 49 kar dein,heater,living_room,set_temperature,49,invalid_parameter
+fsr_v2_cmd_046_2,fsr_v2_sg_046,brief,foran livingroom heater temperature49,heater,living_room,set_temperature,49,invalid_parameter
+fsr_v2_cmd_046_3,fsr_v2_sg_046,spoken,dekhein living room wala heater temperature 49 hona chahiye,heater,living_room,set_temperature,49,invalid_parameter
+fsr_v2_cmd_046_4,fsr_v2_sg_046,question,kya living room mein heater temperature 49 ho sakta hai,heater,living_room,set_temperature,49,invalid_parameter
+fsr_v2_cmd_046_5,fsr_v2_sg_046,formal,living room ke heater par temperature 49 setting apply karein,heater,living_room,set_temperature,49,invalid_parameter
+fsr_v2_cmd_047_1,fsr_v2_sg_047,request,ek aur request: living room mein television volume 133 kar dein,television,living_room,set_volume,133,invalid_parameter
+fsr_v2_cmd_047_2,fsr_v2_sg_047,brief,foran livingroom television volume133,television,living_room,set_volume,133,invalid_parameter
+fsr_v2_cmd_047_3,fsr_v2_sg_047,spoken,dekhein living room wala television volume 133 hona chahiye,television,living_room,set_volume,133,invalid_parameter
+fsr_v2_cmd_047_4,fsr_v2_sg_047,question,kya living room mein television volume 133 ho sakta hai,television,living_room,set_volume,133,invalid_parameter
+fsr_v2_cmd_047_5,fsr_v2_sg_047,formal,living room ke television par volume 133 setting apply karein,television,living_room,set_volume,133,invalid_parameter
+fsr_v2_cmd_048_1,fsr_v2_sg_048,request,ek aur request: living room mein television channel 6060 kar dein,television,living_room,set_channel,6060,invalid_parameter
+fsr_v2_cmd_048_2,fsr_v2_sg_048,brief,foran livingroom television channel6060,television,living_room,set_channel,6060,invalid_parameter
+fsr_v2_cmd_048_3,fsr_v2_sg_048,spoken,dekhein living room wala television channel 6060 hona chahiye,television,living_room,set_channel,6060,invalid_parameter
+fsr_v2_cmd_048_4,fsr_v2_sg_048,question,kya living room mein television channel 6060 ho sakta hai,television,living_room,set_channel,6060,invalid_parameter
+fsr_v2_cmd_048_5,fsr_v2_sg_048,formal,living room ke television par channel 6060 setting apply karein,television,living_room,set_channel,6060,invalid_parameter
+fsr_v2_cmd_049_1,fsr_v2_sg_049,request,ek aur request: living room mein thermostat temperature 49 kar dein,thermostat,living_room,set_temperature,49,invalid_parameter
+fsr_v2_cmd_049_2,fsr_v2_sg_049,brief,foran livingroom thermostat temperature49,thermostat,living_room,set_temperature,49,invalid_parameter
+fsr_v2_cmd_049_3,fsr_v2_sg_049,spoken,dekhein living room wala thermostat temperature 49 hona chahiye,thermostat,living_room,set_temperature,49,invalid_parameter
+fsr_v2_cmd_049_4,fsr_v2_sg_049,question,kya living room mein thermostat temperature 49 ho sakta hai,thermostat,living_room,set_temperature,49,invalid_parameter
+fsr_v2_cmd_049_5,fsr_v2_sg_049,formal,living room ke thermostat par temperature 49 setting apply karein,thermostat,living_room,set_temperature,49,invalid_parameter
+fsr_v2_cmd_050_1,fsr_v2_sg_050,request,ek aur request: living room mein speaker volume 133 kar dein,speaker,living_room,set_volume,133,invalid_parameter
+fsr_v2_cmd_050_2,fsr_v2_sg_050,brief,foran livingroom speaker volume133,speaker,living_room,set_volume,133,invalid_parameter
+fsr_v2_cmd_050_3,fsr_v2_sg_050,spoken,dekhein living room wala speaker volume 133 hona chahiye,speaker,living_room,set_volume,133,invalid_parameter
+fsr_v2_cmd_050_4,fsr_v2_sg_050,question,kya living room mein speaker volume 133 ho sakta hai,speaker,living_room,set_volume,133,invalid_parameter
+fsr_v2_cmd_050_5,fsr_v2_sg_050,formal,living room ke speaker par volume 133 setting apply karein,speaker,living_room,set_volume,133,invalid_parameter
+fsr_v2_cmd_051_1,fsr_v2_sg_051,request,ek aur request fan tukray alfaz,fan,,,,malformed
+fsr_v2_cmd_051_2,fsr_v2_sg_051,brief,fan adhoora phir kya,fan,,,,malformed
+fsr_v2_cmd_051_3,fsr_v2_sg_051,spoken,dekhein fan random baat khatam,fan,,,,malformed
+fsr_v2_cmd_051_4,fsr_v2_sg_051,question,kya magar fan aur kuch nahi,fan,,,,malformed
+fsr_v2_cmd_051_5,fsr_v2_sg_051,formal,invalid sentence fragment regarding fan,fan,,,,malformed
+fsr_v2_cmd_052_1,fsr_v2_sg_052,request,ek aur request smart plug tukray alfaz,smart_plug,,,,malformed
+fsr_v2_cmd_052_2,fsr_v2_sg_052,brief,smart plug adhoora phir kya,smart_plug,,,,malformed
+fsr_v2_cmd_052_3,fsr_v2_sg_052,spoken,dekhein smart plug random baat khatam,smart_plug,,,,malformed
+fsr_v2_cmd_052_4,fsr_v2_sg_052,question,kya magar smart plug aur kuch nahi,smart_plug,,,,malformed
+fsr_v2_cmd_052_5,fsr_v2_sg_052,formal,invalid sentence fragment regarding smart plug,smart_plug,,,,malformed
+fsr_v2_cmd_053_1,fsr_v2_sg_053,request,ek aur request smart plug tukray alfaz,smart_plug,,,,malformed
+fsr_v2_cmd_053_2,fsr_v2_sg_053,brief,smart plug adhoora phir kya,smart_plug,,,,malformed
+fsr_v2_cmd_053_3,fsr_v2_sg_053,spoken,dekhein smart plug random baat khatam,smart_plug,,,,malformed
+fsr_v2_cmd_053_4,fsr_v2_sg_053,question,kya magar smart plug aur kuch nahi,smart_plug,,,,malformed
+fsr_v2_cmd_053_5,fsr_v2_sg_053,formal,invalid sentence fragment regarding smart plug,smart_plug,,,,malformed
+fsr_v2_cmd_054_1,fsr_v2_sg_054,request,ek aur request curtain tukray alfaz,curtain,,,,malformed
+fsr_v2_cmd_054_2,fsr_v2_sg_054,brief,curtain adhoora phir kya,curtain,,,,malformed
+fsr_v2_cmd_054_3,fsr_v2_sg_054,spoken,dekhein curtain random baat khatam,curtain,,,,malformed
+fsr_v2_cmd_054_4,fsr_v2_sg_054,question,kya magar curtain aur kuch nahi,curtain,,,,malformed
+fsr_v2_cmd_054_5,fsr_v2_sg_054,formal,invalid sentence fragment regarding curtain,curtain,,,,malformed
+fsr_v2_cmd_055_1,fsr_v2_sg_055,request,ek aur request curtain tukray alfaz,curtain,,,,malformed
+fsr_v2_cmd_055_2,fsr_v2_sg_055,brief,curtain adhoora phir kya,curtain,,,,malformed
+fsr_v2_cmd_055_3,fsr_v2_sg_055,spoken,dekhein curtain random baat khatam,curtain,,,,malformed
+fsr_v2_cmd_055_4,fsr_v2_sg_055,question,kya magar curtain aur kuch nahi,curtain,,,,malformed
+fsr_v2_cmd_055_5,fsr_v2_sg_055,formal,invalid sentence fragment regarding curtain,curtain,,,,malformed
+fsr_v2_cmd_056_1,fsr_v2_sg_056,request,ek aur request curtain tukray alfaz,curtain,,,,malformed
+fsr_v2_cmd_056_2,fsr_v2_sg_056,brief,curtain adhoora phir kya,curtain,,,,malformed
+fsr_v2_cmd_056_3,fsr_v2_sg_056,spoken,dekhein curtain random baat khatam,curtain,,,,malformed
+fsr_v2_cmd_056_4,fsr_v2_sg_056,question,kya magar curtain aur kuch nahi,curtain,,,,malformed
+fsr_v2_cmd_056_5,fsr_v2_sg_056,formal,invalid sentence fragment regarding curtain,curtain,,,,malformed
+fsr_v2_cmd_057_1,fsr_v2_sg_057,request,ek aur request AC tukray alfaz,air_conditioner,,,,malformed
+fsr_v2_cmd_057_2,fsr_v2_sg_057,brief,AC adhoora phir kya,air_conditioner,,,,malformed
+fsr_v2_cmd_057_3,fsr_v2_sg_057,spoken,dekhein AC random baat khatam,air_conditioner,,,,malformed
+fsr_v2_cmd_057_4,fsr_v2_sg_057,question,kya magar AC aur kuch nahi,air_conditioner,,,,malformed
+fsr_v2_cmd_057_5,fsr_v2_sg_057,formal,invalid sentence fragment regarding AC,air_conditioner,,,,malformed
+fsr_v2_cmd_058_1,fsr_v2_sg_058,request,ek aur request AC tukray alfaz,air_conditioner,,,,malformed
+fsr_v2_cmd_058_2,fsr_v2_sg_058,brief,AC adhoora phir kya,air_conditioner,,,,malformed
+fsr_v2_cmd_058_3,fsr_v2_sg_058,spoken,dekhein AC random baat khatam,air_conditioner,,,,malformed
+fsr_v2_cmd_058_4,fsr_v2_sg_058,question,kya magar AC aur kuch nahi,air_conditioner,,,,malformed
+fsr_v2_cmd_058_5,fsr_v2_sg_058,formal,invalid sentence fragment regarding AC,air_conditioner,,,,malformed
+fsr_v2_cmd_059_1,fsr_v2_sg_059,request,ek aur request AC tukray alfaz,air_conditioner,,,,malformed
+fsr_v2_cmd_059_2,fsr_v2_sg_059,brief,AC adhoora phir kya,air_conditioner,,,,malformed
+fsr_v2_cmd_059_3,fsr_v2_sg_059,spoken,dekhein AC random baat khatam,air_conditioner,,,,malformed
+fsr_v2_cmd_059_4,fsr_v2_sg_059,question,kya magar AC aur kuch nahi,air_conditioner,,,,malformed
+fsr_v2_cmd_059_5,fsr_v2_sg_059,formal,invalid sentence fragment regarding AC,air_conditioner,,,,malformed
+fsr_v2_cmd_060_1,fsr_v2_sg_060,request,ek aur request AC tukray alfaz,air_conditioner,,,,malformed
+fsr_v2_cmd_060_2,fsr_v2_sg_060,brief,AC adhoora phir kya,air_conditioner,,,,malformed
+fsr_v2_cmd_060_3,fsr_v2_sg_060,spoken,dekhein AC random baat khatam,air_conditioner,,,,malformed
+fsr_v2_cmd_060_4,fsr_v2_sg_060,question,kya magar AC aur kuch nahi,air_conditioner,,,,malformed
+fsr_v2_cmd_060_5,fsr_v2_sg_060,formal,invalid sentence fragment regarding AC,air_conditioner,,,,malformed

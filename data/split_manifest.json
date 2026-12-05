@@ -1,0 +1,48 @@
+{
+  "dataset_version": "pilot-0.2.0",
+  "grouping_key": "variation_group_id",
+  "split_policy": "The approved v0.1 group assignments are frozen. New manually authored synthetic variants use group-level splits; no group crosses splits.",
+  "groups": {
+    "train": [
+      "vg_001",
+      "vg_002",
+      "vg_004",
+      "vg_006",
+      "vg_009",
+      "vg_012",
+      "vg_016",
+      "vg_019",
+      "vg_020",
+      "vg_021",
+      "vg_023",
+      "vg_024",
+      "vg_025",
+      "vg_026",
+      "vg_027",
+      "vg_028",
+      "vg_030",
+      "vg_031",
+      "vg_032",
+      "vg_033",
+      "vg_034",
+      "vg_035"
+    ],
+    "validation": [
+      "vg_003",
+      "vg_007",
+      "vg_011",
+      "vg_015",
+      "vg_018",
+      "vg_022",
+      "vg_029"
+    ],
+    "test": [
+      "vg_005",
+      "vg_008",
+      "vg_010",
+      "vg_013",
+      "vg_014",
+      "vg_017"
+    ]
+  }
+}

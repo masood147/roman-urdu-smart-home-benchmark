@@ -1,0 +1,20 @@
+{
+  "benchmark_version": "1.0.0-draft",
+  "status": "approved_development_training",
+  "approved_freeze_id": "synthetic-v1.0-freeze-2",
+  "data_scope": "researcher-authored controlled synthetic benchmark",
+  "random_seeds": [2026, 2027, 2028],
+  "primary_selection_metric": "validation_intent_slot_exact_match",
+  "classical_models": [
+    {"id": "word_tfidf_logreg", "features": "word_1_2_grams", "estimator": "logistic_regression"},
+    {"id": "char_tfidf_linear_svm", "features": "character_3_5_grams", "estimator": "linear_svm"}
+  ],
+  "transformer_models": [
+    {"id": "mbert_base", "checkpoint": "bert-base-multilingual-cased", "task": "joint_intent_slot"},
+    {"id": "xlmr_base", "checkpoint": "xlm-roberta-base", "task": "joint_intent_slot", "primary": true},
+    {"id": "south_asian_encoder", "checkpoint": null, "task": "joint_intent_slot", "status": "verify_tokenizer_license_and_urdu_coverage"}
+  ],
+  "safety_conditions": ["best_linguistic_model", "best_linguistic_model_plus_deterministic_gate"],
+  "test_locked": true,
+  "post_test_tuning_prohibited": true
+}

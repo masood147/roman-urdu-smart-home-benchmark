@@ -1,0 +1,32 @@
+{
+  "policy_version": "1.0.0-draft",
+  "status": "blocked_pending_scenario_expansion_and_approval",
+  "seed": 2026,
+  "targets": {
+    "commands": 3000,
+    "participants_min": 75,
+    "participants_max": 100,
+    "semantic_groups_min": 500,
+    "commands_per_participant_min": 20,
+    "commands_per_participant_max": 30
+  },
+  "cohorts": {
+    "development_train": {"participant_fraction": 0.70, "semantic_group_fraction": 0.70},
+    "development_validation": {"participant_fraction": 0.15, "semantic_group_fraction": 0.15},
+    "protected_test": {"participant_fraction": 0.15, "semantic_group_fraction": 0.15}
+  },
+  "hard_rules": [
+    "Assign each participant to exactly one cohort before collection.",
+    "Assign each semantic group and source lineage to exactly one cohort before collection.",
+    "Give participants scenarios only from their assigned cohort.",
+    "Never move participants, semantic groups, or source lineages between cohorts using model outcomes.",
+    "Do not expose protected-test command text during model or normalizer development."
+  ],
+  "activation_requirements": [
+    "At least 500 approved wording-free semantic scenarios exist.",
+    "Every scenario is compatible with the frozen Phase 2 simulator policy.",
+    "Institutional and supervisor details are completed.",
+    "Consent and recruitment procedure are approved.",
+    "A deterministic allocation manifest is frozen before the first response is collected."
+  ]
+}

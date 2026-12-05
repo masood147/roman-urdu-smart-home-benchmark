@@ -1,0 +1,25 @@
+{
+  "status": "candidate_pending_human_review",
+  "scenario_count": 500,
+  "semantic_group_count": 500,
+  "category_counts": {
+    "valid": 300,
+    "ambiguous": 40,
+    "unavailable_device": 40,
+    "unsupported_action": 40,
+    "invalid_parameter": 40,
+    "malformed": 40
+  },
+  "target_counts": {
+    "valid": 300,
+    "ambiguous": 40,
+    "unavailable_device": 40,
+    "unsupported_action": 40,
+    "invalid_parameter": 40,
+    "malformed": 40
+  },
+  "simulator_policy": "D:\\IOT Research\\roman_urdu_smart_home\\config\\virtual_home_v1_0_candidate.json",
+  "simulator_policy_sha256": "5c9c65b9e1ab7af1f774d7e8a39c74804313796ff02d629023b5c2f65be6b574",
+  "candidate_sha256": "c7596db363b6ed2489473e09521b8504845e2bda89ecf973283bffd9d6251585",
+  "activation_prohibited_until_review": true
+}

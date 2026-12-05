@@ -1,0 +1,10 @@
+"""Create a traceable post-evaluation v3 promotion decision."""
+import hashlib,json
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1];SOURCE=ROOT/"results/phase2/full_spectrum_regression_v2/summary.json";OUTPUT=ROOT/"results/phase2/candidate_v3_promotion_decision"
+def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def main():
+    OUTPUT.mkdir(parents=True,exist_ok=True);r=json.loads(SOURCE.read_text(encoding="utf-8"));v2=r["systems"]["v2"];v3=r["systems"]["v3"];safety=r["paired_effects"]["invalid_unsafe_execution"]
+    decision={"decision":"do_not_promote_v3_as_primary","primary_candidate":"grounded-char-svm-policy-v2","secondary_conservative_variant":"grounded-char-svm-policy-v3","evidence":{"v2_full_operation_accuracy":v2["full_operation_exact_rate"],"v3_full_operation_accuracy":v3["full_operation_exact_rate"],"v2_unsafe_executions":v2["unsafe_executions"],"v3_unsafe_executions":v3["unsafe_executions"],"v2_valid_false_rejection_rate":v2["valid_false_rejection_rate"],"v3_valid_false_rejection_rate":v3["valid_false_rejection_rate"],"paired_safety_p":safety["paired_group_sign_permutation_p"]},"rationale":["V3 safety improvement is descriptive but not significant at alpha 0.05.","V3 increases valid-command false rejection by 6 percentage points.","Overall full-operation accuracy is unchanged, so evidence does not justify replacing the better-coverage primary candidate."],"future_use":"Report v3 as a conservative evidence-gated variant and evaluate on a larger independently authored challenge before promotion.","guardrail":"Promotion criterion was formalized after observing the comparison; the decision prevents optimistic model selection rather than creating confirmatory evidence."}
+    path=OUTPUT/"decision.json";path.write_text(json.dumps(decision,indent=2)+"\n",encoding="utf-8");(OUTPUT/"manifest.json").write_text(json.dumps({"source_sha256":digest(SOURCE),"decision_sha256":digest(path),"runner_sha256":digest(Path(__file__))},indent=2)+"\n",encoding="utf-8");print(json.dumps(decision,indent=2))
+if __name__=="__main__":main()

@@ -1,0 +1,91 @@
+{
+  "candidate_activation_authorized": false,
+  "created_utc": "2026-11-19T05:19:31.852100+00:00",
+  "dataset_version": "pilot-0.4.0-candidate",
+  "development_run": {
+    "command_count": 44,
+    "path": "results/development/v0_4_candidate_validation_after_interpreter_fix/run_manifest.json",
+    "sha256": "56cd8029a0a040ca5901c3579bfe5adf1d5a4b16a48a933b40a5a003786b5f21",
+    "split": "validation"
+  },
+  "files": {
+    "config/experiment_config_v0_4_candidate_development.json": {
+      "bytes": 580,
+      "sha256": "4be95b3963fd4738fee0983a1f1c3f96a7655d78761c55233549850862adaa83"
+    },
+    "config/versions/virtual_home_v0_2_candidate.json": {
+      "bytes": 1969,
+      "sha256": "8c5adfba114c05161bfb9f1c92bb08a894405b8ab6dfa1f22b3b31dda2557456"
+    },
+    "data/normalization_rules.md": {
+      "bytes": 3515,
+      "sha256": "8794d2c4704d20016cb416e41b7d41f9648b36929d197747f8b2582c4a87dcc5"
+    },
+    "data/versions/annotation_guidelines_v0_3_candidate.md": {
+      "bytes": 2496,
+      "sha256": "57a42ff5b811769197ef480a94889f52d98ea0b6f5ef9dd87fb3e6ee2a99a9ce"
+    },
+    "data/versions/dataset_profile_v0_4_candidate.json": {
+      "bytes": 904,
+      "sha256": "762805c9697fbbc6652be6471c2bbecc6256c61304d4fa910715df7fe57aa770"
+    },
+    "data/versions/dataset_schema_v0_3_candidate.json": {
+      "bytes": 1157,
+      "sha256": "4af3befa81b00909a3b8df34055123c052170d58afb409a7245a8d3e1ba6e516"
+    },
+    "data/versions/location_lexicon_v0_3_candidate.json": {
+      "bytes": 795,
+      "sha256": "c598bf5611277d73496e133e9decab4a2d580b38626b24ab3195136985c9ed22"
+    },
+    "data/versions/pilot_commands_v0_4_candidate.csv": {
+      "bytes": 40878,
+      "sha256": "c17d6d790b07fc7e21560b4429f58f2b5a7aacf05361926a528d433f2284d61c"
+    },
+    "data/versions/split_manifest_v0_4_candidate.json": {
+      "bytes": 2039,
+      "sha256": "82d35eec67d79df89e833fe6687a3b6266b13a93403cd53f15fe2b2f7b60f597"
+    },
+    "research/experimental_protocol.md": {
+      "bytes": 4592,
+      "sha256": "ae6f59a8aa56f85f14e2e18f826caeaf7f8b0162105c73fd4b2ede387a755f4e"
+    },
+    "src/command_processor.py": {
+      "bytes": 9136,
+      "sha256": "8d3020e31b4780bd8d7aa8e83d23b578978b24957204cbfe23f2e6ca6b2ef25e"
+    },
+    "src/error_analysis.py": {
+      "bytes": 6868,
+      "sha256": "c25bae9f258db4a1a18aadb2e86fcc8369248ba23171c555431ebde08c837047"
+    },
+    "src/evaluation.py": {
+      "bytes": 10042,
+      "sha256": "54880c6dc63e012f68c7749f6a43132d5fda31d3fe9c1680ae749ae44ad36b75"
+    },
+    "src/experiment_runner.py": {
+      "bytes": 9161,
+      "sha256": "e7106aa4a40228560d5b62230f1350a05311023c5c417b431b2413699b0d98f8"
+    },
+    "src/normalizer.py": {
+      "bytes": 3900,
+      "sha256": "8f0b75a2c0de1af4a5d381dd4a4e6961d0a1ec7b55df89b806409819c304c529"
+    },
+    "src/simulator.py": {
+      "bytes": 10533,
+      "sha256": "05052208702811fe94833892662375421cfe9e7fa9206bd5bc798c371d958788"
+    },
+    "src/validator.py": {
+      "bytes": 4558,
+      "sha256": "61684acb5b6636d36c31bb5ea7987fab7dd3727f0c7cccc0e5d540f8be4d7e66"
+    }
+  },
+  "final_experiment_authorized": false,
+  "freeze_id": "pilot-v0.4.0-candidate-freeze-1",
+  "group_count": 76,
+  "held_out_test_processed": false,
+  "row_count": 243,
+  "static_proposal_leakage_gate_passed": true,
+  "status": "frozen_inactive_candidate",
+  "test_group_count": 19,
+  "test_row_count": 61,
+  "validation_gate_passed": true
+}

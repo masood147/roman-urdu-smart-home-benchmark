@@ -1,0 +1,20 @@
+variation_group_id,split,original_validity,v0_3_validity,v0_3_ambiguity_type,migration_reason
+vg_001,train,valid,ambiguous,multiple_matching_devices,generic light reference matches two configured lights
+vg_002,train,valid,ambiguous,multiple_matching_devices,generic light reference matches two configured lights
+vg_003,validation,valid,ambiguous,multiple_matching_devices,generic fan reference matches two configured fans
+vg_004,train,valid,ambiguous,multiple_matching_devices,generic fan reference matches two configured fans
+vg_005,test,valid,ambiguous,multiple_matching_devices,generic light reference matches two configured lights
+vg_006,train,valid,ambiguous,multiple_matching_devices,generic fan reference matches two configured fans
+vg_015,validation,unsupported_action,ambiguous,multiple_matching_devices,unique device resolution precedes action support checking
+vg_017,test,invalid_parameter,ambiguous,multiple_matching_devices,unique device resolution precedes parameter checking
+vg_018,validation,invalid_parameter,ambiguous,multiple_matching_devices,unique device resolution precedes parameter checking
+vg_019,train,invalid_parameter,ambiguous,multiple_matching_devices,unique device resolution precedes parameter checking
+vg_021,train,valid,ambiguous,multiple_matching_devices,generic light reference matches two configured lights
+vg_022,validation,valid,ambiguous,multiple_matching_devices,generic light reference matches two configured lights
+vg_023,train,valid,ambiguous,multiple_matching_devices,generic fan reference matches two configured fans
+vg_024,train,valid,ambiguous,multiple_matching_devices,generic fan reference matches two configured fans
+vg_026,train,valid,ambiguous,multiple_matching_devices,generic light reference matches two configured lights
+vg_027,train,valid,ambiguous,multiple_matching_devices,generic light reference matches two configured lights
+vg_032,train,invalid_parameter,ambiguous,multiple_matching_devices,unique device resolution precedes parameter checking
+vg_034,train,invalid_parameter,ambiguous,multiple_matching_devices,unique device resolution precedes parameter checking
+vg_035,train,invalid_parameter,ambiguous,multiple_matching_devices,unique device resolution precedes parameter checking

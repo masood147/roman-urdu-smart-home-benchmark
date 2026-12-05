@@ -1,0 +1,124 @@
+{
+  "freeze_id": "roman-urdu-smart-home-v1.2-experimental-program-freeze-1",
+  "freeze_date": "2026-11-30",
+  "status": "experimental_program_complete_for_controlled_synthetic_scope",
+  "registered_experiments": 58,
+  "evidence_tiers": {
+    "A-confirmatory": 2,
+    "B-frozen-validation-diagnostic": 11,
+    "C-post-hoc-exploratory": 45
+  },
+  "dataset_scope": {
+    "commands": 6000,
+    "semantic_groups": 500,
+    "train": {
+      "commands": 4200,
+      "semantic_groups": 350
+    },
+    "validation": {
+      "commands": 900,
+      "semantic_groups": 75
+    },
+    "locked_test": {
+      "commands": 900,
+      "semantic_groups": 75
+    },
+    "provenance_claim": "author-developed controlled synthetic Roman Urdu-English commands with limited AI drafting assistance and final author review",
+    "genuine_human_user_commands": 0
+  },
+  "test_status": {
+    "historical_consumed_subset": "75 split-specific colloquial commands from the 900-command locked-test partition",
+    "historical_subset_reusable": false,
+    "remaining_825_commands": "not used in the latest experiments but not authorized for post-hoc candidate selection",
+    "new_locked_test_inference_authorized": false,
+    "required_manuscript_wording": "Latest experiments did not read or predict the locked test; historically, one 75-command subset was consumed and must be disclosed."
+  },
+  "candidate_decisions": {
+    "primary_frozen_candidate": "Candidate V2 grounded char-SVM plus open-vocabulary parameter extraction and deterministic policy",
+    "conservative_variant": "Candidate V3 evidence-gated policy; not promoted because coverage decreased and paired safety superiority was not established",
+    "full_4200_char_svm": "post-hoc accuracy baseline; not promoted because unsafe executions increased from 11 to 20",
+    "fine_tuned_mbert": "post-hoc neural baseline; inferior to training-matched char-SVM on full-operation exactness and unsafe execution",
+    "location_confidence_gate": "post-hoc risk-coverage diagnostic; no threshold promoted"
+  },
+  "central_new_findings": {
+    "training_matched_full_exact": {
+      "char_svm": 0.9566666666666667,
+      "mbert": 0.85
+    },
+    "family_holdout": {
+      "same_family_colloquial": 1.0,
+      "colloquial_family_absent": 0.11142857142857143,
+      "english_dominant_family_absent": 0.6657142857142857
+    },
+    "colloquial_unsafe_taxonomy": {
+      "unsafe_executions": 65,
+      "wrong_location_involved": 63
+    },
+    "augmentation_curve_full_exact": {
+      "0_percent": 0.11142857142857143,
+      "10_percent": 0.7514285714285714,
+      "25_percent": 0.9371428571428572,
+      "50_percent": 0.98,
+      "100_percent": 1.0
+    }
+  },
+  "manuscript_rules": [
+    "Keep confirmatory, frozen diagnostic, and post-hoc exploratory evidence visibly separate.",
+    "Never describe all 900 locked-test commands as evaluated by the historical final system.",
+    "State that 75 is both a semantic-group count in each held-out partition and, separately, the size of one historical consumed command subset.",
+    "Do not claim genuine human-user language, natural-user generalization, deployment safety, or independent verifier evidence.",
+    "Do not select or promote a validation-derived confidence threshold.",
+    "Report all-family results, including negative cascade and representation-sweep outcomes.",
+    "Describe zero unsafe events as zero observed events with finite-sample uncertainty."
+  ],
+  "core_artifact_hashes": {
+    "registry": {
+      "path": "results/phase2/experiment_registry_v1_2/experiment_registry.json",
+      "sha256": "01255a4b6659af91fccd2e0775062463cd124a495a54776334af935cb0ac03ca"
+    },
+    "registry_audit": {
+      "path": "results/phase2/experiment_registry_v1_2/audit.json",
+      "sha256": "b8f842884aa790eebc53257448b60cb7bedf705409826183e7cee1ce01185901"
+    },
+    "dataset_freeze": {
+      "path": "data/v1_2/frozen/synthetic_v1_2_freeze_1/freeze_manifest.json",
+      "sha256": "4201543b05d26eaf04fc9876882d298230aa4acca1087cde465f8799c1bfffeb"
+    },
+    "grounded_mbert": {
+      "path": "results/phase2/v1_2_grounded_mbert_policy/summary.json",
+      "sha256": "40c41192eb4c864671f1e1f1bbec55fb21f666c0e8eac35567a6697d263b4937"
+    },
+    "mbert_char_svm_comparison": {
+      "path": "results/phase2/v1_2_mbert_char_svm_policy_comparison/comparison.json",
+      "sha256": "906e5fa2e6be26652ec3275d05cc08c9211fd5afe0f12a6e1b5c00a7391ba94a"
+    },
+    "full_training_char_svm": {
+      "path": "results/phase2/v1_2_full_training_char_svm_policy/summary.json",
+      "sha256": "683b7a1e7ec333ecb0a0635d050cf7e62ab6964077db90a42789c0708b4fb0f9"
+    },
+    "selective_gate": {
+      "path": "results/phase2/v1_2_full_char_svm_selective_gate/summary.json",
+      "sha256": "6fdc702c02f5a35c7901fda2ce0585d72bd13fe4d77bc8ca476420c29649c9fd"
+    },
+    "all_family_holdout": {
+      "path": "results/phase2/v1_2_all_family_holdout_cv/summary.json",
+      "sha256": "d19d19f35cbe7ca0f3dfc4fbb3bc79c96c0bd3212a1eaf51589504de38914bdb"
+    },
+    "family_statistics": {
+      "path": "results/phase2/v1_2_all_family_holdout_statistics/statistics.json",
+      "sha256": "0e3997a271539150593884c0f69614686ae82397bc1aecebcbaee4d689dec42a"
+    },
+    "family_error_taxonomy": {
+      "path": "results/phase2/v1_2_family_holdout_error_taxonomy/error_taxonomy.json",
+      "sha256": "3647c8682aef5cae90df13bb7066d857b90ac24f704f0e9513c52035796a9ab8"
+    },
+    "location_gate": {
+      "path": "results/phase2/v1_2_location_selective_gate/summary.json",
+      "sha256": "d63174840011fe0d9aab695c5f112324c7b85333ca203a15d1c12c9ea8c93c29"
+    },
+    "augmentation_curve": {
+      "path": "results/phase2/v1_2_colloquial_augmentation_curve/summary.json",
+      "sha256": "10c5edf5b9fbd26eb3a4e79b1d11fa062f21b5effc01101adfe2e09f6b4426c3"
+    }
+  }
+}

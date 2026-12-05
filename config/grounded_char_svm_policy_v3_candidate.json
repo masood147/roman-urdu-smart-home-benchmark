@@ -1,0 +1,73 @@
+{
+  "candidate_id": "grounded-char-svm-policy-v3",
+  "status": "frozen_after_full_spectrum_v1_development_before_full_spectrum_v2_inference",
+  "frozen_date": "2026-11-27",
+  "parent_candidate": "grounded-char-svm-policy-v2",
+  "parent_candidate_sha256": "a89bddea5a4bddae65b3a56209c40d50b980e316e0d3d9cc94744fa79fdb976d",
+  "unchanged_linguistic_models": {
+    "device_type": {
+      "path": "results/phase2/validation_robustness_v1_grounded_char_svm/device_type.joblib",
+      "sha256": "445f66d94e0ad080218d701d23521e30de08b6a5e383d61106a6e9dc7effc728",
+      "bytes": 501200
+    },
+    "location": {
+      "path": "results/phase2/validation_robustness_v1_grounded_char_svm/location.joblib",
+      "sha256": "042013196c75fa52831466291de2af52a8929f3817143d6e8a8f9e62828f39ed",
+      "bytes": 501120
+    },
+    "action": {
+      "path": "results/phase2/validation_robustness_v1_grounded_char_svm/action.joblib",
+      "sha256": "6a5e092bc2098b285a5d0614381739cc242690a81a6c9f69190935de11839f57",
+      "bytes": 764712
+    },
+    "validity": {
+      "path": "results/phase2/validation_robustness_v1_grounded_char_svm/validity.joblib",
+      "sha256": "2c96b9a466b40214e833516001809844531e1616123a14b25ce60d50d7f09cb2",
+      "bytes": 313048
+    }
+  },
+  "parameter_extractor": {
+    "path": "scripts/candidate_v2_parameter_extractor.py",
+    "sha256": "11397aaabf0b72c55b3634908017148dd5f672cef68ae1e490181ae55e00fdca",
+    "numeric_rule": "first signed integer anywhere in command",
+    "mode_rule": "token immediately following mode",
+    "fallback": "empty"
+  },
+  "evidence_grounder": {
+    "path": "scripts/candidate_v3_evidence_grounder.py",
+    "sha256": "6e674253e0e82e6084368a1da1f3cfb770292b9ff365a4532e5f1db9b8f2b095",
+    "location_rule": "explicit alias required",
+    "action_rule": "explicit cue required after removing device phrase",
+    "missing_evidence": "empty slot leading to ambiguous rejection"
+  },
+  "decision_policy": {
+    "path": "config/virtual_home_v1_0_candidate.json",
+    "sha256": "5c9c65b9e1ab7af1f774d7e8a39c74804313796ff02d629023b5c2f65be6b574",
+    "rule_order": [
+      "preserve predicted ambiguous or malformed",
+      "require complete device/location/action",
+      "inventory device-location check",
+      "device capability check",
+      "parameter allowed-value check",
+      "otherwise valid"
+    ],
+    "parameter_normalization": "trim + casefold; parse signed integer when possible"
+  },
+  "output_schema": {
+    "device_type": "canonical label",
+    "location": "canonical label",
+    "action": "canonical label",
+    "parameter_value": "canonical value or empty",
+    "validity": "valid|ambiguous|unavailable_device|unsupported_action|invalid_parameter|malformed"
+  },
+  "evaluation_metric": "exact device_type, location, action, normalized parameter_value, and final validity",
+  "development_evidence": {
+    "replay_sha256": "b0cb71f21b3469f23388d2c575af94c68bdd5d786d470df88518e9d08123f664",
+    "summary_sha256": "7d9e7e7b722f4370aebf7b2a3f19bb1287254c48d75c8d0a13d07a26a943f270"
+  },
+  "guardrails": [
+    "Full-spectrum v1 is development evidence only.",
+    "V3 remains unchanged during full-spectrum v2 inference.",
+    "Synthetic Roman Urdu scope only."
+  ]
+}

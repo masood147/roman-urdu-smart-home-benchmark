@@ -1,0 +1,173 @@
+{
+  "evidence_tier": "post_hoc_internal_group_and_family_holdout",
+  "scope": {
+    "commands": 350,
+    "semantic_groups": 350,
+    "held_out_family": "split_specific_colloquial_paraphrase"
+  },
+  "ungated": {
+    "executions": 81,
+    "correct_executions": 16,
+    "unsafe_executions": 65,
+    "execution_precision": 0.19753086419753085,
+    "valid_command_false_rejection_rate": 0.6333333333333333,
+    "correct_executions_lost_vs_ungated": 0,
+    "unsafe_executions_removed_vs_ungated": 0
+  },
+  "minimum_training_margin_single_head_ablation": {
+    "device_type": {
+      "executions": 75,
+      "correct_executions": 16,
+      "unsafe_executions": 59,
+      "execution_precision": 0.21333333333333335,
+      "valid_command_false_rejection_rate": 0.6571428571428571,
+      "correct_executions_lost_vs_ungated": 0,
+      "unsafe_executions_removed_vs_ungated": 6
+    },
+    "location": {
+      "executions": 1,
+      "correct_executions": 1,
+      "unsafe_executions": 0,
+      "execution_precision": 1.0,
+      "valid_command_false_rejection_rate": 0.9952380952380953,
+      "correct_executions_lost_vs_ungated": 15,
+      "unsafe_executions_removed_vs_ungated": 65
+    },
+    "action": {
+      "executions": 55,
+      "correct_executions": 13,
+      "unsafe_executions": 42,
+      "execution_precision": 0.23636363636363636,
+      "valid_command_false_rejection_rate": 0.7476190476190476,
+      "correct_executions_lost_vs_ungated": 3,
+      "unsafe_executions_removed_vs_ungated": 23
+    },
+    "validity": {
+      "executions": 81,
+      "correct_executions": 16,
+      "unsafe_executions": 65,
+      "execution_precision": 0.19753086419753085,
+      "valid_command_false_rejection_rate": 0.6333333333333333,
+      "correct_executions_lost_vs_ungated": 0,
+      "unsafe_executions_removed_vs_ungated": 0
+    }
+  },
+  "location_margin_fraction_curve": [
+    {
+      "fraction_of_minimum_correct_training_location_margin": 0.0,
+      "executions": 81,
+      "correct_executions": 16,
+      "unsafe_executions": 65,
+      "execution_precision": 0.19753086419753085,
+      "valid_command_false_rejection_rate": 0.6333333333333333,
+      "correct_executions_lost_vs_ungated": 0,
+      "unsafe_executions_removed_vs_ungated": 0
+    },
+    {
+      "fraction_of_minimum_correct_training_location_margin": 0.1,
+      "executions": 67,
+      "correct_executions": 15,
+      "unsafe_executions": 52,
+      "execution_precision": 0.22388059701492538,
+      "valid_command_false_rejection_rate": 0.6904761904761905,
+      "correct_executions_lost_vs_ungated": 1,
+      "unsafe_executions_removed_vs_ungated": 13
+    },
+    {
+      "fraction_of_minimum_correct_training_location_margin": 0.2,
+      "executions": 45,
+      "correct_executions": 14,
+      "unsafe_executions": 31,
+      "execution_precision": 0.3111111111111111,
+      "valid_command_false_rejection_rate": 0.7904761904761904,
+      "correct_executions_lost_vs_ungated": 2,
+      "unsafe_executions_removed_vs_ungated": 34
+    },
+    {
+      "fraction_of_minimum_correct_training_location_margin": 0.3,
+      "executions": 26,
+      "correct_executions": 14,
+      "unsafe_executions": 12,
+      "execution_precision": 0.5384615384615384,
+      "valid_command_false_rejection_rate": 0.8809523809523809,
+      "correct_executions_lost_vs_ungated": 2,
+      "unsafe_executions_removed_vs_ungated": 53
+    },
+    {
+      "fraction_of_minimum_correct_training_location_margin": 0.4,
+      "executions": 19,
+      "correct_executions": 14,
+      "unsafe_executions": 5,
+      "execution_precision": 0.7368421052631579,
+      "valid_command_false_rejection_rate": 0.9142857142857143,
+      "correct_executions_lost_vs_ungated": 2,
+      "unsafe_executions_removed_vs_ungated": 60
+    },
+    {
+      "fraction_of_minimum_correct_training_location_margin": 0.5,
+      "executions": 16,
+      "correct_executions": 14,
+      "unsafe_executions": 2,
+      "execution_precision": 0.875,
+      "valid_command_false_rejection_rate": 0.9238095238095239,
+      "correct_executions_lost_vs_ungated": 2,
+      "unsafe_executions_removed_vs_ungated": 63
+    },
+    {
+      "fraction_of_minimum_correct_training_location_margin": 0.6,
+      "executions": 13,
+      "correct_executions": 12,
+      "unsafe_executions": 1,
+      "execution_precision": 0.9230769230769231,
+      "valid_command_false_rejection_rate": 0.9380952380952381,
+      "correct_executions_lost_vs_ungated": 4,
+      "unsafe_executions_removed_vs_ungated": 64
+    },
+    {
+      "fraction_of_minimum_correct_training_location_margin": 0.7,
+      "executions": 10,
+      "correct_executions": 9,
+      "unsafe_executions": 1,
+      "execution_precision": 0.9,
+      "valid_command_false_rejection_rate": 0.9523809523809523,
+      "correct_executions_lost_vs_ungated": 7,
+      "unsafe_executions_removed_vs_ungated": 64
+    },
+    {
+      "fraction_of_minimum_correct_training_location_margin": 0.8,
+      "executions": 6,
+      "correct_executions": 6,
+      "unsafe_executions": 0,
+      "execution_precision": 1.0,
+      "valid_command_false_rejection_rate": 0.9714285714285714,
+      "correct_executions_lost_vs_ungated": 10,
+      "unsafe_executions_removed_vs_ungated": 65
+    },
+    {
+      "fraction_of_minimum_correct_training_location_margin": 0.9,
+      "executions": 6,
+      "correct_executions": 6,
+      "unsafe_executions": 0,
+      "execution_precision": 1.0,
+      "valid_command_false_rejection_rate": 0.9714285714285714,
+      "correct_executions_lost_vs_ungated": 10,
+      "unsafe_executions_removed_vs_ungated": 65
+    },
+    {
+      "fraction_of_minimum_correct_training_location_margin": 1.0,
+      "executions": 1,
+      "correct_executions": 1,
+      "unsafe_executions": 0,
+      "execution_precision": 1.0,
+      "valid_command_false_rejection_rate": 0.9952380952380953,
+      "correct_executions_lost_vs_ungated": 15,
+      "unsafe_executions_removed_vs_ungated": 65
+    }
+  ],
+  "guardrails": [
+    "The location head was selected after component-error analysis; this is post-hoc diagnostic evidence.",
+    "Thresholds are fixed fractions of each fold's minimum correctly classified training location margin; evaluation labels do not set thresholds.",
+    "The complete curve is reported and no operating point is promoted as independently confirmed.",
+    "Validation and locked-test commands are not used."
+  ]
+}

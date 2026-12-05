@@ -1,0 +1,46 @@
+{
+  "dataset_version": "pilot-0.3.0-candidate",
+  "active": false,
+  "row_count": 219,
+  "variation_group_count": 68,
+  "review_status": "pending_independent_human_review",
+  "source_type": {
+    "synthetic_manual": 219
+  },
+  "split": {
+    "test": 37,
+    "train": 138,
+    "validation": 44
+  },
+  "validity": {
+    "ambiguous": 85,
+    "invalid_parameter": 18,
+    "malformed": 7,
+    "unavailable_device": 8,
+    "unsupported_action": 11,
+    "valid": 90
+  },
+  "group_validity": {
+    "ambiguous": 26,
+    "invalid_parameter": 6,
+    "malformed": 2,
+    "unavailable_device": 2,
+    "unsupported_action": 4,
+    "valid": 28
+  },
+  "variation_type": {
+    "abbreviation": 9,
+    "canonical": 56,
+    "code_mixed": 5,
+    "lexical_variant": 11,
+    "location_variant": 31,
+    "malformed_noise": 7,
+    "numeric_word": 15,
+    "paraphrase": 6,
+    "politeness": 38,
+    "token_deletion": 4,
+    "vague_verb": 5,
+    "vowel_omission": 7,
+    "word_join": 25
+  }
+}

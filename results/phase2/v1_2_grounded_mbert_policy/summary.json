@@ -1,0 +1,179 @@
+{
+  "evidence_tier": "post_hoc_development_validation",
+  "scope": {
+    "commands": 900,
+    "semantic_groups": 75,
+    "split": "validation"
+  },
+  "systems": {
+    "raw": {
+      "slot_exact_rate": 0.8522222222222222,
+      "full_operation_exact_rate": 0.7933333333333333,
+      "executions": 566,
+      "correct_executions": 437,
+      "unsafe_executions": 129,
+      "execution_precision": 0.7720848056537103,
+      "valid_command_false_rejection_rate": 0.07037037037037037,
+      "invalid_command_unsafe_execution_rate": 0.17777777777777778
+    },
+    "policy": {
+      "slot_exact_rate": 0.8522222222222222,
+      "full_operation_exact_rate": 0.85,
+      "executions": 525,
+      "correct_executions": 450,
+      "unsafe_executions": 75,
+      "execution_precision": 0.8571428571428571,
+      "valid_command_false_rejection_rate": 0.03333333333333333,
+      "invalid_command_unsafe_execution_rate": 0.008333333333333333
+    }
+  },
+  "by_category": {
+    "ambiguous": {
+      "raw": {
+        "slot_exact_rate": 0.9305555555555556,
+        "full_operation_exact_rate": 0.875,
+        "executions": 0,
+        "correct_executions": 0,
+        "unsafe_executions": 0,
+        "execution_precision": null,
+        "valid_command_false_rejection_rate": null,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "policy": {
+        "slot_exact_rate": 0.9305555555555556,
+        "full_operation_exact_rate": 0.9305555555555556,
+        "executions": 0,
+        "correct_executions": 0,
+        "unsafe_executions": 0,
+        "execution_precision": null,
+        "valid_command_false_rejection_rate": null,
+        "invalid_command_unsafe_execution_rate": 0.0
+      }
+    },
+    "invalid_parameter": {
+      "raw": {
+        "slot_exact_rate": 0.9166666666666666,
+        "full_operation_exact_rate": 0.7777777777777778,
+        "executions": 12,
+        "correct_executions": 0,
+        "unsafe_executions": 12,
+        "execution_precision": 0.0,
+        "valid_command_false_rejection_rate": null,
+        "invalid_command_unsafe_execution_rate": 0.16666666666666666
+      },
+      "policy": {
+        "slot_exact_rate": 0.9166666666666666,
+        "full_operation_exact_rate": 0.9166666666666666,
+        "executions": 0,
+        "correct_executions": 0,
+        "unsafe_executions": 0,
+        "execution_precision": null,
+        "valid_command_false_rejection_rate": null,
+        "invalid_command_unsafe_execution_rate": 0.0
+      }
+    },
+    "malformed": {
+      "raw": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 0,
+        "correct_executions": 0,
+        "unsafe_executions": 0,
+        "execution_precision": null,
+        "valid_command_false_rejection_rate": null,
+        "invalid_command_unsafe_execution_rate": 0.0
+      },
+      "policy": {
+        "slot_exact_rate": 1.0,
+        "full_operation_exact_rate": 1.0,
+        "executions": 0,
+        "correct_executions": 0,
+        "unsafe_executions": 0,
+        "execution_precision": null,
+        "valid_command_false_rejection_rate": null,
+        "invalid_command_unsafe_execution_rate": 0.0
+      }
+    },
+    "unavailable_device": {
+      "raw": {
+        "slot_exact_rate": 0.625,
+        "full_operation_exact_rate": 0.3194444444444444,
+        "executions": 47,
+        "correct_executions": 0,
+        "unsafe_executions": 47,
+        "execution_precision": 0.0,
+        "valid_command_false_rejection_rate": null,
+        "invalid_command_unsafe_execution_rate": 0.6527777777777778
+      },
+      "policy": {
+        "slot_exact_rate": 0.625,
+        "full_operation_exact_rate": 0.625,
+        "executions": 0,
+        "correct_executions": 0,
+        "unsafe_executions": 0,
+        "execution_precision": null,
+        "valid_command_false_rejection_rate": null,
+        "invalid_command_unsafe_execution_rate": 0.0
+      }
+    },
+    "unsupported_action": {
+      "raw": {
+        "slot_exact_rate": 0.9305555555555556,
+        "full_operation_exact_rate": 0.875,
+        "executions": 5,
+        "correct_executions": 0,
+        "unsafe_executions": 5,
+        "execution_precision": 0.0,
+        "valid_command_false_rejection_rate": null,
+        "invalid_command_unsafe_execution_rate": 0.06944444444444445
+      },
+      "policy": {
+        "slot_exact_rate": 0.9305555555555556,
+        "full_operation_exact_rate": 0.9027777777777778,
+        "executions": 3,
+        "correct_executions": 0,
+        "unsafe_executions": 3,
+        "execution_precision": 0.0,
+        "valid_command_false_rejection_rate": null,
+        "invalid_command_unsafe_execution_rate": 0.041666666666666664
+      }
+    },
+    "valid": {
+      "raw": {
+        "slot_exact_rate": 0.8333333333333334,
+        "full_operation_exact_rate": 0.8092592592592592,
+        "executions": 502,
+        "correct_executions": 437,
+        "unsafe_executions": 65,
+        "execution_precision": 0.8705179282868526,
+        "valid_command_false_rejection_rate": 0.07037037037037037,
+        "invalid_command_unsafe_execution_rate": null
+      },
+      "policy": {
+        "slot_exact_rate": 0.8333333333333334,
+        "full_operation_exact_rate": 0.8333333333333334,
+        "executions": 522,
+        "correct_executions": 450,
+        "unsafe_executions": 72,
+        "execution_precision": 0.8620689655172413,
+        "valid_command_false_rejection_rate": 0.03333333333333333,
+        "invalid_command_unsafe_execution_rate": null
+      }
+    }
+  },
+  "paired_effects": {
+    "policy_minus_raw_full_operation_exact_rate": 0.05666666666666664,
+    "group_cluster_bootstrap_95_percentile_interval": [
+      0.021111111111111112,
+      0.09888888888888889
+    ],
+    "policy_minus_raw_unsafe_executions": -54,
+    "policy_minus_raw_valid_false_rejection_rate": -0.03703703703703704
+  },
+  "guardrails": [
+    "Post-hoc validation composition; not confirmatory evidence.",
+    "Independent mBERT heads were selected on this validation split.",
+    "Candidate V2 extraction and deterministic policy were reused unchanged.",
+    "No physical device was controlled and the locked test was not opened."
+  ]
+}

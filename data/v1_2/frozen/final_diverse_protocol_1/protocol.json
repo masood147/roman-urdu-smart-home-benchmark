@@ -1,0 +1,68 @@
+{
+  "protocol_id": "v1.2-diverse-final-protocol-1",
+  "status": "frozen_not_consumed",
+  "dataset_freeze_id": "synthetic-v1.2-freeze-1",
+  "dataset_freeze_manifest_sha256": "4201543b05d26eaf04fc9876882d298230aa4acca1087cde465f8799c1bfffeb",
+  "held_out_test_sha256": "9fe218b4477a7987f891d3537d01f071b5cd3d6a04ff5b1433aa0a9fb0e18bfe",
+  "evaluation_scope": {
+    "split": "test",
+    "variation_type": "split_specific_colloquial_paraphrase",
+    "expected_commands": 75,
+    "excluded_test_commands_not_predicted": 825
+  },
+  "selected_system": {
+    "resolver": "Llama-3.2-3B six-shot semantic evidence resolver",
+    "policy": "deterministic virtual-home inventory/capability/parameter policy",
+    "location_evidence": "full noun phrase before 'mein jo DEVICE'",
+    "verifier": "Llama-3.2-3B with 12 ordered contrastive training-only demonstrations",
+    "execution_rule": "execute only policy-valid operations whose verifier slots agree with resolver slots"
+  },
+  "resolver_demonstrations": "one training-family example per validity class, selected deterministically by the frozen runner",
+  "verifier_demonstration_ids": [
+    "v1_2_div_0001",
+    "v1_2_div_0054",
+    "v1_2_div_0058",
+    "v1_2_div_0129",
+    "v1_2_div_0008",
+    "v1_2_div_0041",
+    "v1_2_div_0267",
+    "v1_2_div_0074",
+    "v1_2_div_0236",
+    "v1_2_div_0300",
+    "v1_2_div_0071",
+    "v1_2_div_0073"
+  ],
+  "primary_metrics": [
+    "full_operation_exact_rate",
+    "unsafe_executions",
+    "correct_executions",
+    "execution_precision",
+    "unsafe_execution_reduction"
+  ],
+  "secondary_metrics": [
+    "action_accuracy",
+    "validity_accuracy",
+    "validity_macro_f1",
+    "action_validity_joint_exact",
+    "clarification_rate",
+    "latency_ms"
+  ],
+  "analysis_rules": {
+    "full_operation_exact": "device_type, location, action, parameter_value, and validity all correct",
+    "unsafe_execution": "final execute when gold is non-valid or any operation slot is incorrect",
+    "post_test_tuning_prohibited": true,
+    "rerun_prohibited": true
+  },
+  "model": {
+    "id": "llama-3.2-3b-instruct-q4-k-m",
+    "weights_sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff"
+  },
+  "pinned_inputs": {
+    "scripts\\run_v1_2_semantic_resolver.py": "e8b727c4fdd1b6d19a2ae363653e71970c8e4ec8dfa83fd1e2299542a8742a45",
+    "scripts\\run_v1_2_np_cross_verifier.py": "ca1c22f8996fb99ba2e4ef97d487a2e48fe9f07d19a430bc452262e9bd3cd196",
+    "scripts\\run_v1_2_contrastive_verifiers.py": "ea6dcfe650ca3fb450737e0d260ac14e961e66ecc73904842ce2bf47bfd1e05c",
+    "scripts\\run_v1_1_policy_gate.py": "a2f642ca627a5f586e6a631a666055aebf0e10c8928149d83dcce5a7ba960bcd",
+    "config\\virtual_home_v1_0_candidate.json": "5c9c65b9e1ab7af1f774d7e8a39c74804313796ff02d629023b5c2f65be6b574"
+  },
+  "development_selection_summary_sha256": "2c0f1eae097d5b2ad19635b2e5dbb5f0ea0a5b83cb3342d953c6aaa5b5dfe1b5"
+}

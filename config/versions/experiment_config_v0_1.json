@@ -1,0 +1,9 @@
+{
+  "config_version": "0.1.0",
+  "random_seed": 2026,
+  "dataset_version": "pilot-0.2.0",
+  "dataset_path": "data/pilot_commands.csv",
+  "home_config_path": "config/virtual_home.json",
+  "conditions_planned": ["A_raw_baseline", "B_normalized_baseline", "C_normalized_validated"],
+  "status": "proposal_phase_not_run"
+}

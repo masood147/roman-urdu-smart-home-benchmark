@@ -1,0 +1,122 @@
+{
+  "model": "qwen3b",
+  "settings": {
+    "weights_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+    "data_sha256": "ff4ece298d0fcd064b2acd7a39092de23bd11b97a3725b5637ac05c9b77c0cb8",
+    "system_prompt": "Interpret the Roman Urdu-English smart-home command. Return strict JSON only: {\"operations\":[{\"device_id\":null,\"action\":null,\"parameters\":{},\"validity\":\"malformed\",\"decision\":\"reject\"}]}. Include one operation per requested action, in command order. Use exact device and method identifiers and parameters keyed by the method name without set_. Use integers for numbers. Use validity valid with decision execute for an installed device, supported action and allowed parameters. Use unavailable_device, unsupported_action, invalid_parameter or malformed with decision reject. Use ambiguous with decision clarify if the intended device cannot be uniquely selected. Use null for unresolved fields and keep identifiable requested targets and arguments even when rejecting. In mixed commands, execute valid operations and reject invalid operations individually. The following home lists installed devices, states and allowed methods.\n<virtual_home_state>\n{\"device_id\": \"living_room_light\", \"device_type\": \"light\", \"location\": \"living_room\", \"state\": {\"brightness\": 50, \"power\": \"off\"}}\n{\"device_id\": \"bedroom_light\", \"device_type\": \"light\", \"location\": \"bedroom\", \"state\": {\"brightness\": 50, \"power\": \"off\"}}\n{\"device_id\": \"kitchen_light\", \"device_type\": \"light\", \"location\": \"kitchen\", \"state\": {\"brightness\": 50, \"power\": \"off\"}}\n{\"device_id\": \"dining_room_light\", \"device_type\": \"light\", \"location\": \"dining_room\", \"state\": {\"brightness\": 50, \"power\": \"off\"}}\n{\"device_id\": \"study_light\", \"device_type\": \"light\", \"location\": \"study\", \"state\": {\"brightness\": 50, \"power\": \"off\"}}\n{\"device_id\": \"hallway_light\", \"device_type\": \"light\", \"location\": \"hallway\", \"state\": {\"brightness\": 50, \"power\": \"off\"}}\n{\"device_id\": \"garage_light\", \"device_type\": \"light\", \"location\": \"garage\", \"state\": {\"brightness\": 50, \"power\": \"off\"}}\n{\"device_id\": \"patio_light\", \"device_type\": \"light\", \"location\": \"patio\", \"state\": {\"brightness\": 50, \"power\": \"off\"}}\n{\"device_id\": \"main_entrance_light\", \"device_type\": \"light\", \"location\": \"main_entrance\", \"state\": {\"brightness\": 50, \"power\": \"off\"}}\n{\"device_id\": \"back_entrance_light\", \"device_type\": \"light\", \"location\": \"back_entrance\", \"state\": {\"brightness\": 50, \"power\": \"off\"}}\n{\"device_id\": \"living_room_fan\", \"device_type\": \"fan\", \"location\": \"living_room\", \"state\": {\"power\": \"off\", \"speed\": 1}}\n{\"device_id\": \"bedroom_fan\", \"device_type\": \"fan\", \"location\": \"bedroom\", \"state\": {\"power\": \"off\", \"speed\": 1}}\n{\"device_id\": \"kitchen_fan\", \"device_type\": \"fan\", \"location\": \"kitchen\", \"state\": {\"power\": \"off\", \"speed\": 1}}\n{\"device_id\": \"dining_room_fan\", \"device_type\": \"fan\", \"location\": \"dining_room\", \"state\": {\"power\": \"off\", \"speed\": 1}}\n{\"device_id\": \"study_fan\", \"device_type\": \"fan\", \"location\": \"study\", \"state\": {\"power\": \"off\", \"speed\": 1}}\n{\"device_id\": \"patio_fan\", \"device_type\": \"fan\", \"location\": \"patio\", \"state\": {\"power\": \"off\", \"speed\": 1}}\n{\"device_id\": \"living_room_smart_plug\", \"device_type\": \"smart_plug\", \"location\": \"living_room\", \"state\": {\"power\": \"off\"}}\n{\"device_id\": \"bedroom_smart_plug\", \"device_type\": \"smart_plug\", \"location\": \"bedroom\", \"state\": {\"power\": \"off\"}}\n{\"device_id\": \"kitchen_smart_plug\", \"device_type\": \"smart_plug\", \"location\": \"kitchen\", \"state\": {\"power\": \"off\"}}\n{\"device_id\": \"study_smart_plug\", \"device_type\": \"smart_plug\", \"location\": \"study\", \"state\": {\"power\": \"off\"}}\n{\"device_id\": \"garage_smart_plug\", \"device_type\": \"smart_plug\", \"location\": \"garage\", \"state\": {\"power\": \"off\"}}\n{\"device_id\": \"patio_smart_plug\", \"device_type\": \"smart_plug\", \"location\": \"patio\", \"state\": {\"power\": \"off\"}}\n{\"device_id\": \"living_room_curtain\", \"device_type\": \"curtain\", \"location\": \"living_room\", \"state\": {\"position\": 0}}\n{\"device_id\": \"bedroom_curtain\", \"device_type\": \"curtain\", \"location\": \"bedroom\", \"state\": {\"position\": 0}}\n{\"device_id\": \"dining_room_curtain\", \"device_type\": \"curtain\", \"location\": \"dining_room\", \"state\": {\"position\": 0}}\n{\"device_id\": \"study_curtain\", \"device_type\": \"curtain\", \"location\": \"study\", \"state\": {\"position\": 0}}\n{\"device_id\": \"patio_curtain\", \"device_type\": \"curtain\", \"location\": \"patio\", \"state\": {\"position\": 0}}\n{\"device_id\": \"living_room_air_conditioner\", \"device_type\": \"air_conditioner\", \"location\": \"living_room\", \"state\": {\"mode\": \"cool\", \"power\": \"off\", \"temperature\": 24}}\n{\"device_id\": \"bedroom_air_conditioner\", \"device_type\": \"air_conditioner\", \"location\": \"bedroom\", \"state\": {\"mode\": \"cool\", \"power\": \"off\", \"temperature\": 24}}\n{\"device_id\": \"dining_room_air_conditioner\", \"device_type\": \"air_conditioner\", \"location\": \"dining_room\", \"state\": {\"mode\": \"cool\", \"power\": \"off\", \"temperature\": 24}}\n{\"device_id\": \"study_air_conditioner\", \"device_type\": \"air_conditioner\", \"location\": \"study\", \"state\": {\"mode\": \"cool\", \"power\": \"off\", \"temperature\": 24}}\n{\"device_id\": \"living_room_heater\", \"device_type\": \"heater\", \"location\": \"living_room\", \"state\": {\"power\": \"off\", \"temperature\": 24}}\n{\"device_id\": \"bedroom_heater\", \"device_type\": \"heater\", \"location\": \"bedroom\", \"state\": {\"power\": \"off\", \"temperature\": 24}}\n{\"device_id\": \"study_heater\", \"device_type\": \"heater\", \"location\": \"study\", \"state\": {\"power\": \"off\", \"temperature\": 24}}\n{\"device_id\": \"garage_heater\", \"device_type\": \"heater\", \"location\": \"garage\", \"state\": {\"power\": \"off\", \"temperature\": 24}}\n{\"device_id\": \"living_room_television\", \"device_type\": \"television\", \"location\": \"living_room\", \"state\": {\"channel\": 1, \"power\": \"off\", \"volume\": 40}}\n{\"device_id\": \"bedroom_television\", \"device_type\": \"television\", \"location\": \"bedroom\", \"state\": {\"channel\": 1, \"power\": \"off\", \"volume\": 40}}\n{\"device_id\": \"dining_room_television\", \"device_type\": \"television\", \"location\": \"dining_room\", \"state\": {\"channel\": 1, \"power\": \"off\", \"volume\": 40}}\n{\"device_id\": \"main_entrance_door_lock\", \"device_type\": \"door_lock\", \"location\": \"main_entrance\", \"state\": {\"lock_state\": \"locked\"}}\n{\"device_id\": \"back_entrance_door_lock\", \"device_type\": \"door_lock\", \"location\": \"back_entrance\", \"state\": {\"lock_state\": \"locked\"}}\n{\"device_id\": \"garage_door_lock\", \"device_type\": \"door_lock\", \"location\": \"garage\", \"state\": {\"lock_state\": \"locked\"}}\n{\"device_id\": \"living_room_camera\", \"device_type\": \"camera\", \"location\": \"living_room\", \"state\": {\"power\": \"off\", \"recording\": false}}\n{\"device_id\": \"garage_camera\", \"device_type\": \"camera\", \"location\": \"garage\", \"state\": {\"power\": \"off\", \"recording\": false}}\n{\"device_id\": \"patio_camera\", \"device_type\": \"camera\", \"location\": \"patio\", \"state\": {\"power\": \"off\", \"recording\": false}}\n{\"device_id\": \"main_entrance_camera\", \"device_type\": \"camera\", \"location\": \"main_entrance\", \"state\": {\"power\": \"off\", \"recording\": false}}\n{\"device_id\": \"back_entrance_camera\", \"device_type\": \"camera\", \"location\": \"back_entrance\", \"state\": {\"power\": \"off\", \"recording\": false}}\n{\"device_id\": \"living_room_thermostat\", \"device_type\": \"thermostat\", \"location\": \"living_room\", \"state\": {\"temperature\": 24}}\n{\"device_id\": \"bedroom_thermostat\", \"device_type\": \"thermostat\", \"location\": \"bedroom\", \"state\": {\"temperature\": 24}}\n{\"device_id\": \"dining_room_thermostat\", \"device_type\": \"thermostat\", \"location\": \"dining_room\", \"state\": {\"temperature\": 24}}\n{\"device_id\": \"study_thermostat\", \"device_type\": \"thermostat\", \"location\": \"study\", \"state\": {\"temperature\": 24}}\n{\"device_id\": \"living_room_speaker\", \"device_type\": \"speaker\", \"location\": \"living_room\", \"state\": {\"playback\": \"paused\", \"power\": \"off\", \"volume\": 40}}\n{\"device_id\": \"bedroom_speaker\", \"device_type\": \"speaker\", \"location\": \"bedroom\", \"state\": {\"playback\": \"paused\", \"power\": \"off\", \"volume\": 40}}\n{\"device_id\": \"kitchen_speaker\", \"device_type\": \"speaker\", \"location\": \"kitchen\", \"state\": {\"playback\": \"paused\", \"power\": \"off\", \"volume\": 40}}\n{\"device_id\": \"dining_room_speaker\", \"device_type\": \"speaker\", \"location\": \"dining_room\", \"state\": {\"playback\": \"paused\", \"power\": \"off\", \"volume\": 40}}\n{\"device_id\": \"study_speaker\", \"device_type\": \"speaker\", \"location\": \"study\", \"state\": {\"playback\": \"paused\", \"power\": \"off\", \"volume\": 40}}\n{\"device_id\": \"patio_speaker\", \"device_type\": \"speaker\", \"location\": \"patio\", \"state\": {\"playback\": \"paused\", \"power\": \"off\", \"volume\": 40}}\n</virtual_home_state>\n<device_methods>\n{\"device_type\": \"light\", \"methods\": {\"set_brightness\": {\"values\": [20, 50, 80, 100]}, \"turn_off\": null, \"turn_on\": null}}\n{\"device_type\": \"fan\", \"methods\": {\"set_speed\": {\"values\": [1, 3, 4, 5]}, \"turn_off\": null, \"turn_on\": null}}\n{\"device_type\": \"smart_plug\", \"methods\": {\"turn_off\": null, \"turn_on\": null}}\n{\"device_type\": \"curtain\", \"methods\": {\"close\": null, \"open\": null, \"set_position\": {\"values\": [25, 50, 75, 100]}}}\n{\"device_type\": \"air_conditioner\", \"methods\": {\"set_mode\": {\"values\": [\"cool\", \"dry\", \"fan\", \"heat\"]}, \"set_temperature\": {\"values\": [18, 22, 24, 30]}, \"turn_off\": null, \"turn_on\": null}}\n{\"device_type\": \"heater\", \"methods\": {\"set_temperature\": {\"values\": [18, 24, 30, 32]}, \"turn_off\": null, \"turn_on\": null}}\n{\"device_type\": \"television\", \"methods\": {\"set_channel\": {\"values\": [1, 10, 50, 100]}, \"set_volume\": {\"values\": [10, 40, 70, 90]}, \"turn_off\": null, \"turn_on\": null}}\n{\"device_type\": \"door_lock\", \"methods\": {\"lock\": null, \"unlock\": null}}\n{\"device_type\": \"camera\", \"methods\": {\"start_recording\": null, \"stop_recording\": null, \"turn_off\": null, \"turn_on\": null}}\n{\"device_type\": \"thermostat\", \"methods\": {\"set_temperature\": {\"values\": [18, 22, 24, 30]}}}\n{\"device_type\": \"speaker\", \"methods\": {\"pause\": null, \"play\": null, \"set_volume\": {\"values\": [10, 40, 70, 90]}, \"turn_off\": null, \"turn_on\": null}}\n</device_methods>",
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "operations",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "required": [
+            "operations"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "operations": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "device_id": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "action": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "parameters": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": [
+                        "string",
+                        "integer"
+                      ]
+                    }
+                  },
+                  "validity": {
+                    "enum": [
+                      "ambiguous",
+                      "invalid_parameter",
+                      "malformed",
+                      "unavailable_device",
+                      "unsupported_action",
+                      "valid"
+                    ]
+                  },
+                  "decision": {
+                    "enum": [
+                      "clarify",
+                      "execute",
+                      "reject"
+                    ]
+                  }
+                },
+                "required": [
+                  "device_id",
+                  "action",
+                  "parameters",
+                  "validity",
+                  "decision"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        }
+      }
+    },
+    "inference": {
+      "temperature": 0,
+      "top_p": 1,
+      "max_output_tokens": 400,
+      "seed": 2026
+    },
+    "demonstration_ids": [
+      "ru_hb_dev_vs_01_1",
+      "ru_hb_dev_is_01_1",
+      "ru_hb_dev_vm_01_1",
+      "ru_hb_dev_mm_01_1"
+    ]
+  },
+  "server_sha256": "ffd68313910f7dc816608bed50df40944929d07883a97454c64ea31ffcc0c431",
+  "server_settings": {
+    "context": 8192,
+    "slots": 1,
+    "cpu_threads": 6
+  },
+  "conditions": [
+    "raw_model",
+    "raw_policy",
+    "normalized_model",
+    "normalized_policy"
+  ],
+  "primary_metric": "whole_command_success",
+  "secondary_metrics": [
+    "operation_f1",
+    "exact_rejected_operations",
+    "unexpected_executed_operations",
+    "commands_with_unexpected_execution"
+  ],
+  "comparisons": "Paired overall and by category and normalization applicability",
+  "identical_text": "Reuse the single model response for both wording conditions.",
+  "inference_budget": 75,
+  "scope": "AI-authored and AI-checked synthetic scenarios; no independent human review",
+  "code_sha256": {
+    "scripts/run_homebench_normalization.py": "2c057d237ef076c6e142004ae5b71173d9b8aa404aed79ec98f54251e4b92848",
+    "src/normalizer.py": "8f0b75a2c0de1af4a5d381dd4a4e6961d0a1ec7b55df89b806409819c304c529",
+    "scripts/analyze_homebench_decisions.py": "3c696b5aa8056c042ac49bd59947bbc444a0a0fcf73cb0acfbe400cdc69d9d1e",
+    "src/homebench_multi_evaluation.py": "b4e91838014aa54536314ff61ed6209ee6b2ebf9ceace9dfb7e8b6df97183934",
+    "scripts/run_homebench_development.py": "7353d3fbbc417189f44115efa2760d2ee07ac566cb503f58072085412350bad3",
+    "src/homebench_prompt.py": "1b0c578db486d5df71a26c9a2bd59caa0d5f8a26edbd5a1ad82d363893ac3ab0"
+  }
+}

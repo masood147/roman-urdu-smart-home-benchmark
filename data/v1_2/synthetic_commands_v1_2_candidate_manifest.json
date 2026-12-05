@@ -1,0 +1,24 @@
+{
+  "dataset_version": "1.2",
+  "status": "synthetic_candidate_not_test_authorized",
+  "commands": 6000,
+  "semantic_groups": 500,
+  "base_variants_per_group": 11,
+  "diverse_paraphrases": 500,
+  "split_counts": {
+    "train": 4200,
+    "validation": 900,
+    "test": 900
+  },
+  "paraphrase_split_counts": {
+    "train": 350,
+    "validation": 75,
+    "test": 75
+  },
+  "source_claim": "researcher-authored controlled synthetic benchmark with AI-authored colloquial paraphrases",
+  "real_participant_commands": 0,
+  "human_participant_claims_allowed": false,
+  "test_locked": true,
+  "base_sha256": "937b48f1bc561ae68383c48f436dd7603316431f6cc08636f3f40c30233ece67",
+  "builder_sha256": "e351bdd25112351dc047b6e6f4e0541520da932828f5c997ad3141c3a8614df3"
+}

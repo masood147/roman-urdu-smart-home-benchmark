@@ -1,0 +1,9 @@
+{
+  "protocol_id": "v1.2-diverse-final-protocol-1",
+  "authorization_id": "v1.2-diverse-final-evaluation-1",
+  "scope_commands": 75,
+  "consumed": true,
+  "result_manifest": "results\\phase2\\final_diverse_v1_2\\run_manifest.json",
+  "protocol_sha256": "cc44634ea19ceb929360504fad0adeb2c9059113da078f2ba83b5db71d30029d",
+  "result_manifest_sha256": "115785d28ab452ed04306da644619e5ebace26180db6f5a3912867e5b7ef5f3d"
+}

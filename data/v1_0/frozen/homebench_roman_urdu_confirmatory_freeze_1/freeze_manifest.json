@@ -1,0 +1,28 @@
+{
+  "test_sha256": "d9a64913d090bbff63e1babe2501c3f9a8ef2344cb9fcbaef9c760dd8b241cfc",
+  "protocol_sha256": "0c7f9870697b5a2c81061e8e6fc83d801f37d8d65146b37e20b5489fada3c206",
+  "source_sha256": "76f300c7f71dd17e7bba04227705e4bca382064e35ec8ed2659b52a99a829ff6",
+  "commands": 50,
+  "independent_scenarios": 50,
+  "strata": {
+    "VS_changed": 5,
+    "VS_unchanged": 5,
+    "IS_changed": 5,
+    "IS_unchanged": 5,
+    "VM_changed": 5,
+    "VM_unchanged": 5,
+    "IM_changed": 5,
+    "IM_unchanged": 5,
+    "MM_changed": 5,
+    "MM_unchanged": 5
+  },
+  "maximum_normalized_character_similarity": 0.8395061728395061,
+  "prior_inputs_sha256": {
+    "homebench_roman_urdu_development.csv": "ff4ece298d0fcd064b2acd7a39092de23bd11b97a3725b5637ac05c9b77c0cb8",
+    "test_commands.csv": "49af027198c54bb3d1925a40ca328b7cd75d5bb7576232eacaf1f2fb3b91f022",
+    "scenarios.json": "e91a9a183043c3a0563a0aee7aeaf3727d69156c392ae3f2ef326ec6e82325be",
+    "pairs.json": "cd173206951717deef4cef5da8295f0fa8b96c6179311b35ac7a88643a80d9a8",
+    "synthetic_commands_v1_0_candidate.csv": "fb6af9e38034f691b43b2c787bcf01ad79e751de6a43be4de1816b0e1aa19dbd"
+  },
+  "legacy_operations_policy": "Exact wording screened against legacy classification data; constituent operations may recur."
+}

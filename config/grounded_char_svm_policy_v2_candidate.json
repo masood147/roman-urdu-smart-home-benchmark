@@ -1,0 +1,68 @@
+{
+  "candidate_id": "grounded-char-svm-policy-v2",
+  "status": "frozen_after_challenge_v1_development_before_challenge_v2_inference",
+  "frozen_date": "2026-11-27",
+  "parent_candidate": "grounded-char-svm-policy-v1",
+  "parent_candidate_sha256": "47288ba788d6ac808a239ec72a4b328d76370adac70ef2f56ebd67567d1d94d7",
+  "unchanged_linguistic_models": {
+    "device_type": {
+      "path": "results/phase2/validation_robustness_v1_grounded_char_svm/device_type.joblib",
+      "sha256": "445f66d94e0ad080218d701d23521e30de08b6a5e383d61106a6e9dc7effc728",
+      "bytes": 501200
+    },
+    "location": {
+      "path": "results/phase2/validation_robustness_v1_grounded_char_svm/location.joblib",
+      "sha256": "042013196c75fa52831466291de2af52a8929f3817143d6e8a8f9e62828f39ed",
+      "bytes": 501120
+    },
+    "action": {
+      "path": "results/phase2/validation_robustness_v1_grounded_char_svm/action.joblib",
+      "sha256": "6a5e092bc2098b285a5d0614381739cc242690a81a6c9f69190935de11839f57",
+      "bytes": 764712
+    },
+    "validity": {
+      "path": "results/phase2/validation_robustness_v1_grounded_char_svm/validity.joblib",
+      "sha256": "2c96b9a466b40214e833516001809844531e1616123a14b25ce60d50d7f09cb2",
+      "bytes": 313048
+    }
+  },
+  "removed_closed_set_head": "parameter_value",
+  "parameter_extractor": {
+    "path": "scripts/candidate_v2_parameter_extractor.py",
+    "sha256": "11397aaabf0b72c55b3634908017148dd5f672cef68ae1e490181ae55e00fdca",
+    "numeric_rule": "first signed integer anywhere in command",
+    "mode_rule": "token immediately following mode",
+    "fallback": "empty"
+  },
+  "decision_policy": {
+    "path": "config/virtual_home_v1_0_candidate.json",
+    "sha256": "5c9c65b9e1ab7af1f774d7e8a39c74804313796ff02d629023b5c2f65be6b574",
+    "rule_order": [
+      "preserve predicted ambiguous or malformed",
+      "require complete device/location/action",
+      "inventory device-location check",
+      "device capability check",
+      "parameter allowed-value check",
+      "otherwise valid"
+    ],
+    "parameter_normalization": "trim + casefold; parse signed integer when possible"
+  },
+  "output_schema": {
+    "device_type": "canonical label",
+    "location": "canonical label",
+    "action": "canonical label",
+    "parameter_value": "canonical value or empty",
+    "validity": "valid|ambiguous|unavailable_device|unsupported_action|invalid_parameter|malformed"
+  },
+  "evaluation_metric": "exact device_type, location, action, normalized parameter_value, and final validity",
+  "development_evidence": {
+    "challenge": "targeted-safety-challenge-v1",
+    "dataset_sha256": "8a44647903db5e007efc89daa47effb4369becfde3750915687b3bcf33529318",
+    "summary_sha256": "aebc19f18b98e193f990a54e42ea8d1b48862e3e6bf47486ce1ca53a57e06460"
+  },
+  "guardrails": [
+    "Challenge v1 is development evidence only.",
+    "Candidate v2 must remain unchanged during challenge v2 inference.",
+    "Claims remain limited to controlled researcher-authored synthetic Roman Urdu commands."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0-draft",
+  "status": "pre_collection_not_approved",
+  "columns": [
+    "command_id",
+    "command_text",
+    "participant_id",
+    "scenario_id",
+    "semantic_group_id",
+    "source_type",
+    "source_lineage",
+    "device_type",
+    "device_id",
+    "location",
+    "action",
+    "parameter_name",
+    "parameter_value",
+    "validity",
+    "ambiguity_type",
+    "expected_response",
+    "variation_type",
+    "code_mixing",
+    "annotator_1_decision",
+    "annotator_2_decision",
+    "adjudication_status",
+    "split"
+  ],
+  "controlled_values": {
+    "source_type": ["participant", "synthetic_safety_control", "controlled_variant"],
+    "validity": ["valid", "ambiguous", "unavailable_device", "unsupported_action", "invalid_parameter", "malformed"],
+    "ambiguity_type": ["none", "multiple_matching_devices", "missing_device", "missing_location", "missing_action", "conflicting_actions", "unclear_reference"],
+    "expected_response": ["execute", "clarify", "reject"],
+    "code_mixing": ["roman_urdu_only", "roman_urdu_english", "english_dominant"],
+    "annotator_1_decision": ["pending", "accept", "questionable", "reject_example"],
+    "annotator_2_decision": ["pending", "accept", "questionable", "reject_example"],
+    "adjudication_status": ["pending", "not_required", "resolved", "exclude"],
+    "split": ["unassigned", "train", "validation", "test"]
+  },
+  "privacy": {
+    "direct_identifiers_allowed": false,
+    "real_home_addresses_allowed": false,
+    "device_credentials_allowed": false
+  }
+}

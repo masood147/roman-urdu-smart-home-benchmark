@@ -1,0 +1,16 @@
+{
+  "freeze_id": "validation-robustness-v1-freeze-1",
+  "status": "frozen_diagnostic_pre_inference",
+  "files": {
+    "paired_commands.csv": {
+      "sha256": "e735b4ac3a800d8a27ca3392a2251b6173618a1119bb774d0b5ffe36bb125627",
+      "rows": 450
+    },
+    "protocol.json": {
+      "sha256": "552a2683367026bdb64470e1cefa82a07bfae2b9c8b29064eceb0dc449093e72"
+    },
+    "audit.json": {
+      "sha256": "cd0a0b7de39216f0700ab0bf5a00eaef12efb48d729bc210d4c4918dcd2db36f"
+    }
+  }
+}

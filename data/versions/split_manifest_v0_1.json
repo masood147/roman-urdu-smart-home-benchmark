@@ -1,0 +1,11 @@
+{
+  "dataset_version": "pilot-0.1.0",
+  "grouping_key": "variation_group_id",
+  "split_policy": "Manually assigned pilot groups; all variants in a group share one split. No model training has occurred.",
+  "groups": {
+    "train": ["vg_001", "vg_002", "vg_004", "vg_006", "vg_009", "vg_012", "vg_016", "vg_019", "vg_020"],
+    "validation": ["vg_003", "vg_007", "vg_011", "vg_015", "vg_018"],
+    "test": ["vg_005", "vg_008", "vg_010", "vg_013", "vg_014", "vg_017"]
+  }
+}
+

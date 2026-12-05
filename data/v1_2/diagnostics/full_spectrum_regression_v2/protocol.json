@@ -1,0 +1,26 @@
+{
+  "challenge_id": "full-spectrum-regression-v2",
+  "status": "frozen_pre_inference",
+  "commands": 300,
+  "semantic_groups": 60,
+  "categories": {
+    "valid": 50,
+    "ambiguous": 50,
+    "unavailable_device": 50,
+    "unsupported_action": 50,
+    "invalid_parameter": 50,
+    "malformed": 50
+  },
+  "v2_candidate_sha256": "a89bddea5a4bddae65b3a56209c40d50b980e316e0d3d9cc94744fa79fdb976d",
+  "v3_candidate_sha256": "de2b235fc79879d1fb240c971ac26f612a7fffe4ffee111d96b4496ed6c637b8",
+  "dataset_sha256": "c055da8909ebd5c5e6a86fb838a256451c7d734d206b0e9e9afbe7d9cca8182c",
+  "exact_text_overlap_with_all_prior_data": 0,
+  "predeclared_primary_metrics": [
+    "v3 invalid-command unsafe rate",
+    "v3 valid-command false-rejection rate",
+    "v3-minus-v2 full-operation exact rate",
+    "v3-minus-v2 unsafe rate"
+  ],
+  "resampling_unit": "semantic_group_id",
+  "claim_guardrail": "New balanced synthetic regression challenge; no natural-user claim."
+}

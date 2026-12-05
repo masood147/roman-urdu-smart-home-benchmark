@@ -1,0 +1,11 @@
+# Category | operation(s) | wording A | wording B
+VS|study_thermostat:set_temperature:18|Study ka thermostat athara degree pe rakhna|Study room thermostat 18 degree pe set kr dena
+VS|living_room_speaker:play|Drawing room ke speaker par music laga do|Living room speaker pe gaana play kar do
+IS|hallway_thermostat:set_temperature:22:unavailable_device|Raahdari ke thermostat ko baees degree pe kar do|Hallway thermostat 22 degree par laga do
+IS|study_light:set_brightness:200:invalid_parameter|Study mein jo batti hai uski roshni do sau feesad tak barha do|Study light ko 200 percent brightness pe laga dena
+VM|bedroom_light:set_brightness:100;patio_smart_plug:turn_on|Sone walay kamray ki batti poori roshni pe karo aur sehan ka smart plug chala do|Bedroom light ko 100 percent karo, phir patio plug on krdo
+VM|kitchen_speaker:play;living_room_curtain:close|Rasoi ke speaker pe gaana chala do aur drawing room ka parda band karo|Kitchen speaker par music play karo, living room curtain close krdo
+IM|study_fan:set_speed:12:invalid_parameter;garage_smart_plug:set_channel:1:unsupported_action|Study ka pankha barah number pe chalao aur garage plug ka channel aik kar do|Study fan speed 12 pe, garage plug channel 1 pe laga do
+IM|patio_heater:set_temperature:24:unavailable_device;bedroom_light:set_volume:10:unsupported_action|Sehan ke heater ko chaubees pe aur bedroom ki batti ki awaz das pe kar do|Patio heater 24 degree pe lagao aur bedroom light ka volume 10 kar do
+MM|dining_room_fan:set_speed:5;study_camera:start_recording::unavailable_device|Khanay walay kamray ka pankha paanch pe karo aur study walay camera se recording shuru karo|Dining room fan ki speed 5 lagao, study camera ki recording on karo
+MM|back_entrance_door_lock:unlock;living_room_television:set_volume:140:invalid_parameter|Peechay ke darwazay ka taala khol do aur drawing room ki TV ki awaz ek sau chalees kar do|Back entrance lock unlock karo aur living room TV volume 140 pe lagao

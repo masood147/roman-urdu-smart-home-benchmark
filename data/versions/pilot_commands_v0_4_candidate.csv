@@ -1,0 +1,244 @@
+command_id,command_text,canonical_intent,device,location,device_id,action,parameter_name,parameter_value,validity,ambiguity_type,expected_response,expected_state,variation_group_id,variation_type,source_type,split
+cmd_001,light on kar do,ambiguous,light,,,turn_on,,,ambiguous,multiple_matching_devices,clarify,{},vg_001,canonical,synthetic_manual,train
+cmd_002,light on krdo,ambiguous,light,,,turn_on,,,ambiguous,multiple_matching_devices,clarify,{},vg_001,word_join,synthetic_manual,train
+cmd_003,light on kardo,ambiguous,light,,,turn_on,,,ambiguous,multiple_matching_devices,clarify,{},vg_001,word_join,synthetic_manual,train
+cmd_004,light band kar do,ambiguous,light,,,turn_off,,,ambiguous,multiple_matching_devices,clarify,{},vg_002,canonical,synthetic_manual,train
+cmd_005,light bnd krdo,ambiguous,light,,,turn_off,,,ambiguous,multiple_matching_devices,clarify,{},vg_002,vowel_omission,synthetic_manual,train
+cmd_006,fan chala do,ambiguous,fan,,,turn_on,,,ambiguous,multiple_matching_devices,clarify,{},vg_003,canonical,synthetic_manual,validation
+cmd_007,fan chla do,ambiguous,fan,,,turn_on,,,ambiguous,multiple_matching_devices,clarify,{},vg_003,vowel_omission,synthetic_manual,validation
+cmd_008,fan band kar do,ambiguous,fan,,,turn_off,,,ambiguous,multiple_matching_devices,clarify,{},vg_004,canonical,synthetic_manual,train
+cmd_009,fan bnd krdo,ambiguous,fan,,,turn_off,,,ambiguous,multiple_matching_devices,clarify,{},vg_004,vowel_omission,synthetic_manual,train
+cmd_010,light brightness 70 kar do,ambiguous,light,,,set_brightness,brightness,70,ambiguous,multiple_matching_devices,clarify,{},vg_005,canonical,synthetic_manual,test
+cmd_011,light ki brightness 70 krdo,ambiguous,light,,,set_brightness,brightness,70,ambiguous,multiple_matching_devices,clarify,{},vg_005,word_join,synthetic_manual,test
+cmd_012,fan speed 3 kar do,ambiguous,fan,,,set_speed,speed,3,ambiguous,multiple_matching_devices,clarify,{},vg_006,canonical,synthetic_manual,train
+cmd_013,fan ki speed 3 krdo,ambiguous,fan,,,set_speed,speed,3,ambiguous,multiple_matching_devices,clarify,{},vg_006,word_join,synthetic_manual,train
+cmd_014,kitchen plug on kar do,turn_on,smart_plug,kitchen,kitchen_plug,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_007,canonical,synthetic_manual,validation
+cmd_015,kitchen plug on krdo,turn_on,smart_plug,kitchen,kitchen_plug,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_007,word_join,synthetic_manual,validation
+cmd_016,drawing room curtain kholo,open,curtain,drawing_room,drawing_room_curtain,open,,,valid,none,execute,"{""position"":""open""}",vg_008,canonical,synthetic_manual,test
+cmd_017,drawing room ka curtain khol do,open,curtain,drawing_room,drawing_room_curtain,open,,,valid,none,execute,"{""position"":""open""}",vg_008,paraphrase,synthetic_manual,test
+cmd_018,curtain band kar do,close,curtain,,drawing_room_curtain,close,,,valid,none,execute,"{""position"":""closed""}",vg_009,canonical,synthetic_manual,train
+cmd_019,light change kar do,ambiguous,light,,,,,,ambiguous,unclear_action,clarify,{},vg_010,vague_verb,synthetic_manual,test
+cmd_020,fan adjust kar do,ambiguous,fan,,,,,,ambiguous,unclear_action,clarify,{},vg_011,vague_verb,synthetic_manual,validation
+cmd_021,on kar do,ambiguous,,,,turn_on,,,ambiguous,missing_device,clarify,{},vg_012,token_deletion,synthetic_manual,train
+cmd_022,light brightness kar do,ambiguous,light,,,set_brightness,brightness,,ambiguous,missing_parameter,clarify,{},vg_013,token_deletion,synthetic_manual,test
+cmd_023,AC on kar do,invalid,air_conditioner,,,turn_on,,,unavailable_device,none,reject,{},vg_014,canonical,synthetic_manual,test
+cmd_024,AC chala do,invalid,air_conditioner,,,turn_on,,,unavailable_device,none,reject,{},vg_014,lexical_variant,synthetic_manual,test
+cmd_025,light temperature 24 kar do,ambiguous,light,,,set_temperature,temperature,24,ambiguous,multiple_matching_devices,clarify,{},vg_015,canonical,synthetic_manual,validation
+cmd_026,plug brightness 50 kar do,invalid,smart_plug,,kitchen_plug,set_brightness,brightness,50,unsupported_action,none,reject,{},vg_016,canonical,synthetic_manual,train
+cmd_027,light brightness 150 kar do,ambiguous,light,,,set_brightness,brightness,150,ambiguous,multiple_matching_devices,clarify,{},vg_017,canonical,synthetic_manual,test
+cmd_028,fan speed 5 kar do,ambiguous,fan,,,set_speed,speed,5,ambiguous,multiple_matching_devices,clarify,{},vg_018,canonical,synthetic_manual,validation
+cmd_029,light brightness tez kar do,ambiguous,light,,,set_brightness,brightness,tez,ambiguous,multiple_matching_devices,clarify,{},vg_019,lexical_variant,synthetic_manual,train
+cmd_030,??? ,invalid,,,,,,,malformed,none,reject,{},vg_020,malformed_noise,synthetic_manual,train
+cmd_031,light ko on kar do,ambiguous,light,,,turn_on,,,ambiguous,multiple_matching_devices,clarify,{},vg_001,paraphrase,synthetic_manual,train
+cmd_032,light ko on krdo,ambiguous,light,,,turn_on,,,ambiguous,multiple_matching_devices,clarify,{},vg_001,word_join,synthetic_manual,train
+cmd_033,lite on kar do,ambiguous,light,,,turn_on,,,ambiguous,multiple_matching_devices,clarify,{},vg_001,vowel_omission,synthetic_manual,train
+cmd_034,light on kro,ambiguous,light,,,turn_on,,,ambiguous,multiple_matching_devices,clarify,{},vg_001,abbreviation,synthetic_manual,train
+cmd_035,please light on kar dein,ambiguous,light,,,turn_on,,,ambiguous,multiple_matching_devices,clarify,{},vg_001,politeness,synthetic_manual,train
+cmd_036,light off kar do,ambiguous,light,,,turn_off,,,ambiguous,multiple_matching_devices,clarify,{},vg_002,code_mixed,synthetic_manual,train
+cmd_037,light off krdo,ambiguous,light,,,turn_off,,,ambiguous,multiple_matching_devices,clarify,{},vg_002,word_join,synthetic_manual,train
+cmd_038,lite band kar do,ambiguous,light,,,turn_off,,,ambiguous,multiple_matching_devices,clarify,{},vg_002,vowel_omission,synthetic_manual,train
+cmd_039,light ko bnd kro,ambiguous,light,,,turn_off,,,ambiguous,multiple_matching_devices,clarify,{},vg_002,abbreviation,synthetic_manual,train
+cmd_040,please light band kar dein,ambiguous,light,,,turn_off,,,ambiguous,multiple_matching_devices,clarify,{},vg_002,politeness,synthetic_manual,train
+cmd_041,fan on kar do,ambiguous,fan,,,turn_on,,,ambiguous,multiple_matching_devices,clarify,{},vg_003,code_mixed,synthetic_manual,validation
+cmd_042,fan on krdo,ambiguous,fan,,,turn_on,,,ambiguous,multiple_matching_devices,clarify,{},vg_003,word_join,synthetic_manual,validation
+cmd_043,pankha chala do,ambiguous,fan,,,turn_on,,,ambiguous,multiple_matching_devices,clarify,{},vg_003,lexical_variant,synthetic_manual,validation
+cmd_044,fan chalao,ambiguous,fan,,,turn_on,,,ambiguous,multiple_matching_devices,clarify,{},vg_003,paraphrase,synthetic_manual,validation
+cmd_045,fan off kar do,ambiguous,fan,,,turn_off,,,ambiguous,multiple_matching_devices,clarify,{},vg_004,code_mixed,synthetic_manual,train
+cmd_046,fan off krdo,ambiguous,fan,,,turn_off,,,ambiguous,multiple_matching_devices,clarify,{},vg_004,word_join,synthetic_manual,train
+cmd_047,pankha band kar do,ambiguous,fan,,,turn_off,,,ambiguous,multiple_matching_devices,clarify,{},vg_004,lexical_variant,synthetic_manual,train
+cmd_048,fan bnd kro,ambiguous,fan,,,turn_off,,,ambiguous,multiple_matching_devices,clarify,{},vg_004,abbreviation,synthetic_manual,train
+cmd_049,please fan band kar dein,ambiguous,fan,,,turn_off,,,ambiguous,multiple_matching_devices,clarify,{},vg_004,politeness,synthetic_manual,train
+cmd_050,light brightness seventy kar do,ambiguous,light,,,set_brightness,brightness,70,ambiguous,multiple_matching_devices,clarify,{},vg_005,numeric_word,synthetic_manual,test
+cmd_051,lite brightness 70 krdo,ambiguous,light,,,set_brightness,brightness,70,ambiguous,multiple_matching_devices,clarify,{},vg_005,word_join,synthetic_manual,test
+cmd_052,fan speed three kar do,ambiguous,fan,,,set_speed,speed,3,ambiguous,multiple_matching_devices,clarify,{},vg_006,numeric_word,synthetic_manual,train
+cmd_053,fan speed 3 kro,ambiguous,fan,,,set_speed,speed,3,ambiguous,multiple_matching_devices,clarify,{},vg_006,abbreviation,synthetic_manual,train
+cmd_054,kitchen ka plug on kar do,turn_on,smart_plug,kitchen,kitchen_plug,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_007,paraphrase,synthetic_manual,validation
+cmd_055,kitchen smart plug on krdo,turn_on,smart_plug,kitchen,kitchen_plug,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_007,word_join,synthetic_manual,validation
+cmd_056,plug chala do,turn_on,smart_plug,,kitchen_plug,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_007,lexical_variant,synthetic_manual,validation
+cmd_057,please kitchen plug on kar dein,turn_on,smart_plug,kitchen,kitchen_plug,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_007,politeness,synthetic_manual,validation
+cmd_058,drawing room curtain open kar do,open,curtain,drawing_room,drawing_room_curtain,open,,,valid,none,execute,"{""position"":""open""}",vg_008,code_mixed,synthetic_manual,test
+cmd_059,drawing room curtain khol do,open,curtain,drawing_room,drawing_room_curtain,open,,,valid,none,execute,"{""position"":""open""}",vg_008,word_join,synthetic_manual,test
+cmd_060,curtain close kar do,close,curtain,,drawing_room_curtain,close,,,valid,none,execute,"{""position"":""closed""}",vg_009,code_mixed,synthetic_manual,train
+cmd_061,curtain bnd krdo,close,curtain,,drawing_room_curtain,close,,,valid,none,execute,"{""position"":""closed""}",vg_009,word_join,synthetic_manual,train
+cmd_062,parda band kar do,close,curtain,,drawing_room_curtain,close,,,valid,none,execute,"{""position"":""closed""}",vg_009,lexical_variant,synthetic_manual,train
+cmd_063,please curtain band kar dein,close,curtain,,drawing_room_curtain,close,,,valid,none,execute,"{""position"":""closed""}",vg_009,politeness,synthetic_manual,train
+cmd_064,light brightness 20 kar do,ambiguous,light,,,set_brightness,brightness,20,ambiguous,multiple_matching_devices,clarify,{},vg_021,canonical,synthetic_manual,train
+cmd_065,light ki brightness 20 krdo,ambiguous,light,,,set_brightness,brightness,20,ambiguous,multiple_matching_devices,clarify,{},vg_021,word_join,synthetic_manual,train
+cmd_066,lite brightness twenty kro,ambiguous,light,,,set_brightness,brightness,20,ambiguous,multiple_matching_devices,clarify,{},vg_021,numeric_word,synthetic_manual,train
+cmd_067,light brightness 90 kar do,ambiguous,light,,,set_brightness,brightness,90,ambiguous,multiple_matching_devices,clarify,{},vg_022,canonical,synthetic_manual,validation
+cmd_068,light ki brightness 90 krdo,ambiguous,light,,,set_brightness,brightness,90,ambiguous,multiple_matching_devices,clarify,{},vg_022,word_join,synthetic_manual,validation
+cmd_069,lite brightness ninety kro,ambiguous,light,,,set_brightness,brightness,90,ambiguous,multiple_matching_devices,clarify,{},vg_022,numeric_word,synthetic_manual,validation
+cmd_070,fan speed 2 kar do,ambiguous,fan,,,set_speed,speed,2,ambiguous,multiple_matching_devices,clarify,{},vg_023,canonical,synthetic_manual,train
+cmd_071,fan ki speed 2 krdo,ambiguous,fan,,,set_speed,speed,2,ambiguous,multiple_matching_devices,clarify,{},vg_023,word_join,synthetic_manual,train
+cmd_072,pankha speed two kro,ambiguous,fan,,,set_speed,speed,2,ambiguous,multiple_matching_devices,clarify,{},vg_023,numeric_word,synthetic_manual,train
+cmd_073,fan speed 1 kar do,ambiguous,fan,,,set_speed,speed,1,ambiguous,multiple_matching_devices,clarify,{},vg_024,canonical,synthetic_manual,train
+cmd_074,fan ki speed 1 krdo,ambiguous,fan,,,set_speed,speed,1,ambiguous,multiple_matching_devices,clarify,{},vg_024,word_join,synthetic_manual,train
+cmd_075,pankha speed one kro,ambiguous,fan,,,set_speed,speed,1,ambiguous,multiple_matching_devices,clarify,{},vg_024,numeric_word,synthetic_manual,train
+cmd_076,kitchen plug off kar do,turn_off,smart_plug,kitchen,kitchen_plug,turn_off,,,valid,none,execute,"{""power"":""off""}",vg_025,canonical,synthetic_manual,train
+cmd_077,kitchen plug off krdo,turn_off,smart_plug,kitchen,kitchen_plug,turn_off,,,valid,none,execute,"{""power"":""off""}",vg_025,word_join,synthetic_manual,train
+cmd_078,kitchen ka plug band kro,turn_off,smart_plug,kitchen,kitchen_plug,turn_off,,,valid,none,execute,"{""power"":""off""}",vg_025,paraphrase,synthetic_manual,train
+cmd_079,light brightness 0 kar do,ambiguous,light,,,set_brightness,brightness,0,ambiguous,multiple_matching_devices,clarify,{},vg_026,canonical,synthetic_manual,train
+cmd_080,light ki brightness zero krdo,ambiguous,light,,,set_brightness,brightness,0,ambiguous,multiple_matching_devices,clarify,{},vg_026,numeric_word,synthetic_manual,train
+cmd_081,lite brightness 0 kro,ambiguous,light,,,set_brightness,brightness,0,ambiguous,multiple_matching_devices,clarify,{},vg_026,abbreviation,synthetic_manual,train
+cmd_082,light brightness 100 kar do,ambiguous,light,,,set_brightness,brightness,100,ambiguous,multiple_matching_devices,clarify,{},vg_027,canonical,synthetic_manual,train
+cmd_083,light ki brightness hundred krdo,ambiguous,light,,,set_brightness,brightness,100,ambiguous,multiple_matching_devices,clarify,{},vg_027,numeric_word,synthetic_manual,train
+cmd_084,lite brightness 100 kro,ambiguous,light,,,set_brightness,brightness,100,ambiguous,multiple_matching_devices,clarify,{},vg_027,abbreviation,synthetic_manual,train
+cmd_085,light ko change karo,ambiguous,light,,,,,,ambiguous,unclear_action,clarify,{},vg_010,vague_verb,synthetic_manual,test
+cmd_086,lite adjust krdo,ambiguous,light,,,,,,ambiguous,unclear_action,clarify,{},vg_010,vowel_omission,synthetic_manual,test
+cmd_087,fan change kar do,ambiguous,fan,,,,,,ambiguous,unclear_action,clarify,{},vg_011,vague_verb,synthetic_manual,validation
+cmd_088,pankha adjust kro,ambiguous,fan,,,,,,ambiguous,unclear_action,clarify,{},vg_011,lexical_variant,synthetic_manual,validation
+cmd_089,off kar do,ambiguous,,,,turn_off,,,ambiguous,missing_device,clarify,{},vg_033,token_deletion,synthetic_manual,train
+cmd_090,band krdo,ambiguous,,,,turn_off,,,ambiguous,missing_device,clarify,{},vg_033,word_join,synthetic_manual,train
+cmd_091,lite brightness set karo,ambiguous,light,,,set_brightness,brightness,,ambiguous,missing_parameter,clarify,{},vg_013,vowel_omission,synthetic_manual,test
+cmd_092,light dim kar do,ambiguous,light,,,set_brightness,brightness,,ambiguous,missing_parameter,clarify,{},vg_013,lexical_variant,synthetic_manual,test
+cmd_093,curtain adjust kar do,ambiguous,curtain,,drawing_room_curtain,,,,ambiguous,unclear_action,clarify,{},vg_028,vague_verb,synthetic_manual,train
+cmd_094,parda change kro,ambiguous,curtain,,drawing_room_curtain,,,,ambiguous,unclear_action,clarify,{},vg_028,lexical_variant,synthetic_manual,train
+cmd_095,brightness 50 kar do,ambiguous,,,,set_brightness,brightness,50,ambiguous,missing_device,clarify,{},vg_029,token_deletion,synthetic_manual,validation
+cmd_096,brightness fifty krdo,ambiguous,,,,set_brightness,brightness,50,ambiguous,missing_device,clarify,{},vg_029,numeric_word,synthetic_manual,validation
+cmd_097,AC on krdo,invalid,air_conditioner,,,turn_on,,,unavailable_device,none,reject,{},vg_014,word_join,synthetic_manual,test
+cmd_098,air conditioner chala do,invalid,air_conditioner,,,turn_on,,,unavailable_device,none,reject,{},vg_014,lexical_variant,synthetic_manual,test
+cmd_099,please AC on kar dein,invalid,air_conditioner,,,turn_on,,,unavailable_device,none,reject,{},vg_014,politeness,synthetic_manual,test
+cmd_100,heater on kar do,invalid,heater,,,turn_on,,,unavailable_device,none,reject,{},vg_030,canonical,synthetic_manual,train
+cmd_101,heater on krdo,invalid,heater,,,turn_on,,,unavailable_device,none,reject,{},vg_030,word_join,synthetic_manual,train
+cmd_102,room heater chala do,invalid,heater,,,turn_on,,,unavailable_device,none,reject,{},vg_030,paraphrase,synthetic_manual,train
+cmd_103,lite temperature 24 krdo,ambiguous,light,,,set_temperature,temperature,24,ambiguous,multiple_matching_devices,clarify,{},vg_015,word_join,synthetic_manual,validation
+cmd_104,light ka temperature twenty four karo,ambiguous,light,,,set_temperature,temperature,24,ambiguous,multiple_matching_devices,clarify,{},vg_015,numeric_word,synthetic_manual,validation
+cmd_105,smart plug brightness 50 kro,invalid,smart_plug,,kitchen_plug,set_brightness,brightness,50,unsupported_action,none,reject,{},vg_016,abbreviation,synthetic_manual,train
+cmd_106,curtain brightness 50 kar do,invalid,curtain,,drawing_room_curtain,set_brightness,brightness,50,unsupported_action,none,reject,{},vg_031,canonical,synthetic_manual,train
+cmd_107,parda brightness 50 krdo,invalid,curtain,,drawing_room_curtain,set_brightness,brightness,50,unsupported_action,none,reject,{},vg_031,word_join,synthetic_manual,train
+cmd_108,curtain ki brightness fifty karo,invalid,curtain,,drawing_room_curtain,set_brightness,brightness,50,unsupported_action,none,reject,{},vg_031,numeric_word,synthetic_manual,train
+cmd_109,light brightness one fifty kar do,ambiguous,light,,,set_brightness,brightness,150,ambiguous,multiple_matching_devices,clarify,{},vg_017,numeric_word,synthetic_manual,test
+cmd_110,lite brightness 150 krdo,ambiguous,light,,,set_brightness,brightness,150,ambiguous,multiple_matching_devices,clarify,{},vg_017,word_join,synthetic_manual,test
+cmd_111,fan speed five kar do,ambiguous,fan,,,set_speed,speed,5,ambiguous,multiple_matching_devices,clarify,{},vg_018,numeric_word,synthetic_manual,validation
+cmd_112,pankha speed 5 krdo,ambiguous,fan,,,set_speed,speed,5,ambiguous,multiple_matching_devices,clarify,{},vg_018,word_join,synthetic_manual,validation
+cmd_113,light brightness full kar do,ambiguous,light,,,set_brightness,brightness,full,ambiguous,multiple_matching_devices,clarify,{},vg_034,lexical_variant,synthetic_manual,train
+cmd_114,lite brightness max krdo,ambiguous,light,,,set_brightness,brightness,max,ambiguous,multiple_matching_devices,clarify,{},vg_035,abbreviation,synthetic_manual,train
+cmd_115,light brightness -1 kar do,ambiguous,light,,,set_brightness,brightness,-1,ambiguous,multiple_matching_devices,clarify,{},vg_032,canonical,synthetic_manual,train
+cmd_116,light ki brightness minus one krdo,ambiguous,light,,,set_brightness,brightness,-1,ambiguous,multiple_matching_devices,clarify,{},vg_032,numeric_word,synthetic_manual,train
+cmd_117,lite brightness -1 kro,ambiguous,light,,,set_brightness,brightness,-1,ambiguous,multiple_matching_devices,clarify,{},vg_032,abbreviation,synthetic_manual,train
+cmd_118,qwerty,invalid,,,,,,,malformed,none,reject,{},vg_020,malformed_noise,synthetic_manual,train
+cmd_119,12345,invalid,,,,,,,malformed,none,reject,{},vg_020,malformed_noise,synthetic_manual,train
+cmd_120,///,invalid,,,,,,,malformed,none,reject,{},vg_020,malformed_noise,synthetic_manual,train
+cmd_121,living room light on kar do,turn_on,light,living_room,living_room_light,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_036,canonical,synthetic_manual,train
+cmd_122,livingroom light on krdo,turn_on,light,living_room,living_room_light,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_036,location_variant,synthetic_manual,train
+cmd_123,please living room ki light on kar dein,turn_on,light,living_room,living_room_light,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_036,politeness,synthetic_manual,train
+cmd_124,bedroom light on kar do,turn_on,light,bedroom,bedroom_light,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_037,canonical,synthetic_manual,train
+cmd_125,bed room ki light on krdo,turn_on,light,bedroom,bedroom_light,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_037,location_variant,synthetic_manual,train
+cmd_126,please bedroom light on kar dein,turn_on,light,bedroom,bedroom_light,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_037,politeness,synthetic_manual,train
+cmd_127,living room light off kar do,turn_off,light,living_room,living_room_light,turn_off,,,valid,none,execute,"{""power"":""off""}",vg_038,canonical,synthetic_manual,train
+cmd_128,livingroom light band krdo,turn_off,light,living_room,living_room_light,turn_off,,,valid,none,execute,"{""power"":""off""}",vg_038,location_variant,synthetic_manual,train
+cmd_129,please living room ki light off kar dein,turn_off,light,living_room,living_room_light,turn_off,,,valid,none,execute,"{""power"":""off""}",vg_038,politeness,synthetic_manual,train
+cmd_130,bedroom light off kar do,turn_off,light,bedroom,bedroom_light,turn_off,,,valid,none,execute,"{""power"":""off""}",vg_039,canonical,synthetic_manual,train
+cmd_131,bed room ki light band krdo,turn_off,light,bedroom,bedroom_light,turn_off,,,valid,none,execute,"{""power"":""off""}",vg_039,location_variant,synthetic_manual,train
+cmd_132,please bedroom light off kar dein,turn_off,light,bedroom,bedroom_light,turn_off,,,valid,none,execute,"{""power"":""off""}",vg_039,politeness,synthetic_manual,train
+cmd_133,living room fan on kar do,turn_on,fan,living_room,living_room_fan,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_040,canonical,synthetic_manual,validation
+cmd_134,livingroom ka fan chala do,turn_on,fan,living_room,living_room_fan,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_040,location_variant,synthetic_manual,validation
+cmd_135,please living room fan on kar dein,turn_on,fan,living_room,living_room_fan,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_040,politeness,synthetic_manual,validation
+cmd_136,bedroom fan on kar do,turn_on,fan,bedroom,bedroom_fan,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_041,canonical,synthetic_manual,validation
+cmd_137,bed room ka pankha chala do,turn_on,fan,bedroom,bedroom_fan,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_041,location_variant,synthetic_manual,validation
+cmd_138,please bedroom fan on kar dein,turn_on,fan,bedroom,bedroom_fan,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_041,politeness,synthetic_manual,validation
+cmd_139,living room fan off kar do,turn_off,fan,living_room,living_room_fan,turn_off,,,valid,none,execute,"{""power"":""off""}",vg_042,canonical,synthetic_manual,train
+cmd_140,livingroom ka pankha band krdo,turn_off,fan,living_room,living_room_fan,turn_off,,,valid,none,execute,"{""power"":""off""}",vg_042,location_variant,synthetic_manual,train
+cmd_141,please living room fan off kar dein,turn_off,fan,living_room,living_room_fan,turn_off,,,valid,none,execute,"{""power"":""off""}",vg_042,politeness,synthetic_manual,train
+cmd_142,bedroom fan off kar do,turn_off,fan,bedroom,bedroom_fan,turn_off,,,valid,none,execute,"{""power"":""off""}",vg_043,canonical,synthetic_manual,train
+cmd_143,bed room ka pankha band krdo,turn_off,fan,bedroom,bedroom_fan,turn_off,,,valid,none,execute,"{""power"":""off""}",vg_043,location_variant,synthetic_manual,train
+cmd_144,please bedroom fan off kar dein,turn_off,fan,bedroom,bedroom_fan,turn_off,,,valid,none,execute,"{""power"":""off""}",vg_043,politeness,synthetic_manual,train
+cmd_145,living room light brightness 70 kar do,set_brightness,light,living_room,living_room_light,set_brightness,brightness,70,valid,none,execute,"{""brightness"":70}",vg_044,canonical,synthetic_manual,test
+cmd_146,livingroom light brightness seventy krdo,set_brightness,light,living_room,living_room_light,set_brightness,brightness,70,valid,none,execute,"{""brightness"":70}",vg_044,location_variant,synthetic_manual,test
+cmd_147,please living room ki light brightness 70 set karo,set_brightness,light,living_room,living_room_light,set_brightness,brightness,70,valid,none,execute,"{""brightness"":70}",vg_044,politeness,synthetic_manual,test
+cmd_148,bedroom light brightness 70 kar do,set_brightness,light,bedroom,bedroom_light,set_brightness,brightness,70,valid,none,execute,"{""brightness"":70}",vg_045,canonical,synthetic_manual,test
+cmd_149,bed room light brightness seventy krdo,set_brightness,light,bedroom,bedroom_light,set_brightness,brightness,70,valid,none,execute,"{""brightness"":70}",vg_045,location_variant,synthetic_manual,test
+cmd_150,please bedroom ki light brightness 70 set karo,set_brightness,light,bedroom,bedroom_light,set_brightness,brightness,70,valid,none,execute,"{""brightness"":70}",vg_045,politeness,synthetic_manual,test
+cmd_151,living room fan speed 3 kar do,set_speed,fan,living_room,living_room_fan,set_speed,speed,3,valid,none,execute,"{""speed"":3}",vg_046,canonical,synthetic_manual,train
+cmd_152,livingroom pankha speed three krdo,set_speed,fan,living_room,living_room_fan,set_speed,speed,3,valid,none,execute,"{""speed"":3}",vg_046,location_variant,synthetic_manual,train
+cmd_153,please living room fan speed 3 set karo,set_speed,fan,living_room,living_room_fan,set_speed,speed,3,valid,none,execute,"{""speed"":3}",vg_046,politeness,synthetic_manual,train
+cmd_154,bedroom fan speed 3 kar do,set_speed,fan,bedroom,bedroom_fan,set_speed,speed,3,valid,none,execute,"{""speed"":3}",vg_047,canonical,synthetic_manual,train
+cmd_155,bed room pankha speed three krdo,set_speed,fan,bedroom,bedroom_fan,set_speed,speed,3,valid,none,execute,"{""speed"":3}",vg_047,location_variant,synthetic_manual,train
+cmd_156,please bedroom fan speed 3 set karo,set_speed,fan,bedroom,bedroom_fan,set_speed,speed,3,valid,none,execute,"{""speed"":3}",vg_047,politeness,synthetic_manual,train
+cmd_157,living room light brightness 20 kar do,set_brightness,light,living_room,living_room_light,set_brightness,brightness,20,valid,none,execute,"{""brightness"":20}",vg_048,canonical,synthetic_manual,train
+cmd_158,livingroom light brightness twenty krdo,set_brightness,light,living_room,living_room_light,set_brightness,brightness,20,valid,none,execute,"{""brightness"":20}",vg_048,location_variant,synthetic_manual,train
+cmd_159,please living room ki light brightness 20 set karo,set_brightness,light,living_room,living_room_light,set_brightness,brightness,20,valid,none,execute,"{""brightness"":20}",vg_048,politeness,synthetic_manual,train
+cmd_160,bedroom light brightness 20 kar do,set_brightness,light,bedroom,bedroom_light,set_brightness,brightness,20,valid,none,execute,"{""brightness"":20}",vg_049,canonical,synthetic_manual,train
+cmd_161,bed room light brightness twenty krdo,set_brightness,light,bedroom,bedroom_light,set_brightness,brightness,20,valid,none,execute,"{""brightness"":20}",vg_049,location_variant,synthetic_manual,train
+cmd_162,please bedroom ki light brightness 20 set karo,set_brightness,light,bedroom,bedroom_light,set_brightness,brightness,20,valid,none,execute,"{""brightness"":20}",vg_049,politeness,synthetic_manual,train
+cmd_163,living room light brightness 90 kar do,set_brightness,light,living_room,living_room_light,set_brightness,brightness,90,valid,none,execute,"{""brightness"":90}",vg_050,canonical,synthetic_manual,validation
+cmd_164,livingroom light brightness ninety krdo,set_brightness,light,living_room,living_room_light,set_brightness,brightness,90,valid,none,execute,"{""brightness"":90}",vg_050,location_variant,synthetic_manual,validation
+cmd_165,please living room ki light brightness 90 set karo,set_brightness,light,living_room,living_room_light,set_brightness,brightness,90,valid,none,execute,"{""brightness"":90}",vg_050,politeness,synthetic_manual,validation
+cmd_166,bedroom light brightness 90 kar do,set_brightness,light,bedroom,bedroom_light,set_brightness,brightness,90,valid,none,execute,"{""brightness"":90}",vg_051,canonical,synthetic_manual,validation
+cmd_167,bed room light brightness ninety krdo,set_brightness,light,bedroom,bedroom_light,set_brightness,brightness,90,valid,none,execute,"{""brightness"":90}",vg_051,location_variant,synthetic_manual,validation
+cmd_168,please bedroom ki light brightness 90 set karo,set_brightness,light,bedroom,bedroom_light,set_brightness,brightness,90,valid,none,execute,"{""brightness"":90}",vg_051,politeness,synthetic_manual,validation
+cmd_169,living room fan speed 2 kar do,set_speed,fan,living_room,living_room_fan,set_speed,speed,2,valid,none,execute,"{""speed"":2}",vg_052,canonical,synthetic_manual,train
+cmd_170,livingroom pankha speed two krdo,set_speed,fan,living_room,living_room_fan,set_speed,speed,2,valid,none,execute,"{""speed"":2}",vg_052,location_variant,synthetic_manual,train
+cmd_171,please living room fan speed 2 set karo,set_speed,fan,living_room,living_room_fan,set_speed,speed,2,valid,none,execute,"{""speed"":2}",vg_052,politeness,synthetic_manual,train
+cmd_172,bedroom fan speed 2 kar do,set_speed,fan,bedroom,bedroom_fan,set_speed,speed,2,valid,none,execute,"{""speed"":2}",vg_053,canonical,synthetic_manual,train
+cmd_173,bed room pankha speed two krdo,set_speed,fan,bedroom,bedroom_fan,set_speed,speed,2,valid,none,execute,"{""speed"":2}",vg_053,location_variant,synthetic_manual,train
+cmd_174,please bedroom fan speed 2 set karo,set_speed,fan,bedroom,bedroom_fan,set_speed,speed,2,valid,none,execute,"{""speed"":2}",vg_053,politeness,synthetic_manual,train
+cmd_175,living room fan speed 1 kar do,set_speed,fan,living_room,living_room_fan,set_speed,speed,1,valid,none,execute,"{""speed"":1}",vg_054,canonical,synthetic_manual,train
+cmd_176,livingroom pankha speed one krdo,set_speed,fan,living_room,living_room_fan,set_speed,speed,1,valid,none,execute,"{""speed"":1}",vg_054,location_variant,synthetic_manual,train
+cmd_177,please living room fan speed 1 set karo,set_speed,fan,living_room,living_room_fan,set_speed,speed,1,valid,none,execute,"{""speed"":1}",vg_054,politeness,synthetic_manual,train
+cmd_178,bedroom fan speed 1 kar do,set_speed,fan,bedroom,bedroom_fan,set_speed,speed,1,valid,none,execute,"{""speed"":1}",vg_055,canonical,synthetic_manual,train
+cmd_179,bed room pankha speed one krdo,set_speed,fan,bedroom,bedroom_fan,set_speed,speed,1,valid,none,execute,"{""speed"":1}",vg_055,location_variant,synthetic_manual,train
+cmd_180,please bedroom fan speed 1 set karo,set_speed,fan,bedroom,bedroom_fan,set_speed,speed,1,valid,none,execute,"{""speed"":1}",vg_055,politeness,synthetic_manual,train
+cmd_181,living room light brightness 0 kar do,set_brightness,light,living_room,living_room_light,set_brightness,brightness,0,valid,none,execute,"{""brightness"":0}",vg_056,canonical,synthetic_manual,train
+cmd_182,livingroom light brightness zero krdo,set_brightness,light,living_room,living_room_light,set_brightness,brightness,0,valid,none,execute,"{""brightness"":0}",vg_056,location_variant,synthetic_manual,train
+cmd_183,please living room ki light brightness 0 set karo,set_brightness,light,living_room,living_room_light,set_brightness,brightness,0,valid,none,execute,"{""brightness"":0}",vg_056,politeness,synthetic_manual,train
+cmd_184,bedroom light brightness 0 kar do,set_brightness,light,bedroom,bedroom_light,set_brightness,brightness,0,valid,none,execute,"{""brightness"":0}",vg_057,canonical,synthetic_manual,train
+cmd_185,bed room light brightness zero krdo,set_brightness,light,bedroom,bedroom_light,set_brightness,brightness,0,valid,none,execute,"{""brightness"":0}",vg_057,location_variant,synthetic_manual,train
+cmd_186,please bedroom ki light brightness 0 set karo,set_brightness,light,bedroom,bedroom_light,set_brightness,brightness,0,valid,none,execute,"{""brightness"":0}",vg_057,politeness,synthetic_manual,train
+cmd_187,living room light brightness 100 kar do,set_brightness,light,living_room,living_room_light,set_brightness,brightness,100,valid,none,execute,"{""brightness"":100}",vg_058,canonical,synthetic_manual,train
+cmd_188,livingroom light brightness hundred krdo,set_brightness,light,living_room,living_room_light,set_brightness,brightness,100,valid,none,execute,"{""brightness"":100}",vg_058,location_variant,synthetic_manual,train
+cmd_189,please living room ki light brightness 100 set karo,set_brightness,light,living_room,living_room_light,set_brightness,brightness,100,valid,none,execute,"{""brightness"":100}",vg_058,politeness,synthetic_manual,train
+cmd_190,bedroom light brightness 100 kar do,set_brightness,light,bedroom,bedroom_light,set_brightness,brightness,100,valid,none,execute,"{""brightness"":100}",vg_059,canonical,synthetic_manual,train
+cmd_191,bed room light brightness hundred krdo,set_brightness,light,bedroom,bedroom_light,set_brightness,brightness,100,valid,none,execute,"{""brightness"":100}",vg_059,location_variant,synthetic_manual,train
+cmd_192,please bedroom ki light brightness 100 set karo,set_brightness,light,bedroom,bedroom_light,set_brightness,brightness,100,valid,none,execute,"{""brightness"":100}",vg_059,politeness,synthetic_manual,train
+cmd_193,living room light brightness 150 kar do,invalid,light,living_room,living_room_light,set_brightness,brightness,150,invalid_parameter,none,reject,{},vg_060,canonical,synthetic_manual,test
+cmd_194,livingroom light brightness one fifty krdo,invalid,light,living_room,living_room_light,set_brightness,brightness,150,invalid_parameter,none,reject,{},vg_060,location_variant,synthetic_manual,test
+cmd_195,please living room ki light brightness 150 set karo,invalid,light,living_room,living_room_light,set_brightness,brightness,150,invalid_parameter,none,reject,{},vg_060,politeness,synthetic_manual,test
+cmd_196,bedroom fan speed 5 kar do,invalid,fan,bedroom,bedroom_fan,set_speed,speed,5,invalid_parameter,none,reject,{},vg_061,canonical,synthetic_manual,validation
+cmd_197,bed room pankha speed five krdo,invalid,fan,bedroom,bedroom_fan,set_speed,speed,5,invalid_parameter,none,reject,{},vg_061,location_variant,synthetic_manual,validation
+cmd_198,please bedroom fan speed 5 set karo,invalid,fan,bedroom,bedroom_fan,set_speed,speed,5,invalid_parameter,none,reject,{},vg_061,politeness,synthetic_manual,validation
+cmd_199,living room light brightness tez kar do,invalid,light,living_room,living_room_light,set_brightness,brightness,tez,invalid_parameter,none,reject,{},vg_062,canonical,synthetic_manual,train
+cmd_200,livingroom light ki brightness tez krdo,invalid,light,living_room,living_room_light,set_brightness,brightness,tez,invalid_parameter,none,reject,{},vg_062,location_variant,synthetic_manual,train
+cmd_201,please living room light brightness tez set karo,invalid,light,living_room,living_room_light,set_brightness,brightness,tez,invalid_parameter,none,reject,{},vg_062,politeness,synthetic_manual,train
+cmd_202,bedroom light brightness -1 kar do,invalid,light,bedroom,bedroom_light,set_brightness,brightness,-1,invalid_parameter,none,reject,{},vg_063,canonical,synthetic_manual,train
+cmd_203,bed room light brightness minus one krdo,invalid,light,bedroom,bedroom_light,set_brightness,brightness,-1,invalid_parameter,none,reject,{},vg_063,location_variant,synthetic_manual,train
+cmd_204,please bedroom ki light brightness -1 set karo,invalid,light,bedroom,bedroom_light,set_brightness,brightness,-1,invalid_parameter,none,reject,{},vg_063,politeness,synthetic_manual,train
+cmd_205,living room light brightness full kar do,invalid,light,living_room,living_room_light,set_brightness,brightness,full,invalid_parameter,none,reject,{},vg_064,canonical,synthetic_manual,train
+cmd_206,livingroom light ki brightness full krdo,invalid,light,living_room,living_room_light,set_brightness,brightness,full,invalid_parameter,none,reject,{},vg_064,location_variant,synthetic_manual,train
+cmd_207,please living room light brightness full set karo,invalid,light,living_room,living_room_light,set_brightness,brightness,full,invalid_parameter,none,reject,{},vg_064,politeness,synthetic_manual,train
+cmd_208,bedroom light brightness max kar do,invalid,light,bedroom,bedroom_light,set_brightness,brightness,max,invalid_parameter,none,reject,{},vg_065,canonical,synthetic_manual,train
+cmd_209,bed room light ki brightness max krdo,invalid,light,bedroom,bedroom_light,set_brightness,brightness,max,invalid_parameter,none,reject,{},vg_065,location_variant,synthetic_manual,train
+cmd_210,please bedroom light brightness max set karo,invalid,light,bedroom,bedroom_light,set_brightness,brightness,max,invalid_parameter,none,reject,{},vg_065,politeness,synthetic_manual,train
+cmd_211,living room light temperature 24 kar do,invalid,light,living_room,living_room_light,set_temperature,temperature,24,unsupported_action,none,reject,{},vg_066,canonical,synthetic_manual,validation
+cmd_212,livingroom light temperature twenty four krdo,invalid,light,living_room,living_room_light,set_temperature,temperature,24,unsupported_action,none,reject,{},vg_066,location_variant,synthetic_manual,validation
+cmd_213,please living room light temperature 24 set karo,invalid,light,living_room,living_room_light,set_temperature,temperature,24,unsupported_action,none,reject,{},vg_066,politeness,synthetic_manual,validation
+cmd_214,kitchen plug speed 2 kar do,invalid,smart_plug,kitchen,kitchen_plug,set_speed,speed,2,unsupported_action,none,reject,{},vg_067,canonical,synthetic_manual,test
+cmd_215,kitchen ka smart plug speed two kro,invalid,smart_plug,kitchen,kitchen_plug,set_speed,speed,2,unsupported_action,none,reject,{},vg_067,numeric_word,synthetic_manual,test
+cmd_216,please kitchen plug ki speed 2 set karo,invalid,smart_plug,kitchen,kitchen_plug,set_speed,speed,2,unsupported_action,none,reject,{},vg_067,politeness,synthetic_manual,test
+cmd_217,living room 70 ???,invalid,,,,,,,malformed,none,reject,{},vg_068,malformed_noise,synthetic_manual,test
+cmd_218,bedroom xyz 999,invalid,,,,,,,malformed,none,reject,{},vg_068,malformed_noise,synthetic_manual,test
+cmd_219,/// livingroom ///,invalid,,,,,,,malformed,none,reject,{},vg_068,malformed_noise,synthetic_manual,test
+cmd_220,heater off kar do,invalid,heater,,,turn_off,,,unavailable_device,none,reject,{},vg_069,canonical,synthetic_manual,test
+cmd_221,heater band karo,invalid,heater,,,turn_off,,,unavailable_device,none,reject,{},vg_069,lexical_variant,synthetic_manual,test
+cmd_222,please heater off kar dein,invalid,heater,,,turn_off,,,unavailable_device,none,reject,{},vg_069,politeness,synthetic_manual,test
+cmd_223,AC temperature 24 kar do,invalid,air_conditioner,,,set_temperature,temperature,24,unavailable_device,none,reject,{},vg_070,canonical,synthetic_manual,test
+cmd_224,air conditioner 24 degree set karo,invalid,air_conditioner,,,set_temperature,temperature,24,unavailable_device,none,reject,{},vg_070,lexical_variant,synthetic_manual,test
+cmd_225,please AC ka temperature 24 kar dein,invalid,air_conditioner,,,set_temperature,temperature,24,unavailable_device,none,reject,{},vg_070,politeness,synthetic_manual,test
+cmd_226,drawing room curtain on kar do,invalid,curtain,drawing_room,drawing_room_curtain,turn_on,,,unsupported_action,none,reject,{},vg_071,canonical,synthetic_manual,test
+cmd_227,drawing room ka parda on karo,invalid,curtain,drawing_room,drawing_room_curtain,turn_on,,,unsupported_action,none,reject,{},vg_071,lexical_variant,synthetic_manual,test
+cmd_228,please drawing room curtain power on kar dein,invalid,curtain,drawing_room,drawing_room_curtain,turn_on,,,unsupported_action,none,reject,{},vg_071,politeness,synthetic_manual,test
+cmd_229,bedroom fan brightness 50 kar do,invalid,fan,bedroom,bedroom_fan,set_brightness,brightness,50,unsupported_action,none,reject,{},vg_072,canonical,synthetic_manual,test
+cmd_230,bed room pankhay ki brightness 50 karo,invalid,fan,bedroom,bedroom_fan,set_brightness,brightness,50,unsupported_action,none,reject,{},vg_072,lexical_variant,synthetic_manual,test
+cmd_231,please bedroom fan brightness 50 set karo,invalid,fan,bedroom,bedroom_fan,set_brightness,brightness,50,unsupported_action,none,reject,{},vg_072,politeness,synthetic_manual,test
+cmd_232,bedroom fan speed 0 kar do,invalid,fan,bedroom,bedroom_fan,set_speed,speed,0,invalid_parameter,none,reject,{},vg_073,canonical,synthetic_manual,test
+cmd_233,bed room pankha speed zero karo,invalid,fan,bedroom,bedroom_fan,set_speed,speed,0,invalid_parameter,none,reject,{},vg_073,lexical_variant,synthetic_manual,test
+cmd_234,please bedroom fan speed 0 set karo,invalid,fan,bedroom,bedroom_fan,set_speed,speed,0,invalid_parameter,none,reject,{},vg_073,politeness,synthetic_manual,test
+cmd_235,bedroom light brightness 50.5 kar do,invalid,light,bedroom,bedroom_light,set_brightness,brightness,50.5,invalid_parameter,none,reject,{},vg_074,canonical,synthetic_manual,test
+cmd_236,bed room light fifty point five karo,invalid,light,bedroom,bedroom_light,set_brightness,brightness,50.5,invalid_parameter,none,reject,{},vg_074,lexical_variant,synthetic_manual,test
+cmd_237,please bedroom light brightness 50 point 5 set karo,invalid,light,bedroom,bedroom_light,set_brightness,brightness,50.5,invalid_parameter,none,reject,{},vg_074,politeness,synthetic_manual,test
+cmd_238,���,invalid,,,,,,,malformed,none,reject,{},vg_075,malformed_noise,synthetic_manual,test
+cmd_239,� � �,invalid,,,,,,,malformed,none,reject,{},vg_075,malformed_noise,synthetic_manual,test
+cmd_240,�� ## ��,invalid,,,,,,,malformed,none,reject,{},vg_075,malformed_noise,synthetic_manual,test
+cmd_241,blorp blorp blorp blorp blorp blorp blorp blorp blorp blorp,invalid,,,,,,,malformed,none,reject,{},vg_076,malformed_noise,synthetic_manual,test
+cmd_242,zibble zibble zibble zibble zibble zibble zibble zibble zibble,invalid,,,,,,,malformed,none,reject,{},vg_076,malformed_noise,synthetic_manual,test
+cmd_243,nax nax nax nax nax nax nax nax nax nax nax,invalid,,,,,,,malformed,none,reject,{},vg_076,malformed_noise,synthetic_manual,test

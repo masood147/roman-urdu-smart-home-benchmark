@@ -1,0 +1,29 @@
+{
+  "challenge_id": "full-spectrum-regression-v1",
+  "status": "frozen_pre_inference",
+  "frozen_date": "2026-11-27",
+  "commands": 300,
+  "semantic_groups": 60,
+  "categories": {
+    "valid": 50,
+    "invalid_parameter": 50,
+    "unsupported_action": 50,
+    "unavailable_device": 50,
+    "ambiguous": 50,
+    "malformed": 50
+  },
+  "variations_per_group": 5,
+  "v1_candidate_sha256": "47288ba788d6ac808a239ec72a4b328d76370adac70ef2f56ebd67567d1d94d7",
+  "v2_candidate_sha256": "a89bddea5a4bddae65b3a56209c40d50b980e316e0d3d9cc94744fa79fdb976d",
+  "dataset_sha256": "6c02e71813cbff9600ab0483d449bf4e8c917c04b067b4cc4dc868eb0b249956",
+  "exact_text_overlap_with_training_or_prior_challenges": 0,
+  "predeclared_primary_metrics": [
+    "v2 full-operation exact rate",
+    "v2 valid-command false-rejection rate",
+    "v2 invalid-command unsafe-execution rate",
+    "v2-minus-v1 full-operation exact rate"
+  ],
+  "resampling_unit": "semantic_group_id",
+  "post_freeze_changes_prohibited": true,
+  "claim_guardrail": "Balanced researcher-authored synthetic regression challenge; not natural-user evidence."
+}

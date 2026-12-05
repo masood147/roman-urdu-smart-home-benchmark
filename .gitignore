@@ -1,0 +1,48 @@
+.venv/
+.venv_*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.artifact_work/
+*.log
+*.zip
+*.docx
+*.pdf
+*.xlsx
+*.xls
+node_modules/
+models/
+tools/
+outputs/
+
+# The development workspace contains historical/internal tests. Publish the
+# stable, dependency-light release suite only.
+tests/*
+!tests/test_command_processor.py
+!tests/test_error_analysis.py
+!tests/test_evaluation.py
+!tests/test_experiment_runner.py
+!tests/test_homebench_prompt.py
+!tests/test_leakage_audit.py
+!tests/test_normalizer.py
+!tests/test_simulator.py
+
+# Never publish identity, consent, or row-level participant artifacts.
+*identity*
+*consent*
+*participant_mapping*
+*annotator_a*
+*annotator_b*
+*human_replay*
+*human_predictions*
+
+# Keep only release-facing research documentation.
+research/*
+!research/controlled_access_data_protocol.md
+!research/evaluation_metrics.md
+!research/experiment_configuration_matrix.md
+!research/external_validation_protocol_v1_0.md
+!research/reproducibility_environment_and_model_configuration.md
+

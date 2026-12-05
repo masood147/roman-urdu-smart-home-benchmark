@@ -1,0 +1,41 @@
+{
+  "dataset_version": "pilot-0.4.0-candidate",
+  "status": "inactive_candidate_pending_researcher_verification",
+  "row_count": 243,
+  "group_count": 76,
+  "split_counts": {
+    "test": 61,
+    "train": 138,
+    "validation": 44
+  },
+  "validity_counts": {
+    "ambiguous": 85,
+    "invalid_parameter": 24,
+    "malformed": 13,
+    "unavailable_device": 14,
+    "unsupported_action": 17,
+    "valid": 90
+  },
+  "test_group_counts_by_validity": {
+    "ambiguous": 4,
+    "invalid_parameter": 3,
+    "malformed": 3,
+    "unavailable_device": 3,
+    "unsupported_action": 3,
+    "valid": 3
+  },
+  "base_version": "pilot-0.3.0-candidate",
+  "added_groups": [
+    "vg_069",
+    "vg_070",
+    "vg_071",
+    "vg_072",
+    "vg_073",
+    "vg_074",
+    "vg_075",
+    "vg_076"
+  ],
+  "added_rows": 24,
+  "held_out_processed": false,
+  "candidate_activation_ready": false
+}

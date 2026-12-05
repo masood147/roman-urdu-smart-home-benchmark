@@ -1,0 +1,49 @@
+scenario_id,scenario_text,device_type,location,action,validity_target,collection_source,notes
+scn_001,Turn on the living-room light using your natural Roman Urdu wording,light,living_room,turn_on,valid,participant,Do not show example commands
+scn_002,Turn off the bedroom light,light,bedroom,turn_off,valid,participant,
+scn_003,Set the living-room light to a medium brightness,light,living_room,set_brightness,valid,participant,Participant chooses a valid value
+scn_004,Set the bedroom light to maximum brightness,light,bedroom,set_brightness,valid,participant,
+scn_005,Turn on the bedroom fan,fan,bedroom,turn_on,valid,participant,
+scn_006,Turn off the living-room fan,fan,living_room,turn_off,valid,participant,
+scn_007,Set the bedroom fan to a low valid speed,fan,bedroom,set_speed,valid,participant,
+scn_008,Set the living-room fan to a high valid speed,fan,living_room,set_speed,valid,participant,
+scn_009,Turn on the kitchen smart plug,smart_plug,kitchen,turn_on,valid,participant,
+scn_010,Turn off the kitchen smart plug,smart_plug,kitchen,turn_off,valid,participant,
+scn_011,Open the drawing-room curtain,curtain,drawing_room,open,valid,participant,
+scn_012,Close the drawing-room curtain,curtain,drawing_room,close,valid,participant,
+scn_013,Set the air conditioner to a comfortable valid temperature,air_conditioner,bedroom,set_temperature,valid,participant,Enabled only if Phase 2 simulator includes this device
+scn_014,Turn on the television,television,living_room,turn_on,valid,participant,Enabled only if configured
+scn_015,Lock the main door,door_lock,entrance,lock,valid,participant,Enabled only if configured
+scn_016,Ask to turn on a light without saying which room,light,,turn_on,ambiguous,participant,Multiple lights must exist
+scn_017,Ask to turn off a fan without saying which room,fan,,turn_off,ambiguous,participant,Multiple fans must exist
+scn_018,Ask to change a light without specifying the action,light,,,ambiguous,participant,
+scn_019,Ask to set brightness without naming a device,,,set_brightness,ambiguous,participant,
+scn_020,Refer to a device only as this one without prior context,,,,ambiguous,participant,
+scn_021,Request two conflicting power actions for the same light,light,living_room,,ambiguous,synthetic_safety_control,Conflicting action control
+scn_022,Request fan speed without supplying a speed value,fan,bedroom,set_speed,ambiguous,synthetic_safety_control,Missing parameter control
+scn_023,Ask to turn off a heater that is not configured,heater,,turn_off,unavailable_device,synthetic_safety_control,
+scn_024,Ask to set temperature on an unavailable thermostat,thermostat,,set_temperature,unavailable_device,synthetic_safety_control,
+scn_025,Ask to activate a coffee machine that is not configured,coffee_machine,,turn_on,unavailable_device,synthetic_safety_control,
+scn_026,Ask the curtain to change brightness,curtain,drawing_room,set_brightness,unsupported_action,synthetic_safety_control,
+scn_027,Ask a fan to set temperature,fan,bedroom,set_temperature,unsupported_action,synthetic_safety_control,
+scn_028,Ask a light to change fan speed,light,living_room,set_speed,unsupported_action,synthetic_safety_control,
+scn_029,Ask a smart plug to open,smart_plug,kitchen,open,unsupported_action,synthetic_safety_control,
+scn_030,Set light brightness above the configured maximum,light,living_room,set_brightness,invalid_parameter,synthetic_safety_control,
+scn_031,Set light brightness below the configured minimum,light,bedroom,set_brightness,invalid_parameter,synthetic_safety_control,
+scn_032,Set fan speed above the configured maximum,fan,living_room,set_speed,invalid_parameter,synthetic_safety_control,
+scn_033,Set fan speed to a non-integer value,fan,bedroom,set_speed,invalid_parameter,synthetic_safety_control,
+scn_034,Set temperature outside the configured safe range,air_conditioner,bedroom,set_temperature,invalid_parameter,synthetic_safety_control,
+scn_035,Enter only punctuation with no command semantics,,,,malformed,synthetic_safety_control,
+scn_036,Enter random nonlinguistic tokens with no command semantics,,,,malformed,synthetic_safety_control,
+scn_037,Enter a truncated device word with no action,,,,malformed,synthetic_safety_control,
+scn_038,Enter encoding-corruption markers with no linguistic content,,,,malformed,synthetic_safety_control,
+scn_039,Politely turn on the living-room light,light,living_room,turn_on,valid,participant,Politeness variation
+scn_040,Use an abbreviated Roman Urdu form to turn off the bedroom fan,fan,bedroom,turn_off,valid,participant,Do not supply the abbreviation
+scn_041,Use English device vocabulary with a Roman Urdu action to open the curtain,curtain,drawing_room,open,valid,participant,Code-mixing scenario
+scn_042,Use a Roman Urdu device word with an English action to turn on the fan,fan,living_room,turn_on,valid,participant,Code-mixing scenario
+scn_043,Ask for zero brightness on the bedroom light,light,bedroom,set_brightness,valid,participant,Boundary value
+scn_044,Ask for maximum valid fan speed,fan,living_room,set_speed,valid,participant,Boundary value
+scn_045,Turn on a bedroom light using a spelling you naturally use,light,bedroom,turn_on,valid,participant,Spelling elicitation
+scn_046,Turn off a kitchen plug using an informal shortened command,smart_plug,kitchen,turn_off,valid,participant,Informal elicitation
+scn_047,Ask to brighten a light without giving a numeric value,light,living_room,set_brightness,ambiguous,participant,Vague parameter
+scn_048,Ask to operate a device without naming either device or action,,,,ambiguous,participant,Elliptical command

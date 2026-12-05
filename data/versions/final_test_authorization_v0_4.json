@@ -1,0 +1,12 @@
+{
+  "activation_id": "pilot-v0.4.0-activation-1",
+  "authorization_id": "pilot-v0.4.0-final-test-authorization-1",
+  "authorization_source": "researcher_explicit_chat_authorization",
+  "authorization_text": "I authorize one final held-out test run for freeze `pilot-v0.4.0-candidate-freeze-1`. After the run, no system or dataset tuning may use held-out outcomes.",
+  "authorized_date": "2026-11-18",
+  "consumed": true,
+  "final_experiment_authorized": true,
+  "freeze_id": "pilot-v0.4.0-candidate-freeze-1",
+  "post_test_tuning_prohibited": true,
+  "result_manifest": "results\\final\\pilot_v0_4_freeze_1\\run_manifest.json"
+}

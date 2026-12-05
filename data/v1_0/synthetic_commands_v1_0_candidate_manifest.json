@@ -1,0 +1,16 @@
+{
+  "status": "synthetic_candidate_not_test_authorized",
+  "commands": 3000,
+  "semantic_groups": 500,
+  "variants_per_group": 6,
+  "source_claim": "researcher-authored controlled synthetic benchmark",
+  "real_participant_commands": 0,
+  "human_participant_claims_allowed": false,
+  "split_counts": {
+    "train": 2100,
+    "validation": 450,
+    "test": 450
+  },
+  "test_locked": true,
+  "model_training_authorized": false
+}

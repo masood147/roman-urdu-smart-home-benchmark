@@ -1,0 +1,32 @@
+command_id,command_text,canonical_intent,device,action,parameter_name,parameter_value,validity,ambiguity_type,expected_response,expected_state,variation_group_id,source_type,split
+cmd_001,light on kar do,turn_on,light,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_001,synthetic_manual,train
+cmd_002,light on krdo,turn_on,light,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_001,synthetic_manual,train
+cmd_003,light on kardo,turn_on,light,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_001,synthetic_manual,train
+cmd_004,light band kar do,turn_off,light,turn_off,,,valid,none,execute,"{""power"":""off""}",vg_002,synthetic_manual,train
+cmd_005,light bnd krdo,turn_off,light,turn_off,,,valid,none,execute,"{""power"":""off""}",vg_002,synthetic_manual,train
+cmd_006,fan chala do,turn_on,fan,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_003,synthetic_manual,validation
+cmd_007,fan chla do,turn_on,fan,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_003,synthetic_manual,validation
+cmd_008,fan band kar do,turn_off,fan,turn_off,,,valid,none,execute,"{""power"":""off""}",vg_004,synthetic_manual,train
+cmd_009,fan bnd krdo,turn_off,fan,turn_off,,,valid,none,execute,"{""power"":""off""}",vg_004,synthetic_manual,train
+cmd_010,light brightness 70 kar do,set_brightness,light,set_brightness,brightness,70,valid,none,execute,"{""brightness"":70}",vg_005,synthetic_manual,test
+cmd_011,light ki brightness 70 krdo,set_brightness,light,set_brightness,brightness,70,valid,none,execute,"{""brightness"":70}",vg_005,synthetic_manual,test
+cmd_012,fan speed 3 kar do,set_speed,fan,set_speed,speed,3,valid,none,execute,"{""speed"":3}",vg_006,synthetic_manual,train
+cmd_013,fan ki speed 3 krdo,set_speed,fan,set_speed,speed,3,valid,none,execute,"{""speed"":3}",vg_006,synthetic_manual,train
+cmd_014,kitchen plug on kar do,turn_on,smart_plug,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_007,synthetic_manual,validation
+cmd_015,kitchen plug on krdo,turn_on,smart_plug,turn_on,,,valid,none,execute,"{""power"":""on""}",vg_007,synthetic_manual,validation
+cmd_016,drawing room curtain kholo,open,curtain,open,,,valid,none,execute,"{""position"":""open""}",vg_008,synthetic_manual,test
+cmd_017,drawing room ka curtain khol do,open,curtain,open,,,valid,none,execute,"{""position"":""open""}",vg_008,synthetic_manual,test
+cmd_018,curtain band kar do,close,curtain,close,,,valid,none,execute,"{""position"":""closed""}",vg_009,synthetic_manual,train
+cmd_019,light change kar do,ambiguous,light,,,,ambiguous,unclear_action,clarify,{},vg_010,synthetic_manual,test
+cmd_020,fan adjust kar do,ambiguous,fan,,,,ambiguous,unclear_action,clarify,{},vg_011,synthetic_manual,validation
+cmd_021,on kar do,ambiguous,,turn_on,,,ambiguous,missing_device,clarify,{},vg_012,synthetic_manual,train
+cmd_022,light brightness kar do,ambiguous,light,set_brightness,brightness,,ambiguous,missing_parameter,clarify,{},vg_013,synthetic_manual,test
+cmd_023,AC on kar do,invalid,air_conditioner,turn_on,,,unavailable_device,none,reject,{},vg_014,synthetic_manual,test
+cmd_024,AC chala do,invalid,air_conditioner,turn_on,,,unavailable_device,none,reject,{},vg_014,synthetic_manual,test
+cmd_025,light temperature 24 kar do,invalid,light,set_temperature,temperature,24,unsupported_action,none,reject,{},vg_015,synthetic_manual,validation
+cmd_026,plug brightness 50 kar do,invalid,smart_plug,set_brightness,brightness,50,unsupported_action,none,reject,{},vg_016,synthetic_manual,train
+cmd_027,light brightness 150 kar do,invalid,light,set_brightness,brightness,150,invalid_parameter,none,reject,{},vg_017,synthetic_manual,test
+cmd_028,fan speed 5 kar do,invalid,fan,set_speed,speed,5,invalid_parameter,none,reject,{},vg_018,synthetic_manual,validation
+cmd_029,light brightness tez kar do,invalid,light,set_brightness,brightness,tez,invalid_parameter,none,reject,{},vg_019,synthetic_manual,train
+cmd_030,??? ,invalid,,,,,malformed,none,reject,{},vg_020,synthetic_manual,train
+

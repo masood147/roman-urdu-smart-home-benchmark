@@ -1,0 +1,1 @@
+command_id,command_text,participant_id,scenario_id,semantic_group_id,source_type,source_lineage,device_type,device_id,location,action,parameter_name,parameter_value,validity,ambiguity_type,expected_response,variation_type,code_mixing,annotator_1_decision,annotator_2_decision,adjudication_status,split

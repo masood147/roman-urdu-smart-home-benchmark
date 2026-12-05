@@ -1,0 +1,65 @@
+{
+  "config_version": "0.2.0-candidate",
+  "home_id": "pilot_home_multi_device_candidate",
+  "status": "candidate_not_active",
+  "devices": [
+    {
+      "device_id": "living_room_light",
+      "device_type": "light",
+      "location": "living_room",
+      "initial_state": {"power": "off", "brightness": 50},
+      "supported_actions": {
+        "turn_on": {},
+        "turn_off": {},
+        "set_brightness": {"parameter": "brightness", "type": "integer", "minimum": 0, "maximum": 100}
+      }
+    },
+    {
+      "device_id": "bedroom_light",
+      "device_type": "light",
+      "location": "bedroom",
+      "initial_state": {"power": "off", "brightness": 40},
+      "supported_actions": {
+        "turn_on": {},
+        "turn_off": {},
+        "set_brightness": {"parameter": "brightness", "type": "integer", "minimum": 0, "maximum": 100}
+      }
+    },
+    {
+      "device_id": "bedroom_fan",
+      "device_type": "fan",
+      "location": "bedroom",
+      "initial_state": {"power": "off", "speed": 1},
+      "supported_actions": {
+        "turn_on": {},
+        "turn_off": {},
+        "set_speed": {"parameter": "speed", "type": "integer", "minimum": 1, "maximum": 3}
+      }
+    },
+    {
+      "device_id": "living_room_fan",
+      "device_type": "fan",
+      "location": "living_room",
+      "initial_state": {"power": "off", "speed": 1},
+      "supported_actions": {
+        "turn_on": {},
+        "turn_off": {},
+        "set_speed": {"parameter": "speed", "type": "integer", "minimum": 1, "maximum": 3}
+      }
+    },
+    {
+      "device_id": "kitchen_plug",
+      "device_type": "smart_plug",
+      "location": "kitchen",
+      "initial_state": {"power": "off"},
+      "supported_actions": {"turn_on": {}, "turn_off": {}}
+    },
+    {
+      "device_id": "drawing_room_curtain",
+      "device_type": "curtain",
+      "location": "drawing_room",
+      "initial_state": {"position": "closed"},
+      "supported_actions": {"open": {}, "close": {}}
+    }
+  ]
+}

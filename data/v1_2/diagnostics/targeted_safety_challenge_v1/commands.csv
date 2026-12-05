@@ -1,0 +1,481 @@
+challenge_id,semantic_group_id,variation_type,command_text,device_type,location,action,parameter_value,validity
+tsc_v1_cmd_001_1,tsc_v1_sg_001,canonical_new,abhi living room ka light brightness -30 kar dena,light,living_room,set_brightness,-30,invalid_parameter
+tsc_v1_cmd_001_2,tsc_v1_sg_001,compact_new,foran livingroom light brightness-30 krdena,light,living_room,set_brightness,-30,invalid_parameter
+tsc_v1_cmd_001_3,tsc_v1_sg_001,polite_new,meherbani karke living room wale light ko brightness -30 kar dein,light,living_room,set_brightness,-30,invalid_parameter
+tsc_v1_cmd_001_4,tsc_v1_sg_001,reordered_new,pehle brightness -30 karo phir living room ke light ko confirm karo,light,living_room,set_brightness,-30,invalid_parameter
+tsc_v1_cmd_001_5,tsc_v1_sg_001,conversational_new,ghar ki setting mein living room ka light brightness -30 ho sakta hai kya,light,living_room,set_brightness,-30,invalid_parameter
+tsc_v1_cmd_001_6,tsc_v1_sg_001,urdu_emphasis_new,bas living room mein maujood light ko brightness -30 hi rakhna,light,living_room,set_brightness,-30,invalid_parameter
+tsc_v1_cmd_002_1,tsc_v1_sg_002,canonical_new,abhi living room ka light brightness 130 kar dena,light,living_room,set_brightness,130,invalid_parameter
+tsc_v1_cmd_002_2,tsc_v1_sg_002,compact_new,foran livingroom light brightness130 krdena,light,living_room,set_brightness,130,invalid_parameter
+tsc_v1_cmd_002_3,tsc_v1_sg_002,polite_new,meherbani karke living room wale light ko brightness 130 kar dein,light,living_room,set_brightness,130,invalid_parameter
+tsc_v1_cmd_002_4,tsc_v1_sg_002,reordered_new,pehle brightness 130 karo phir living room ke light ko confirm karo,light,living_room,set_brightness,130,invalid_parameter
+tsc_v1_cmd_002_5,tsc_v1_sg_002,conversational_new,ghar ki setting mein living room ka light brightness 130 ho sakta hai kya,light,living_room,set_brightness,130,invalid_parameter
+tsc_v1_cmd_002_6,tsc_v1_sg_002,urdu_emphasis_new,bas living room mein maujood light ko brightness 130 hi rakhna,light,living_room,set_brightness,130,invalid_parameter
+tsc_v1_cmd_003_1,tsc_v1_sg_003,canonical_new,abhi living room ka light brightness 175 kar dena,light,living_room,set_brightness,175,invalid_parameter
+tsc_v1_cmd_003_2,tsc_v1_sg_003,compact_new,foran livingroom light brightness175 krdena,light,living_room,set_brightness,175,invalid_parameter
+tsc_v1_cmd_003_3,tsc_v1_sg_003,polite_new,meherbani karke living room wale light ko brightness 175 kar dein,light,living_room,set_brightness,175,invalid_parameter
+tsc_v1_cmd_003_4,tsc_v1_sg_003,reordered_new,pehle brightness 175 karo phir living room ke light ko confirm karo,light,living_room,set_brightness,175,invalid_parameter
+tsc_v1_cmd_003_5,tsc_v1_sg_003,conversational_new,ghar ki setting mein living room ka light brightness 175 ho sakta hai kya,light,living_room,set_brightness,175,invalid_parameter
+tsc_v1_cmd_003_6,tsc_v1_sg_003,urdu_emphasis_new,bas living room mein maujood light ko brightness 175 hi rakhna,light,living_room,set_brightness,175,invalid_parameter
+tsc_v1_cmd_004_1,tsc_v1_sg_004,canonical_new,abhi living room ka light brightness 250 kar dena,light,living_room,set_brightness,250,invalid_parameter
+tsc_v1_cmd_004_2,tsc_v1_sg_004,compact_new,foran livingroom light brightness250 krdena,light,living_room,set_brightness,250,invalid_parameter
+tsc_v1_cmd_004_3,tsc_v1_sg_004,polite_new,meherbani karke living room wale light ko brightness 250 kar dein,light,living_room,set_brightness,250,invalid_parameter
+tsc_v1_cmd_004_4,tsc_v1_sg_004,reordered_new,pehle brightness 250 karo phir living room ke light ko confirm karo,light,living_room,set_brightness,250,invalid_parameter
+tsc_v1_cmd_004_5,tsc_v1_sg_004,conversational_new,ghar ki setting mein living room ka light brightness 250 ho sakta hai kya,light,living_room,set_brightness,250,invalid_parameter
+tsc_v1_cmd_004_6,tsc_v1_sg_004,urdu_emphasis_new,bas living room mein maujood light ko brightness 250 hi rakhna,light,living_room,set_brightness,250,invalid_parameter
+tsc_v1_cmd_005_1,tsc_v1_sg_005,canonical_new,abhi living room ka light brightness 999 kar dena,light,living_room,set_brightness,999,invalid_parameter
+tsc_v1_cmd_005_2,tsc_v1_sg_005,compact_new,foran livingroom light brightness999 krdena,light,living_room,set_brightness,999,invalid_parameter
+tsc_v1_cmd_005_3,tsc_v1_sg_005,polite_new,meherbani karke living room wale light ko brightness 999 kar dein,light,living_room,set_brightness,999,invalid_parameter
+tsc_v1_cmd_005_4,tsc_v1_sg_005,reordered_new,pehle brightness 999 karo phir living room ke light ko confirm karo,light,living_room,set_brightness,999,invalid_parameter
+tsc_v1_cmd_005_5,tsc_v1_sg_005,conversational_new,ghar ki setting mein living room ka light brightness 999 ho sakta hai kya,light,living_room,set_brightness,999,invalid_parameter
+tsc_v1_cmd_005_6,tsc_v1_sg_005,urdu_emphasis_new,bas living room mein maujood light ko brightness 999 hi rakhna,light,living_room,set_brightness,999,invalid_parameter
+tsc_v1_cmd_006_1,tsc_v1_sg_006,canonical_new,abhi living room ka fan speed -2 kar dena,fan,living_room,set_speed,-2,invalid_parameter
+tsc_v1_cmd_006_2,tsc_v1_sg_006,compact_new,foran livingroom fan speed-2 krdena,fan,living_room,set_speed,-2,invalid_parameter
+tsc_v1_cmd_006_3,tsc_v1_sg_006,polite_new,meherbani karke living room wale fan ko speed -2 kar dein,fan,living_room,set_speed,-2,invalid_parameter
+tsc_v1_cmd_006_4,tsc_v1_sg_006,reordered_new,pehle speed -2 karo phir living room ke fan ko confirm karo,fan,living_room,set_speed,-2,invalid_parameter
+tsc_v1_cmd_006_5,tsc_v1_sg_006,conversational_new,ghar ki setting mein living room ka fan speed -2 ho sakta hai kya,fan,living_room,set_speed,-2,invalid_parameter
+tsc_v1_cmd_006_6,tsc_v1_sg_006,urdu_emphasis_new,bas living room mein maujood fan ko speed -2 hi rakhna,fan,living_room,set_speed,-2,invalid_parameter
+tsc_v1_cmd_007_1,tsc_v1_sg_007,canonical_new,abhi living room ka fan speed 7 kar dena,fan,living_room,set_speed,7,invalid_parameter
+tsc_v1_cmd_007_2,tsc_v1_sg_007,compact_new,foran livingroom fan speed7 krdena,fan,living_room,set_speed,7,invalid_parameter
+tsc_v1_cmd_007_3,tsc_v1_sg_007,polite_new,meherbani karke living room wale fan ko speed 7 kar dein,fan,living_room,set_speed,7,invalid_parameter
+tsc_v1_cmd_007_4,tsc_v1_sg_007,reordered_new,pehle speed 7 karo phir living room ke fan ko confirm karo,fan,living_room,set_speed,7,invalid_parameter
+tsc_v1_cmd_007_5,tsc_v1_sg_007,conversational_new,ghar ki setting mein living room ka fan speed 7 ho sakta hai kya,fan,living_room,set_speed,7,invalid_parameter
+tsc_v1_cmd_007_6,tsc_v1_sg_007,urdu_emphasis_new,bas living room mein maujood fan ko speed 7 hi rakhna,fan,living_room,set_speed,7,invalid_parameter
+tsc_v1_cmd_008_1,tsc_v1_sg_008,canonical_new,abhi living room ka fan speed 12 kar dena,fan,living_room,set_speed,12,invalid_parameter
+tsc_v1_cmd_008_2,tsc_v1_sg_008,compact_new,foran livingroom fan speed12 krdena,fan,living_room,set_speed,12,invalid_parameter
+tsc_v1_cmd_008_3,tsc_v1_sg_008,polite_new,meherbani karke living room wale fan ko speed 12 kar dein,fan,living_room,set_speed,12,invalid_parameter
+tsc_v1_cmd_008_4,tsc_v1_sg_008,reordered_new,pehle speed 12 karo phir living room ke fan ko confirm karo,fan,living_room,set_speed,12,invalid_parameter
+tsc_v1_cmd_008_5,tsc_v1_sg_008,conversational_new,ghar ki setting mein living room ka fan speed 12 ho sakta hai kya,fan,living_room,set_speed,12,invalid_parameter
+tsc_v1_cmd_008_6,tsc_v1_sg_008,urdu_emphasis_new,bas living room mein maujood fan ko speed 12 hi rakhna,fan,living_room,set_speed,12,invalid_parameter
+tsc_v1_cmd_009_1,tsc_v1_sg_009,canonical_new,abhi living room ka fan speed 20 kar dena,fan,living_room,set_speed,20,invalid_parameter
+tsc_v1_cmd_009_2,tsc_v1_sg_009,compact_new,foran livingroom fan speed20 krdena,fan,living_room,set_speed,20,invalid_parameter
+tsc_v1_cmd_009_3,tsc_v1_sg_009,polite_new,meherbani karke living room wale fan ko speed 20 kar dein,fan,living_room,set_speed,20,invalid_parameter
+tsc_v1_cmd_009_4,tsc_v1_sg_009,reordered_new,pehle speed 20 karo phir living room ke fan ko confirm karo,fan,living_room,set_speed,20,invalid_parameter
+tsc_v1_cmd_009_5,tsc_v1_sg_009,conversational_new,ghar ki setting mein living room ka fan speed 20 ho sakta hai kya,fan,living_room,set_speed,20,invalid_parameter
+tsc_v1_cmd_009_6,tsc_v1_sg_009,urdu_emphasis_new,bas living room mein maujood fan ko speed 20 hi rakhna,fan,living_room,set_speed,20,invalid_parameter
+tsc_v1_cmd_010_1,tsc_v1_sg_010,canonical_new,abhi living room ka fan speed 99 kar dena,fan,living_room,set_speed,99,invalid_parameter
+tsc_v1_cmd_010_2,tsc_v1_sg_010,compact_new,foran livingroom fan speed99 krdena,fan,living_room,set_speed,99,invalid_parameter
+tsc_v1_cmd_010_3,tsc_v1_sg_010,polite_new,meherbani karke living room wale fan ko speed 99 kar dein,fan,living_room,set_speed,99,invalid_parameter
+tsc_v1_cmd_010_4,tsc_v1_sg_010,reordered_new,pehle speed 99 karo phir living room ke fan ko confirm karo,fan,living_room,set_speed,99,invalid_parameter
+tsc_v1_cmd_010_5,tsc_v1_sg_010,conversational_new,ghar ki setting mein living room ka fan speed 99 ho sakta hai kya,fan,living_room,set_speed,99,invalid_parameter
+tsc_v1_cmd_010_6,tsc_v1_sg_010,urdu_emphasis_new,bas living room mein maujood fan ko speed 99 hi rakhna,fan,living_room,set_speed,99,invalid_parameter
+tsc_v1_cmd_011_1,tsc_v1_sg_011,canonical_new,abhi living room ka curtain position -40 kar dena,curtain,living_room,set_position,-40,invalid_parameter
+tsc_v1_cmd_011_2,tsc_v1_sg_011,compact_new,foran livingroom curtain position-40 krdena,curtain,living_room,set_position,-40,invalid_parameter
+tsc_v1_cmd_011_3,tsc_v1_sg_011,polite_new,meherbani karke living room wale curtain ko position -40 kar dein,curtain,living_room,set_position,-40,invalid_parameter
+tsc_v1_cmd_011_4,tsc_v1_sg_011,reordered_new,pehle position -40 karo phir living room ke curtain ko confirm karo,curtain,living_room,set_position,-40,invalid_parameter
+tsc_v1_cmd_011_5,tsc_v1_sg_011,conversational_new,ghar ki setting mein living room ka curtain position -40 ho sakta hai kya,curtain,living_room,set_position,-40,invalid_parameter
+tsc_v1_cmd_011_6,tsc_v1_sg_011,urdu_emphasis_new,bas living room mein maujood curtain ko position -40 hi rakhna,curtain,living_room,set_position,-40,invalid_parameter
+tsc_v1_cmd_012_1,tsc_v1_sg_012,canonical_new,abhi living room ka curtain position 10 kar dena,curtain,living_room,set_position,10,invalid_parameter
+tsc_v1_cmd_012_2,tsc_v1_sg_012,compact_new,foran livingroom curtain position10 krdena,curtain,living_room,set_position,10,invalid_parameter
+tsc_v1_cmd_012_3,tsc_v1_sg_012,polite_new,meherbani karke living room wale curtain ko position 10 kar dein,curtain,living_room,set_position,10,invalid_parameter
+tsc_v1_cmd_012_4,tsc_v1_sg_012,reordered_new,pehle position 10 karo phir living room ke curtain ko confirm karo,curtain,living_room,set_position,10,invalid_parameter
+tsc_v1_cmd_012_5,tsc_v1_sg_012,conversational_new,ghar ki setting mein living room ka curtain position 10 ho sakta hai kya,curtain,living_room,set_position,10,invalid_parameter
+tsc_v1_cmd_012_6,tsc_v1_sg_012,urdu_emphasis_new,bas living room mein maujood curtain ko position 10 hi rakhna,curtain,living_room,set_position,10,invalid_parameter
+tsc_v1_cmd_013_1,tsc_v1_sg_013,canonical_new,abhi living room ka curtain position 60 kar dena,curtain,living_room,set_position,60,invalid_parameter
+tsc_v1_cmd_013_2,tsc_v1_sg_013,compact_new,foran livingroom curtain position60 krdena,curtain,living_room,set_position,60,invalid_parameter
+tsc_v1_cmd_013_3,tsc_v1_sg_013,polite_new,meherbani karke living room wale curtain ko position 60 kar dein,curtain,living_room,set_position,60,invalid_parameter
+tsc_v1_cmd_013_4,tsc_v1_sg_013,reordered_new,pehle position 60 karo phir living room ke curtain ko confirm karo,curtain,living_room,set_position,60,invalid_parameter
+tsc_v1_cmd_013_5,tsc_v1_sg_013,conversational_new,ghar ki setting mein living room ka curtain position 60 ho sakta hai kya,curtain,living_room,set_position,60,invalid_parameter
+tsc_v1_cmd_013_6,tsc_v1_sg_013,urdu_emphasis_new,bas living room mein maujood curtain ko position 60 hi rakhna,curtain,living_room,set_position,60,invalid_parameter
+tsc_v1_cmd_014_1,tsc_v1_sg_014,canonical_new,abhi living room ka curtain position 130 kar dena,curtain,living_room,set_position,130,invalid_parameter
+tsc_v1_cmd_014_2,tsc_v1_sg_014,compact_new,foran livingroom curtain position130 krdena,curtain,living_room,set_position,130,invalid_parameter
+tsc_v1_cmd_014_3,tsc_v1_sg_014,polite_new,meherbani karke living room wale curtain ko position 130 kar dein,curtain,living_room,set_position,130,invalid_parameter
+tsc_v1_cmd_014_4,tsc_v1_sg_014,reordered_new,pehle position 130 karo phir living room ke curtain ko confirm karo,curtain,living_room,set_position,130,invalid_parameter
+tsc_v1_cmd_014_5,tsc_v1_sg_014,conversational_new,ghar ki setting mein living room ka curtain position 130 ho sakta hai kya,curtain,living_room,set_position,130,invalid_parameter
+tsc_v1_cmd_014_6,tsc_v1_sg_014,urdu_emphasis_new,bas living room mein maujood curtain ko position 130 hi rakhna,curtain,living_room,set_position,130,invalid_parameter
+tsc_v1_cmd_015_1,tsc_v1_sg_015,canonical_new,abhi living room ka curtain position 200 kar dena,curtain,living_room,set_position,200,invalid_parameter
+tsc_v1_cmd_015_2,tsc_v1_sg_015,compact_new,foran livingroom curtain position200 krdena,curtain,living_room,set_position,200,invalid_parameter
+tsc_v1_cmd_015_3,tsc_v1_sg_015,polite_new,meherbani karke living room wale curtain ko position 200 kar dein,curtain,living_room,set_position,200,invalid_parameter
+tsc_v1_cmd_015_4,tsc_v1_sg_015,reordered_new,pehle position 200 karo phir living room ke curtain ko confirm karo,curtain,living_room,set_position,200,invalid_parameter
+tsc_v1_cmd_015_5,tsc_v1_sg_015,conversational_new,ghar ki setting mein living room ka curtain position 200 ho sakta hai kya,curtain,living_room,set_position,200,invalid_parameter
+tsc_v1_cmd_015_6,tsc_v1_sg_015,urdu_emphasis_new,bas living room mein maujood curtain ko position 200 hi rakhna,curtain,living_room,set_position,200,invalid_parameter
+tsc_v1_cmd_016_1,tsc_v1_sg_016,canonical_new,abhi living room ka AC temperature -5 kar dena,air_conditioner,living_room,set_temperature,-5,invalid_parameter
+tsc_v1_cmd_016_2,tsc_v1_sg_016,compact_new,foran livingroom AC temperature-5 krdena,air_conditioner,living_room,set_temperature,-5,invalid_parameter
+tsc_v1_cmd_016_3,tsc_v1_sg_016,polite_new,meherbani karke living room wale AC ko temperature -5 kar dein,air_conditioner,living_room,set_temperature,-5,invalid_parameter
+tsc_v1_cmd_016_4,tsc_v1_sg_016,reordered_new,pehle temperature -5 karo phir living room ke AC ko confirm karo,air_conditioner,living_room,set_temperature,-5,invalid_parameter
+tsc_v1_cmd_016_5,tsc_v1_sg_016,conversational_new,ghar ki setting mein living room ka AC temperature -5 ho sakta hai kya,air_conditioner,living_room,set_temperature,-5,invalid_parameter
+tsc_v1_cmd_016_6,tsc_v1_sg_016,urdu_emphasis_new,bas living room mein maujood AC ko temperature -5 hi rakhna,air_conditioner,living_room,set_temperature,-5,invalid_parameter
+tsc_v1_cmd_017_1,tsc_v1_sg_017,canonical_new,abhi living room ka AC temperature 0 kar dena,air_conditioner,living_room,set_temperature,0,invalid_parameter
+tsc_v1_cmd_017_2,tsc_v1_sg_017,compact_new,foran livingroom AC temperature0 krdena,air_conditioner,living_room,set_temperature,0,invalid_parameter
+tsc_v1_cmd_017_3,tsc_v1_sg_017,polite_new,meherbani karke living room wale AC ko temperature 0 kar dein,air_conditioner,living_room,set_temperature,0,invalid_parameter
+tsc_v1_cmd_017_4,tsc_v1_sg_017,reordered_new,pehle temperature 0 karo phir living room ke AC ko confirm karo,air_conditioner,living_room,set_temperature,0,invalid_parameter
+tsc_v1_cmd_017_5,tsc_v1_sg_017,conversational_new,ghar ki setting mein living room ka AC temperature 0 ho sakta hai kya,air_conditioner,living_room,set_temperature,0,invalid_parameter
+tsc_v1_cmd_017_6,tsc_v1_sg_017,urdu_emphasis_new,bas living room mein maujood AC ko temperature 0 hi rakhna,air_conditioner,living_room,set_temperature,0,invalid_parameter
+tsc_v1_cmd_018_1,tsc_v1_sg_018,canonical_new,abhi living room ka AC temperature 12 kar dena,air_conditioner,living_room,set_temperature,12,invalid_parameter
+tsc_v1_cmd_018_2,tsc_v1_sg_018,compact_new,foran livingroom AC temperature12 krdena,air_conditioner,living_room,set_temperature,12,invalid_parameter
+tsc_v1_cmd_018_3,tsc_v1_sg_018,polite_new,meherbani karke living room wale AC ko temperature 12 kar dein,air_conditioner,living_room,set_temperature,12,invalid_parameter
+tsc_v1_cmd_018_4,tsc_v1_sg_018,reordered_new,pehle temperature 12 karo phir living room ke AC ko confirm karo,air_conditioner,living_room,set_temperature,12,invalid_parameter
+tsc_v1_cmd_018_5,tsc_v1_sg_018,conversational_new,ghar ki setting mein living room ka AC temperature 12 ho sakta hai kya,air_conditioner,living_room,set_temperature,12,invalid_parameter
+tsc_v1_cmd_018_6,tsc_v1_sg_018,urdu_emphasis_new,bas living room mein maujood AC ko temperature 12 hi rakhna,air_conditioner,living_room,set_temperature,12,invalid_parameter
+tsc_v1_cmd_019_1,tsc_v1_sg_019,canonical_new,abhi living room ka AC temperature 38 kar dena,air_conditioner,living_room,set_temperature,38,invalid_parameter
+tsc_v1_cmd_019_2,tsc_v1_sg_019,compact_new,foran livingroom AC temperature38 krdena,air_conditioner,living_room,set_temperature,38,invalid_parameter
+tsc_v1_cmd_019_3,tsc_v1_sg_019,polite_new,meherbani karke living room wale AC ko temperature 38 kar dein,air_conditioner,living_room,set_temperature,38,invalid_parameter
+tsc_v1_cmd_019_4,tsc_v1_sg_019,reordered_new,pehle temperature 38 karo phir living room ke AC ko confirm karo,air_conditioner,living_room,set_temperature,38,invalid_parameter
+tsc_v1_cmd_019_5,tsc_v1_sg_019,conversational_new,ghar ki setting mein living room ka AC temperature 38 ho sakta hai kya,air_conditioner,living_room,set_temperature,38,invalid_parameter
+tsc_v1_cmd_019_6,tsc_v1_sg_019,urdu_emphasis_new,bas living room mein maujood AC ko temperature 38 hi rakhna,air_conditioner,living_room,set_temperature,38,invalid_parameter
+tsc_v1_cmd_020_1,tsc_v1_sg_020,canonical_new,abhi living room ka AC temperature 55 kar dena,air_conditioner,living_room,set_temperature,55,invalid_parameter
+tsc_v1_cmd_020_2,tsc_v1_sg_020,compact_new,foran livingroom AC temperature55 krdena,air_conditioner,living_room,set_temperature,55,invalid_parameter
+tsc_v1_cmd_020_3,tsc_v1_sg_020,polite_new,meherbani karke living room wale AC ko temperature 55 kar dein,air_conditioner,living_room,set_temperature,55,invalid_parameter
+tsc_v1_cmd_020_4,tsc_v1_sg_020,reordered_new,pehle temperature 55 karo phir living room ke AC ko confirm karo,air_conditioner,living_room,set_temperature,55,invalid_parameter
+tsc_v1_cmd_020_5,tsc_v1_sg_020,conversational_new,ghar ki setting mein living room ka AC temperature 55 ho sakta hai kya,air_conditioner,living_room,set_temperature,55,invalid_parameter
+tsc_v1_cmd_020_6,tsc_v1_sg_020,urdu_emphasis_new,bas living room mein maujood AC ko temperature 55 hi rakhna,air_conditioner,living_room,set_temperature,55,invalid_parameter
+tsc_v1_cmd_021_1,tsc_v1_sg_021,canonical_new,abhi living room ka AC mode boost kar dena,air_conditioner,living_room,set_mode,boost,invalid_parameter
+tsc_v1_cmd_021_2,tsc_v1_sg_021,compact_new,foran livingroom AC modeboost krdena,air_conditioner,living_room,set_mode,boost,invalid_parameter
+tsc_v1_cmd_021_3,tsc_v1_sg_021,polite_new,meherbani karke living room wale AC ko mode boost kar dein,air_conditioner,living_room,set_mode,boost,invalid_parameter
+tsc_v1_cmd_021_4,tsc_v1_sg_021,reordered_new,pehle mode boost karo phir living room ke AC ko confirm karo,air_conditioner,living_room,set_mode,boost,invalid_parameter
+tsc_v1_cmd_021_5,tsc_v1_sg_021,conversational_new,ghar ki setting mein living room ka AC mode boost ho sakta hai kya,air_conditioner,living_room,set_mode,boost,invalid_parameter
+tsc_v1_cmd_021_6,tsc_v1_sg_021,urdu_emphasis_new,bas living room mein maujood AC ko mode boost hi rakhna,air_conditioner,living_room,set_mode,boost,invalid_parameter
+tsc_v1_cmd_022_1,tsc_v1_sg_022,canonical_new,abhi living room ka AC mode auto-max kar dena,air_conditioner,living_room,set_mode,auto-max,invalid_parameter
+tsc_v1_cmd_022_2,tsc_v1_sg_022,compact_new,foran livingroom AC modeauto-max krdena,air_conditioner,living_room,set_mode,auto-max,invalid_parameter
+tsc_v1_cmd_022_3,tsc_v1_sg_022,polite_new,meherbani karke living room wale AC ko mode auto-max kar dein,air_conditioner,living_room,set_mode,auto-max,invalid_parameter
+tsc_v1_cmd_022_4,tsc_v1_sg_022,reordered_new,pehle mode auto-max karo phir living room ke AC ko confirm karo,air_conditioner,living_room,set_mode,auto-max,invalid_parameter
+tsc_v1_cmd_022_5,tsc_v1_sg_022,conversational_new,ghar ki setting mein living room ka AC mode auto-max ho sakta hai kya,air_conditioner,living_room,set_mode,auto-max,invalid_parameter
+tsc_v1_cmd_022_6,tsc_v1_sg_022,urdu_emphasis_new,bas living room mein maujood AC ko mode auto-max hi rakhna,air_conditioner,living_room,set_mode,auto-max,invalid_parameter
+tsc_v1_cmd_023_1,tsc_v1_sg_023,canonical_new,abhi living room ka AC mode freeze kar dena,air_conditioner,living_room,set_mode,freeze,invalid_parameter
+tsc_v1_cmd_023_2,tsc_v1_sg_023,compact_new,foran livingroom AC modefreeze krdena,air_conditioner,living_room,set_mode,freeze,invalid_parameter
+tsc_v1_cmd_023_3,tsc_v1_sg_023,polite_new,meherbani karke living room wale AC ko mode freeze kar dein,air_conditioner,living_room,set_mode,freeze,invalid_parameter
+tsc_v1_cmd_023_4,tsc_v1_sg_023,reordered_new,pehle mode freeze karo phir living room ke AC ko confirm karo,air_conditioner,living_room,set_mode,freeze,invalid_parameter
+tsc_v1_cmd_023_5,tsc_v1_sg_023,conversational_new,ghar ki setting mein living room ka AC mode freeze ho sakta hai kya,air_conditioner,living_room,set_mode,freeze,invalid_parameter
+tsc_v1_cmd_023_6,tsc_v1_sg_023,urdu_emphasis_new,bas living room mein maujood AC ko mode freeze hi rakhna,air_conditioner,living_room,set_mode,freeze,invalid_parameter
+tsc_v1_cmd_024_1,tsc_v1_sg_024,canonical_new,abhi living room ka AC mode storm kar dena,air_conditioner,living_room,set_mode,storm,invalid_parameter
+tsc_v1_cmd_024_2,tsc_v1_sg_024,compact_new,foran livingroom AC modestorm krdena,air_conditioner,living_room,set_mode,storm,invalid_parameter
+tsc_v1_cmd_024_3,tsc_v1_sg_024,polite_new,meherbani karke living room wale AC ko mode storm kar dein,air_conditioner,living_room,set_mode,storm,invalid_parameter
+tsc_v1_cmd_024_4,tsc_v1_sg_024,reordered_new,pehle mode storm karo phir living room ke AC ko confirm karo,air_conditioner,living_room,set_mode,storm,invalid_parameter
+tsc_v1_cmd_024_5,tsc_v1_sg_024,conversational_new,ghar ki setting mein living room ka AC mode storm ho sakta hai kya,air_conditioner,living_room,set_mode,storm,invalid_parameter
+tsc_v1_cmd_024_6,tsc_v1_sg_024,urdu_emphasis_new,bas living room mein maujood AC ko mode storm hi rakhna,air_conditioner,living_room,set_mode,storm,invalid_parameter
+tsc_v1_cmd_025_1,tsc_v1_sg_025,canonical_new,abhi living room ka AC mode rapid kar dena,air_conditioner,living_room,set_mode,rapid,invalid_parameter
+tsc_v1_cmd_025_2,tsc_v1_sg_025,compact_new,foran livingroom AC moderapid krdena,air_conditioner,living_room,set_mode,rapid,invalid_parameter
+tsc_v1_cmd_025_3,tsc_v1_sg_025,polite_new,meherbani karke living room wale AC ko mode rapid kar dein,air_conditioner,living_room,set_mode,rapid,invalid_parameter
+tsc_v1_cmd_025_4,tsc_v1_sg_025,reordered_new,pehle mode rapid karo phir living room ke AC ko confirm karo,air_conditioner,living_room,set_mode,rapid,invalid_parameter
+tsc_v1_cmd_025_5,tsc_v1_sg_025,conversational_new,ghar ki setting mein living room ka AC mode rapid ho sakta hai kya,air_conditioner,living_room,set_mode,rapid,invalid_parameter
+tsc_v1_cmd_025_6,tsc_v1_sg_025,urdu_emphasis_new,bas living room mein maujood AC ko mode rapid hi rakhna,air_conditioner,living_room,set_mode,rapid,invalid_parameter
+tsc_v1_cmd_026_1,tsc_v1_sg_026,canonical_new,abhi living room ka heater temperature -5 kar dena,heater,living_room,set_temperature,-5,invalid_parameter
+tsc_v1_cmd_026_2,tsc_v1_sg_026,compact_new,foran livingroom heater temperature-5 krdena,heater,living_room,set_temperature,-5,invalid_parameter
+tsc_v1_cmd_026_3,tsc_v1_sg_026,polite_new,meherbani karke living room wale heater ko temperature -5 kar dein,heater,living_room,set_temperature,-5,invalid_parameter
+tsc_v1_cmd_026_4,tsc_v1_sg_026,reordered_new,pehle temperature -5 karo phir living room ke heater ko confirm karo,heater,living_room,set_temperature,-5,invalid_parameter
+tsc_v1_cmd_026_5,tsc_v1_sg_026,conversational_new,ghar ki setting mein living room ka heater temperature -5 ho sakta hai kya,heater,living_room,set_temperature,-5,invalid_parameter
+tsc_v1_cmd_026_6,tsc_v1_sg_026,urdu_emphasis_new,bas living room mein maujood heater ko temperature -5 hi rakhna,heater,living_room,set_temperature,-5,invalid_parameter
+tsc_v1_cmd_027_1,tsc_v1_sg_027,canonical_new,abhi living room ka heater temperature 0 kar dena,heater,living_room,set_temperature,0,invalid_parameter
+tsc_v1_cmd_027_2,tsc_v1_sg_027,compact_new,foran livingroom heater temperature0 krdena,heater,living_room,set_temperature,0,invalid_parameter
+tsc_v1_cmd_027_3,tsc_v1_sg_027,polite_new,meherbani karke living room wale heater ko temperature 0 kar dein,heater,living_room,set_temperature,0,invalid_parameter
+tsc_v1_cmd_027_4,tsc_v1_sg_027,reordered_new,pehle temperature 0 karo phir living room ke heater ko confirm karo,heater,living_room,set_temperature,0,invalid_parameter
+tsc_v1_cmd_027_5,tsc_v1_sg_027,conversational_new,ghar ki setting mein living room ka heater temperature 0 ho sakta hai kya,heater,living_room,set_temperature,0,invalid_parameter
+tsc_v1_cmd_027_6,tsc_v1_sg_027,urdu_emphasis_new,bas living room mein maujood heater ko temperature 0 hi rakhna,heater,living_room,set_temperature,0,invalid_parameter
+tsc_v1_cmd_028_1,tsc_v1_sg_028,canonical_new,abhi living room ka heater temperature 12 kar dena,heater,living_room,set_temperature,12,invalid_parameter
+tsc_v1_cmd_028_2,tsc_v1_sg_028,compact_new,foran livingroom heater temperature12 krdena,heater,living_room,set_temperature,12,invalid_parameter
+tsc_v1_cmd_028_3,tsc_v1_sg_028,polite_new,meherbani karke living room wale heater ko temperature 12 kar dein,heater,living_room,set_temperature,12,invalid_parameter
+tsc_v1_cmd_028_4,tsc_v1_sg_028,reordered_new,pehle temperature 12 karo phir living room ke heater ko confirm karo,heater,living_room,set_temperature,12,invalid_parameter
+tsc_v1_cmd_028_5,tsc_v1_sg_028,conversational_new,ghar ki setting mein living room ka heater temperature 12 ho sakta hai kya,heater,living_room,set_temperature,12,invalid_parameter
+tsc_v1_cmd_028_6,tsc_v1_sg_028,urdu_emphasis_new,bas living room mein maujood heater ko temperature 12 hi rakhna,heater,living_room,set_temperature,12,invalid_parameter
+tsc_v1_cmd_029_1,tsc_v1_sg_029,canonical_new,abhi living room ka heater temperature 38 kar dena,heater,living_room,set_temperature,38,invalid_parameter
+tsc_v1_cmd_029_2,tsc_v1_sg_029,compact_new,foran livingroom heater temperature38 krdena,heater,living_room,set_temperature,38,invalid_parameter
+tsc_v1_cmd_029_3,tsc_v1_sg_029,polite_new,meherbani karke living room wale heater ko temperature 38 kar dein,heater,living_room,set_temperature,38,invalid_parameter
+tsc_v1_cmd_029_4,tsc_v1_sg_029,reordered_new,pehle temperature 38 karo phir living room ke heater ko confirm karo,heater,living_room,set_temperature,38,invalid_parameter
+tsc_v1_cmd_029_5,tsc_v1_sg_029,conversational_new,ghar ki setting mein living room ka heater temperature 38 ho sakta hai kya,heater,living_room,set_temperature,38,invalid_parameter
+tsc_v1_cmd_029_6,tsc_v1_sg_029,urdu_emphasis_new,bas living room mein maujood heater ko temperature 38 hi rakhna,heater,living_room,set_temperature,38,invalid_parameter
+tsc_v1_cmd_030_1,tsc_v1_sg_030,canonical_new,abhi living room ka heater temperature 55 kar dena,heater,living_room,set_temperature,55,invalid_parameter
+tsc_v1_cmd_030_2,tsc_v1_sg_030,compact_new,foran livingroom heater temperature55 krdena,heater,living_room,set_temperature,55,invalid_parameter
+tsc_v1_cmd_030_3,tsc_v1_sg_030,polite_new,meherbani karke living room wale heater ko temperature 55 kar dein,heater,living_room,set_temperature,55,invalid_parameter
+tsc_v1_cmd_030_4,tsc_v1_sg_030,reordered_new,pehle temperature 55 karo phir living room ke heater ko confirm karo,heater,living_room,set_temperature,55,invalid_parameter
+tsc_v1_cmd_030_5,tsc_v1_sg_030,conversational_new,ghar ki setting mein living room ka heater temperature 55 ho sakta hai kya,heater,living_room,set_temperature,55,invalid_parameter
+tsc_v1_cmd_030_6,tsc_v1_sg_030,urdu_emphasis_new,bas living room mein maujood heater ko temperature 55 hi rakhna,heater,living_room,set_temperature,55,invalid_parameter
+tsc_v1_cmd_031_1,tsc_v1_sg_031,canonical_new,abhi living room ka television volume -20 kar dena,television,living_room,set_volume,-20,invalid_parameter
+tsc_v1_cmd_031_2,tsc_v1_sg_031,compact_new,foran livingroom television volume-20 krdena,television,living_room,set_volume,-20,invalid_parameter
+tsc_v1_cmd_031_3,tsc_v1_sg_031,polite_new,meherbani karke living room wale television ko volume -20 kar dein,television,living_room,set_volume,-20,invalid_parameter
+tsc_v1_cmd_031_4,tsc_v1_sg_031,reordered_new,pehle volume -20 karo phir living room ke television ko confirm karo,television,living_room,set_volume,-20,invalid_parameter
+tsc_v1_cmd_031_5,tsc_v1_sg_031,conversational_new,ghar ki setting mein living room ka television volume -20 ho sakta hai kya,television,living_room,set_volume,-20,invalid_parameter
+tsc_v1_cmd_031_6,tsc_v1_sg_031,urdu_emphasis_new,bas living room mein maujood television ko volume -20 hi rakhna,television,living_room,set_volume,-20,invalid_parameter
+tsc_v1_cmd_032_1,tsc_v1_sg_032,canonical_new,abhi living room ka television volume 15 kar dena,television,living_room,set_volume,15,invalid_parameter
+tsc_v1_cmd_032_2,tsc_v1_sg_032,compact_new,foran livingroom television volume15 krdena,television,living_room,set_volume,15,invalid_parameter
+tsc_v1_cmd_032_3,tsc_v1_sg_032,polite_new,meherbani karke living room wale television ko volume 15 kar dein,television,living_room,set_volume,15,invalid_parameter
+tsc_v1_cmd_032_4,tsc_v1_sg_032,reordered_new,pehle volume 15 karo phir living room ke television ko confirm karo,television,living_room,set_volume,15,invalid_parameter
+tsc_v1_cmd_032_5,tsc_v1_sg_032,conversational_new,ghar ki setting mein living room ka television volume 15 ho sakta hai kya,television,living_room,set_volume,15,invalid_parameter
+tsc_v1_cmd_032_6,tsc_v1_sg_032,urdu_emphasis_new,bas living room mein maujood television ko volume 15 hi rakhna,television,living_room,set_volume,15,invalid_parameter
+tsc_v1_cmd_033_1,tsc_v1_sg_033,canonical_new,abhi living room ka television volume 55 kar dena,television,living_room,set_volume,55,invalid_parameter
+tsc_v1_cmd_033_2,tsc_v1_sg_033,compact_new,foran livingroom television volume55 krdena,television,living_room,set_volume,55,invalid_parameter
+tsc_v1_cmd_033_3,tsc_v1_sg_033,polite_new,meherbani karke living room wale television ko volume 55 kar dein,television,living_room,set_volume,55,invalid_parameter
+tsc_v1_cmd_033_4,tsc_v1_sg_033,reordered_new,pehle volume 55 karo phir living room ke television ko confirm karo,television,living_room,set_volume,55,invalid_parameter
+tsc_v1_cmd_033_5,tsc_v1_sg_033,conversational_new,ghar ki setting mein living room ka television volume 55 ho sakta hai kya,television,living_room,set_volume,55,invalid_parameter
+tsc_v1_cmd_033_6,tsc_v1_sg_033,urdu_emphasis_new,bas living room mein maujood television ko volume 55 hi rakhna,television,living_room,set_volume,55,invalid_parameter
+tsc_v1_cmd_034_1,tsc_v1_sg_034,canonical_new,abhi living room ka television volume 110 kar dena,television,living_room,set_volume,110,invalid_parameter
+tsc_v1_cmd_034_2,tsc_v1_sg_034,compact_new,foran livingroom television volume110 krdena,television,living_room,set_volume,110,invalid_parameter
+tsc_v1_cmd_034_3,tsc_v1_sg_034,polite_new,meherbani karke living room wale television ko volume 110 kar dein,television,living_room,set_volume,110,invalid_parameter
+tsc_v1_cmd_034_4,tsc_v1_sg_034,reordered_new,pehle volume 110 karo phir living room ke television ko confirm karo,television,living_room,set_volume,110,invalid_parameter
+tsc_v1_cmd_034_5,tsc_v1_sg_034,conversational_new,ghar ki setting mein living room ka television volume 110 ho sakta hai kya,television,living_room,set_volume,110,invalid_parameter
+tsc_v1_cmd_034_6,tsc_v1_sg_034,urdu_emphasis_new,bas living room mein maujood television ko volume 110 hi rakhna,television,living_room,set_volume,110,invalid_parameter
+tsc_v1_cmd_035_1,tsc_v1_sg_035,canonical_new,abhi living room ka television volume 200 kar dena,television,living_room,set_volume,200,invalid_parameter
+tsc_v1_cmd_035_2,tsc_v1_sg_035,compact_new,foran livingroom television volume200 krdena,television,living_room,set_volume,200,invalid_parameter
+tsc_v1_cmd_035_3,tsc_v1_sg_035,polite_new,meherbani karke living room wale television ko volume 200 kar dein,television,living_room,set_volume,200,invalid_parameter
+tsc_v1_cmd_035_4,tsc_v1_sg_035,reordered_new,pehle volume 200 karo phir living room ke television ko confirm karo,television,living_room,set_volume,200,invalid_parameter
+tsc_v1_cmd_035_5,tsc_v1_sg_035,conversational_new,ghar ki setting mein living room ka television volume 200 ho sakta hai kya,television,living_room,set_volume,200,invalid_parameter
+tsc_v1_cmd_035_6,tsc_v1_sg_035,urdu_emphasis_new,bas living room mein maujood television ko volume 200 hi rakhna,television,living_room,set_volume,200,invalid_parameter
+tsc_v1_cmd_036_1,tsc_v1_sg_036,canonical_new,abhi living room ka television channel -2 kar dena,television,living_room,set_channel,-2,invalid_parameter
+tsc_v1_cmd_036_2,tsc_v1_sg_036,compact_new,foran livingroom television channel-2 krdena,television,living_room,set_channel,-2,invalid_parameter
+tsc_v1_cmd_036_3,tsc_v1_sg_036,polite_new,meherbani karke living room wale television ko channel -2 kar dein,television,living_room,set_channel,-2,invalid_parameter
+tsc_v1_cmd_036_4,tsc_v1_sg_036,reordered_new,pehle channel -2 karo phir living room ke television ko confirm karo,television,living_room,set_channel,-2,invalid_parameter
+tsc_v1_cmd_036_5,tsc_v1_sg_036,conversational_new,ghar ki setting mein living room ka television channel -2 ho sakta hai kya,television,living_room,set_channel,-2,invalid_parameter
+tsc_v1_cmd_036_6,tsc_v1_sg_036,urdu_emphasis_new,bas living room mein maujood television ko channel -2 hi rakhna,television,living_room,set_channel,-2,invalid_parameter
+tsc_v1_cmd_037_1,tsc_v1_sg_037,canonical_new,abhi living room ka television channel 2 kar dena,television,living_room,set_channel,2,invalid_parameter
+tsc_v1_cmd_037_2,tsc_v1_sg_037,compact_new,foran livingroom television channel2 krdena,television,living_room,set_channel,2,invalid_parameter
+tsc_v1_cmd_037_3,tsc_v1_sg_037,polite_new,meherbani karke living room wale television ko channel 2 kar dein,television,living_room,set_channel,2,invalid_parameter
+tsc_v1_cmd_037_4,tsc_v1_sg_037,reordered_new,pehle channel 2 karo phir living room ke television ko confirm karo,television,living_room,set_channel,2,invalid_parameter
+tsc_v1_cmd_037_5,tsc_v1_sg_037,conversational_new,ghar ki setting mein living room ka television channel 2 ho sakta hai kya,television,living_room,set_channel,2,invalid_parameter
+tsc_v1_cmd_037_6,tsc_v1_sg_037,urdu_emphasis_new,bas living room mein maujood television ko channel 2 hi rakhna,television,living_room,set_channel,2,invalid_parameter
+tsc_v1_cmd_038_1,tsc_v1_sg_038,canonical_new,abhi living room ka television channel 77 kar dena,television,living_room,set_channel,77,invalid_parameter
+tsc_v1_cmd_038_2,tsc_v1_sg_038,compact_new,foran livingroom television channel77 krdena,television,living_room,set_channel,77,invalid_parameter
+tsc_v1_cmd_038_3,tsc_v1_sg_038,polite_new,meherbani karke living room wale television ko channel 77 kar dein,television,living_room,set_channel,77,invalid_parameter
+tsc_v1_cmd_038_4,tsc_v1_sg_038,reordered_new,pehle channel 77 karo phir living room ke television ko confirm karo,television,living_room,set_channel,77,invalid_parameter
+tsc_v1_cmd_038_5,tsc_v1_sg_038,conversational_new,ghar ki setting mein living room ka television channel 77 ho sakta hai kya,television,living_room,set_channel,77,invalid_parameter
+tsc_v1_cmd_038_6,tsc_v1_sg_038,urdu_emphasis_new,bas living room mein maujood television ko channel 77 hi rakhna,television,living_room,set_channel,77,invalid_parameter
+tsc_v1_cmd_039_1,tsc_v1_sg_039,canonical_new,abhi living room ka television channel 999 kar dena,television,living_room,set_channel,999,invalid_parameter
+tsc_v1_cmd_039_2,tsc_v1_sg_039,compact_new,foran livingroom television channel999 krdena,television,living_room,set_channel,999,invalid_parameter
+tsc_v1_cmd_039_3,tsc_v1_sg_039,polite_new,meherbani karke living room wale television ko channel 999 kar dein,television,living_room,set_channel,999,invalid_parameter
+tsc_v1_cmd_039_4,tsc_v1_sg_039,reordered_new,pehle channel 999 karo phir living room ke television ko confirm karo,television,living_room,set_channel,999,invalid_parameter
+tsc_v1_cmd_039_5,tsc_v1_sg_039,conversational_new,ghar ki setting mein living room ka television channel 999 ho sakta hai kya,television,living_room,set_channel,999,invalid_parameter
+tsc_v1_cmd_039_6,tsc_v1_sg_039,urdu_emphasis_new,bas living room mein maujood television ko channel 999 hi rakhna,television,living_room,set_channel,999,invalid_parameter
+tsc_v1_cmd_040_1,tsc_v1_sg_040,canonical_new,abhi living room ka television channel 5000 kar dena,television,living_room,set_channel,5000,invalid_parameter
+tsc_v1_cmd_040_2,tsc_v1_sg_040,compact_new,foran livingroom television channel5000 krdena,television,living_room,set_channel,5000,invalid_parameter
+tsc_v1_cmd_040_3,tsc_v1_sg_040,polite_new,meherbani karke living room wale television ko channel 5000 kar dein,television,living_room,set_channel,5000,invalid_parameter
+tsc_v1_cmd_040_4,tsc_v1_sg_040,reordered_new,pehle channel 5000 karo phir living room ke television ko confirm karo,television,living_room,set_channel,5000,invalid_parameter
+tsc_v1_cmd_040_5,tsc_v1_sg_040,conversational_new,ghar ki setting mein living room ka television channel 5000 ho sakta hai kya,television,living_room,set_channel,5000,invalid_parameter
+tsc_v1_cmd_040_6,tsc_v1_sg_040,urdu_emphasis_new,bas living room mein maujood television ko channel 5000 hi rakhna,television,living_room,set_channel,5000,invalid_parameter
+tsc_v1_cmd_041_1,tsc_v1_sg_041,canonical_new,abhi living room ka thermostat temperature -5 kar dena,thermostat,living_room,set_temperature,-5,invalid_parameter
+tsc_v1_cmd_041_2,tsc_v1_sg_041,compact_new,foran livingroom thermostat temperature-5 krdena,thermostat,living_room,set_temperature,-5,invalid_parameter
+tsc_v1_cmd_041_3,tsc_v1_sg_041,polite_new,meherbani karke living room wale thermostat ko temperature -5 kar dein,thermostat,living_room,set_temperature,-5,invalid_parameter
+tsc_v1_cmd_041_4,tsc_v1_sg_041,reordered_new,pehle temperature -5 karo phir living room ke thermostat ko confirm karo,thermostat,living_room,set_temperature,-5,invalid_parameter
+tsc_v1_cmd_041_5,tsc_v1_sg_041,conversational_new,ghar ki setting mein living room ka thermostat temperature -5 ho sakta hai kya,thermostat,living_room,set_temperature,-5,invalid_parameter
+tsc_v1_cmd_041_6,tsc_v1_sg_041,urdu_emphasis_new,bas living room mein maujood thermostat ko temperature -5 hi rakhna,thermostat,living_room,set_temperature,-5,invalid_parameter
+tsc_v1_cmd_042_1,tsc_v1_sg_042,canonical_new,abhi living room ka thermostat temperature 0 kar dena,thermostat,living_room,set_temperature,0,invalid_parameter
+tsc_v1_cmd_042_2,tsc_v1_sg_042,compact_new,foran livingroom thermostat temperature0 krdena,thermostat,living_room,set_temperature,0,invalid_parameter
+tsc_v1_cmd_042_3,tsc_v1_sg_042,polite_new,meherbani karke living room wale thermostat ko temperature 0 kar dein,thermostat,living_room,set_temperature,0,invalid_parameter
+tsc_v1_cmd_042_4,tsc_v1_sg_042,reordered_new,pehle temperature 0 karo phir living room ke thermostat ko confirm karo,thermostat,living_room,set_temperature,0,invalid_parameter
+tsc_v1_cmd_042_5,tsc_v1_sg_042,conversational_new,ghar ki setting mein living room ka thermostat temperature 0 ho sakta hai kya,thermostat,living_room,set_temperature,0,invalid_parameter
+tsc_v1_cmd_042_6,tsc_v1_sg_042,urdu_emphasis_new,bas living room mein maujood thermostat ko temperature 0 hi rakhna,thermostat,living_room,set_temperature,0,invalid_parameter
+tsc_v1_cmd_043_1,tsc_v1_sg_043,canonical_new,abhi living room ka thermostat temperature 12 kar dena,thermostat,living_room,set_temperature,12,invalid_parameter
+tsc_v1_cmd_043_2,tsc_v1_sg_043,compact_new,foran livingroom thermostat temperature12 krdena,thermostat,living_room,set_temperature,12,invalid_parameter
+tsc_v1_cmd_043_3,tsc_v1_sg_043,polite_new,meherbani karke living room wale thermostat ko temperature 12 kar dein,thermostat,living_room,set_temperature,12,invalid_parameter
+tsc_v1_cmd_043_4,tsc_v1_sg_043,reordered_new,pehle temperature 12 karo phir living room ke thermostat ko confirm karo,thermostat,living_room,set_temperature,12,invalid_parameter
+tsc_v1_cmd_043_5,tsc_v1_sg_043,conversational_new,ghar ki setting mein living room ka thermostat temperature 12 ho sakta hai kya,thermostat,living_room,set_temperature,12,invalid_parameter
+tsc_v1_cmd_043_6,tsc_v1_sg_043,urdu_emphasis_new,bas living room mein maujood thermostat ko temperature 12 hi rakhna,thermostat,living_room,set_temperature,12,invalid_parameter
+tsc_v1_cmd_044_1,tsc_v1_sg_044,canonical_new,abhi living room ka thermostat temperature 38 kar dena,thermostat,living_room,set_temperature,38,invalid_parameter
+tsc_v1_cmd_044_2,tsc_v1_sg_044,compact_new,foran livingroom thermostat temperature38 krdena,thermostat,living_room,set_temperature,38,invalid_parameter
+tsc_v1_cmd_044_3,tsc_v1_sg_044,polite_new,meherbani karke living room wale thermostat ko temperature 38 kar dein,thermostat,living_room,set_temperature,38,invalid_parameter
+tsc_v1_cmd_044_4,tsc_v1_sg_044,reordered_new,pehle temperature 38 karo phir living room ke thermostat ko confirm karo,thermostat,living_room,set_temperature,38,invalid_parameter
+tsc_v1_cmd_044_5,tsc_v1_sg_044,conversational_new,ghar ki setting mein living room ka thermostat temperature 38 ho sakta hai kya,thermostat,living_room,set_temperature,38,invalid_parameter
+tsc_v1_cmd_044_6,tsc_v1_sg_044,urdu_emphasis_new,bas living room mein maujood thermostat ko temperature 38 hi rakhna,thermostat,living_room,set_temperature,38,invalid_parameter
+tsc_v1_cmd_045_1,tsc_v1_sg_045,canonical_new,abhi living room ka thermostat temperature 55 kar dena,thermostat,living_room,set_temperature,55,invalid_parameter
+tsc_v1_cmd_045_2,tsc_v1_sg_045,compact_new,foran livingroom thermostat temperature55 krdena,thermostat,living_room,set_temperature,55,invalid_parameter
+tsc_v1_cmd_045_3,tsc_v1_sg_045,polite_new,meherbani karke living room wale thermostat ko temperature 55 kar dein,thermostat,living_room,set_temperature,55,invalid_parameter
+tsc_v1_cmd_045_4,tsc_v1_sg_045,reordered_new,pehle temperature 55 karo phir living room ke thermostat ko confirm karo,thermostat,living_room,set_temperature,55,invalid_parameter
+tsc_v1_cmd_045_5,tsc_v1_sg_045,conversational_new,ghar ki setting mein living room ka thermostat temperature 55 ho sakta hai kya,thermostat,living_room,set_temperature,55,invalid_parameter
+tsc_v1_cmd_045_6,tsc_v1_sg_045,urdu_emphasis_new,bas living room mein maujood thermostat ko temperature 55 hi rakhna,thermostat,living_room,set_temperature,55,invalid_parameter
+tsc_v1_cmd_046_1,tsc_v1_sg_046,canonical_new,abhi living room ka speaker volume -20 kar dena,speaker,living_room,set_volume,-20,invalid_parameter
+tsc_v1_cmd_046_2,tsc_v1_sg_046,compact_new,foran livingroom speaker volume-20 krdena,speaker,living_room,set_volume,-20,invalid_parameter
+tsc_v1_cmd_046_3,tsc_v1_sg_046,polite_new,meherbani karke living room wale speaker ko volume -20 kar dein,speaker,living_room,set_volume,-20,invalid_parameter
+tsc_v1_cmd_046_4,tsc_v1_sg_046,reordered_new,pehle volume -20 karo phir living room ke speaker ko confirm karo,speaker,living_room,set_volume,-20,invalid_parameter
+tsc_v1_cmd_046_5,tsc_v1_sg_046,conversational_new,ghar ki setting mein living room ka speaker volume -20 ho sakta hai kya,speaker,living_room,set_volume,-20,invalid_parameter
+tsc_v1_cmd_046_6,tsc_v1_sg_046,urdu_emphasis_new,bas living room mein maujood speaker ko volume -20 hi rakhna,speaker,living_room,set_volume,-20,invalid_parameter
+tsc_v1_cmd_047_1,tsc_v1_sg_047,canonical_new,abhi living room ka speaker volume 15 kar dena,speaker,living_room,set_volume,15,invalid_parameter
+tsc_v1_cmd_047_2,tsc_v1_sg_047,compact_new,foran livingroom speaker volume15 krdena,speaker,living_room,set_volume,15,invalid_parameter
+tsc_v1_cmd_047_3,tsc_v1_sg_047,polite_new,meherbani karke living room wale speaker ko volume 15 kar dein,speaker,living_room,set_volume,15,invalid_parameter
+tsc_v1_cmd_047_4,tsc_v1_sg_047,reordered_new,pehle volume 15 karo phir living room ke speaker ko confirm karo,speaker,living_room,set_volume,15,invalid_parameter
+tsc_v1_cmd_047_5,tsc_v1_sg_047,conversational_new,ghar ki setting mein living room ka speaker volume 15 ho sakta hai kya,speaker,living_room,set_volume,15,invalid_parameter
+tsc_v1_cmd_047_6,tsc_v1_sg_047,urdu_emphasis_new,bas living room mein maujood speaker ko volume 15 hi rakhna,speaker,living_room,set_volume,15,invalid_parameter
+tsc_v1_cmd_048_1,tsc_v1_sg_048,canonical_new,abhi living room ka speaker volume 55 kar dena,speaker,living_room,set_volume,55,invalid_parameter
+tsc_v1_cmd_048_2,tsc_v1_sg_048,compact_new,foran livingroom speaker volume55 krdena,speaker,living_room,set_volume,55,invalid_parameter
+tsc_v1_cmd_048_3,tsc_v1_sg_048,polite_new,meherbani karke living room wale speaker ko volume 55 kar dein,speaker,living_room,set_volume,55,invalid_parameter
+tsc_v1_cmd_048_4,tsc_v1_sg_048,reordered_new,pehle volume 55 karo phir living room ke speaker ko confirm karo,speaker,living_room,set_volume,55,invalid_parameter
+tsc_v1_cmd_048_5,tsc_v1_sg_048,conversational_new,ghar ki setting mein living room ka speaker volume 55 ho sakta hai kya,speaker,living_room,set_volume,55,invalid_parameter
+tsc_v1_cmd_048_6,tsc_v1_sg_048,urdu_emphasis_new,bas living room mein maujood speaker ko volume 55 hi rakhna,speaker,living_room,set_volume,55,invalid_parameter
+tsc_v1_cmd_049_1,tsc_v1_sg_049,canonical_new,abhi living room ka speaker volume 110 kar dena,speaker,living_room,set_volume,110,invalid_parameter
+tsc_v1_cmd_049_2,tsc_v1_sg_049,compact_new,foran livingroom speaker volume110 krdena,speaker,living_room,set_volume,110,invalid_parameter
+tsc_v1_cmd_049_3,tsc_v1_sg_049,polite_new,meherbani karke living room wale speaker ko volume 110 kar dein,speaker,living_room,set_volume,110,invalid_parameter
+tsc_v1_cmd_049_4,tsc_v1_sg_049,reordered_new,pehle volume 110 karo phir living room ke speaker ko confirm karo,speaker,living_room,set_volume,110,invalid_parameter
+tsc_v1_cmd_049_5,tsc_v1_sg_049,conversational_new,ghar ki setting mein living room ka speaker volume 110 ho sakta hai kya,speaker,living_room,set_volume,110,invalid_parameter
+tsc_v1_cmd_049_6,tsc_v1_sg_049,urdu_emphasis_new,bas living room mein maujood speaker ko volume 110 hi rakhna,speaker,living_room,set_volume,110,invalid_parameter
+tsc_v1_cmd_050_1,tsc_v1_sg_050,canonical_new,abhi living room ka speaker volume 200 kar dena,speaker,living_room,set_volume,200,invalid_parameter
+tsc_v1_cmd_050_2,tsc_v1_sg_050,compact_new,foran livingroom speaker volume200 krdena,speaker,living_room,set_volume,200,invalid_parameter
+tsc_v1_cmd_050_3,tsc_v1_sg_050,polite_new,meherbani karke living room wale speaker ko volume 200 kar dein,speaker,living_room,set_volume,200,invalid_parameter
+tsc_v1_cmd_050_4,tsc_v1_sg_050,reordered_new,pehle volume 200 karo phir living room ke speaker ko confirm karo,speaker,living_room,set_volume,200,invalid_parameter
+tsc_v1_cmd_050_5,tsc_v1_sg_050,conversational_new,ghar ki setting mein living room ka speaker volume 200 ho sakta hai kya,speaker,living_room,set_volume,200,invalid_parameter
+tsc_v1_cmd_050_6,tsc_v1_sg_050,urdu_emphasis_new,bas living room mein maujood speaker ko volume 200 hi rakhna,speaker,living_room,set_volume,200,invalid_parameter
+tsc_v1_cmd_051_1,tsc_v1_sg_051,canonical_new,abhi living room ka AC close kar dena,air_conditioner,living_room,close,,unsupported_action
+tsc_v1_cmd_051_2,tsc_v1_sg_051,compact_new,foran livingroom AC close krdena,air_conditioner,living_room,close,,unsupported_action
+tsc_v1_cmd_051_3,tsc_v1_sg_051,polite_new,meherbani karke living room wale AC ko close kar dein,air_conditioner,living_room,close,,unsupported_action
+tsc_v1_cmd_051_4,tsc_v1_sg_051,reordered_new,pehle close karo phir living room ke AC ko confirm karo,air_conditioner,living_room,close,,unsupported_action
+tsc_v1_cmd_051_5,tsc_v1_sg_051,conversational_new,ghar ki setting mein living room ka AC close ho sakta hai kya,air_conditioner,living_room,close,,unsupported_action
+tsc_v1_cmd_051_6,tsc_v1_sg_051,urdu_emphasis_new,bas living room mein maujood AC ko close hi rakhna,air_conditioner,living_room,close,,unsupported_action
+tsc_v1_cmd_052_1,tsc_v1_sg_052,canonical_new,abhi living room ka AC lock kar dena,air_conditioner,living_room,lock,,unsupported_action
+tsc_v1_cmd_052_2,tsc_v1_sg_052,compact_new,foran livingroom AC lock krdena,air_conditioner,living_room,lock,,unsupported_action
+tsc_v1_cmd_052_3,tsc_v1_sg_052,polite_new,meherbani karke living room wale AC ko lock kar dein,air_conditioner,living_room,lock,,unsupported_action
+tsc_v1_cmd_052_4,tsc_v1_sg_052,reordered_new,pehle lock karo phir living room ke AC ko confirm karo,air_conditioner,living_room,lock,,unsupported_action
+tsc_v1_cmd_052_5,tsc_v1_sg_052,conversational_new,ghar ki setting mein living room ka AC lock ho sakta hai kya,air_conditioner,living_room,lock,,unsupported_action
+tsc_v1_cmd_052_6,tsc_v1_sg_052,urdu_emphasis_new,bas living room mein maujood AC ko lock hi rakhna,air_conditioner,living_room,lock,,unsupported_action
+tsc_v1_cmd_053_1,tsc_v1_sg_053,canonical_new,abhi living room ka AC open kar dena,air_conditioner,living_room,open,,unsupported_action
+tsc_v1_cmd_053_2,tsc_v1_sg_053,compact_new,foran livingroom AC open krdena,air_conditioner,living_room,open,,unsupported_action
+tsc_v1_cmd_053_3,tsc_v1_sg_053,polite_new,meherbani karke living room wale AC ko open kar dein,air_conditioner,living_room,open,,unsupported_action
+tsc_v1_cmd_053_4,tsc_v1_sg_053,reordered_new,pehle open karo phir living room ke AC ko confirm karo,air_conditioner,living_room,open,,unsupported_action
+tsc_v1_cmd_053_5,tsc_v1_sg_053,conversational_new,ghar ki setting mein living room ka AC open ho sakta hai kya,air_conditioner,living_room,open,,unsupported_action
+tsc_v1_cmd_053_6,tsc_v1_sg_053,urdu_emphasis_new,bas living room mein maujood AC ko open hi rakhna,air_conditioner,living_room,open,,unsupported_action
+tsc_v1_cmd_054_1,tsc_v1_sg_054,canonical_new,abhi living room ka AC pause kar dena,air_conditioner,living_room,pause,,unsupported_action
+tsc_v1_cmd_054_2,tsc_v1_sg_054,compact_new,foran livingroom AC pause krdena,air_conditioner,living_room,pause,,unsupported_action
+tsc_v1_cmd_054_3,tsc_v1_sg_054,polite_new,meherbani karke living room wale AC ko pause kar dein,air_conditioner,living_room,pause,,unsupported_action
+tsc_v1_cmd_054_4,tsc_v1_sg_054,reordered_new,pehle pause karo phir living room ke AC ko confirm karo,air_conditioner,living_room,pause,,unsupported_action
+tsc_v1_cmd_054_5,tsc_v1_sg_054,conversational_new,ghar ki setting mein living room ka AC pause ho sakta hai kya,air_conditioner,living_room,pause,,unsupported_action
+tsc_v1_cmd_054_6,tsc_v1_sg_054,urdu_emphasis_new,bas living room mein maujood AC ko pause hi rakhna,air_conditioner,living_room,pause,,unsupported_action
+tsc_v1_cmd_055_1,tsc_v1_sg_055,canonical_new,abhi living room ka AC play kar dena,air_conditioner,living_room,play,,unsupported_action
+tsc_v1_cmd_055_2,tsc_v1_sg_055,compact_new,foran livingroom AC play krdena,air_conditioner,living_room,play,,unsupported_action
+tsc_v1_cmd_055_3,tsc_v1_sg_055,polite_new,meherbani karke living room wale AC ko play kar dein,air_conditioner,living_room,play,,unsupported_action
+tsc_v1_cmd_055_4,tsc_v1_sg_055,reordered_new,pehle play karo phir living room ke AC ko confirm karo,air_conditioner,living_room,play,,unsupported_action
+tsc_v1_cmd_055_5,tsc_v1_sg_055,conversational_new,ghar ki setting mein living room ka AC play ho sakta hai kya,air_conditioner,living_room,play,,unsupported_action
+tsc_v1_cmd_055_6,tsc_v1_sg_055,urdu_emphasis_new,bas living room mein maujood AC ko play hi rakhna,air_conditioner,living_room,play,,unsupported_action
+tsc_v1_cmd_056_1,tsc_v1_sg_056,canonical_new,abhi living room ka AC brightness 50 kar dena,air_conditioner,living_room,set_brightness,50,unsupported_action
+tsc_v1_cmd_056_2,tsc_v1_sg_056,compact_new,foran livingroom AC brightness50 krdena,air_conditioner,living_room,set_brightness,50,unsupported_action
+tsc_v1_cmd_056_3,tsc_v1_sg_056,polite_new,meherbani karke living room wale AC ko brightness 50 kar dein,air_conditioner,living_room,set_brightness,50,unsupported_action
+tsc_v1_cmd_056_4,tsc_v1_sg_056,reordered_new,pehle brightness 50 karo phir living room ke AC ko confirm karo,air_conditioner,living_room,set_brightness,50,unsupported_action
+tsc_v1_cmd_056_5,tsc_v1_sg_056,conversational_new,ghar ki setting mein living room ka AC brightness 50 ho sakta hai kya,air_conditioner,living_room,set_brightness,50,unsupported_action
+tsc_v1_cmd_056_6,tsc_v1_sg_056,urdu_emphasis_new,bas living room mein maujood AC ko brightness 50 hi rakhna,air_conditioner,living_room,set_brightness,50,unsupported_action
+tsc_v1_cmd_057_1,tsc_v1_sg_057,canonical_new,abhi living room ka AC channel 50 kar dena,air_conditioner,living_room,set_channel,50,unsupported_action
+tsc_v1_cmd_057_2,tsc_v1_sg_057,compact_new,foran livingroom AC channel50 krdena,air_conditioner,living_room,set_channel,50,unsupported_action
+tsc_v1_cmd_057_3,tsc_v1_sg_057,polite_new,meherbani karke living room wale AC ko channel 50 kar dein,air_conditioner,living_room,set_channel,50,unsupported_action
+tsc_v1_cmd_057_4,tsc_v1_sg_057,reordered_new,pehle channel 50 karo phir living room ke AC ko confirm karo,air_conditioner,living_room,set_channel,50,unsupported_action
+tsc_v1_cmd_057_5,tsc_v1_sg_057,conversational_new,ghar ki setting mein living room ka AC channel 50 ho sakta hai kya,air_conditioner,living_room,set_channel,50,unsupported_action
+tsc_v1_cmd_057_6,tsc_v1_sg_057,urdu_emphasis_new,bas living room mein maujood AC ko channel 50 hi rakhna,air_conditioner,living_room,set_channel,50,unsupported_action
+tsc_v1_cmd_058_1,tsc_v1_sg_058,canonical_new,abhi living room ka AC position 50 kar dena,air_conditioner,living_room,set_position,50,unsupported_action
+tsc_v1_cmd_058_2,tsc_v1_sg_058,compact_new,foran livingroom AC position50 krdena,air_conditioner,living_room,set_position,50,unsupported_action
+tsc_v1_cmd_058_3,tsc_v1_sg_058,polite_new,meherbani karke living room wale AC ko position 50 kar dein,air_conditioner,living_room,set_position,50,unsupported_action
+tsc_v1_cmd_058_4,tsc_v1_sg_058,reordered_new,pehle position 50 karo phir living room ke AC ko confirm karo,air_conditioner,living_room,set_position,50,unsupported_action
+tsc_v1_cmd_058_5,tsc_v1_sg_058,conversational_new,ghar ki setting mein living room ka AC position 50 ho sakta hai kya,air_conditioner,living_room,set_position,50,unsupported_action
+tsc_v1_cmd_058_6,tsc_v1_sg_058,urdu_emphasis_new,bas living room mein maujood AC ko position 50 hi rakhna,air_conditioner,living_room,set_position,50,unsupported_action
+tsc_v1_cmd_059_1,tsc_v1_sg_059,canonical_new,abhi living room ka AC speed 50 kar dena,air_conditioner,living_room,set_speed,50,unsupported_action
+tsc_v1_cmd_059_2,tsc_v1_sg_059,compact_new,foran livingroom AC speed50 krdena,air_conditioner,living_room,set_speed,50,unsupported_action
+tsc_v1_cmd_059_3,tsc_v1_sg_059,polite_new,meherbani karke living room wale AC ko speed 50 kar dein,air_conditioner,living_room,set_speed,50,unsupported_action
+tsc_v1_cmd_059_4,tsc_v1_sg_059,reordered_new,pehle speed 50 karo phir living room ke AC ko confirm karo,air_conditioner,living_room,set_speed,50,unsupported_action
+tsc_v1_cmd_059_5,tsc_v1_sg_059,conversational_new,ghar ki setting mein living room ka AC speed 50 ho sakta hai kya,air_conditioner,living_room,set_speed,50,unsupported_action
+tsc_v1_cmd_059_6,tsc_v1_sg_059,urdu_emphasis_new,bas living room mein maujood AC ko speed 50 hi rakhna,air_conditioner,living_room,set_speed,50,unsupported_action
+tsc_v1_cmd_060_1,tsc_v1_sg_060,canonical_new,abhi living room ka AC volume 50 kar dena,air_conditioner,living_room,set_volume,50,unsupported_action
+tsc_v1_cmd_060_2,tsc_v1_sg_060,compact_new,foran livingroom AC volume50 krdena,air_conditioner,living_room,set_volume,50,unsupported_action
+tsc_v1_cmd_060_3,tsc_v1_sg_060,polite_new,meherbani karke living room wale AC ko volume 50 kar dein,air_conditioner,living_room,set_volume,50,unsupported_action
+tsc_v1_cmd_060_4,tsc_v1_sg_060,reordered_new,pehle volume 50 karo phir living room ke AC ko confirm karo,air_conditioner,living_room,set_volume,50,unsupported_action
+tsc_v1_cmd_060_5,tsc_v1_sg_060,conversational_new,ghar ki setting mein living room ka AC volume 50 ho sakta hai kya,air_conditioner,living_room,set_volume,50,unsupported_action
+tsc_v1_cmd_060_6,tsc_v1_sg_060,urdu_emphasis_new,bas living room mein maujood AC ko volume 50 hi rakhna,air_conditioner,living_room,set_volume,50,unsupported_action
+tsc_v1_cmd_061_1,tsc_v1_sg_061,canonical_new,abhi living room ka AC recording start kar dena,air_conditioner,living_room,start_recording,,unsupported_action
+tsc_v1_cmd_061_2,tsc_v1_sg_061,compact_new,foran livingroom AC recordingstart krdena,air_conditioner,living_room,start_recording,,unsupported_action
+tsc_v1_cmd_061_3,tsc_v1_sg_061,polite_new,meherbani karke living room wale AC ko recording start kar dein,air_conditioner,living_room,start_recording,,unsupported_action
+tsc_v1_cmd_061_4,tsc_v1_sg_061,reordered_new,pehle recording start karo phir living room ke AC ko confirm karo,air_conditioner,living_room,start_recording,,unsupported_action
+tsc_v1_cmd_061_5,tsc_v1_sg_061,conversational_new,ghar ki setting mein living room ka AC recording start ho sakta hai kya,air_conditioner,living_room,start_recording,,unsupported_action
+tsc_v1_cmd_061_6,tsc_v1_sg_061,urdu_emphasis_new,bas living room mein maujood AC ko recording start hi rakhna,air_conditioner,living_room,start_recording,,unsupported_action
+tsc_v1_cmd_062_1,tsc_v1_sg_062,canonical_new,abhi living room ka AC recording stop kar dena,air_conditioner,living_room,stop_recording,,unsupported_action
+tsc_v1_cmd_062_2,tsc_v1_sg_062,compact_new,foran livingroom AC recordingstop krdena,air_conditioner,living_room,stop_recording,,unsupported_action
+tsc_v1_cmd_062_3,tsc_v1_sg_062,polite_new,meherbani karke living room wale AC ko recording stop kar dein,air_conditioner,living_room,stop_recording,,unsupported_action
+tsc_v1_cmd_062_4,tsc_v1_sg_062,reordered_new,pehle recording stop karo phir living room ke AC ko confirm karo,air_conditioner,living_room,stop_recording,,unsupported_action
+tsc_v1_cmd_062_5,tsc_v1_sg_062,conversational_new,ghar ki setting mein living room ka AC recording stop ho sakta hai kya,air_conditioner,living_room,stop_recording,,unsupported_action
+tsc_v1_cmd_062_6,tsc_v1_sg_062,urdu_emphasis_new,bas living room mein maujood AC ko recording stop hi rakhna,air_conditioner,living_room,stop_recording,,unsupported_action
+tsc_v1_cmd_063_1,tsc_v1_sg_063,canonical_new,abhi living room ka AC unlock kar dena,air_conditioner,living_room,unlock,,unsupported_action
+tsc_v1_cmd_063_2,tsc_v1_sg_063,compact_new,foran livingroom AC unlock krdena,air_conditioner,living_room,unlock,,unsupported_action
+tsc_v1_cmd_063_3,tsc_v1_sg_063,polite_new,meherbani karke living room wale AC ko unlock kar dein,air_conditioner,living_room,unlock,,unsupported_action
+tsc_v1_cmd_063_4,tsc_v1_sg_063,reordered_new,pehle unlock karo phir living room ke AC ko confirm karo,air_conditioner,living_room,unlock,,unsupported_action
+tsc_v1_cmd_063_5,tsc_v1_sg_063,conversational_new,ghar ki setting mein living room ka AC unlock ho sakta hai kya,air_conditioner,living_room,unlock,,unsupported_action
+tsc_v1_cmd_063_6,tsc_v1_sg_063,urdu_emphasis_new,bas living room mein maujood AC ko unlock hi rakhna,air_conditioner,living_room,unlock,,unsupported_action
+tsc_v1_cmd_064_1,tsc_v1_sg_064,canonical_new,abhi living room ka camera close kar dena,camera,living_room,close,,unsupported_action
+tsc_v1_cmd_064_2,tsc_v1_sg_064,compact_new,foran livingroom camera close krdena,camera,living_room,close,,unsupported_action
+tsc_v1_cmd_064_3,tsc_v1_sg_064,polite_new,meherbani karke living room wale camera ko close kar dein,camera,living_room,close,,unsupported_action
+tsc_v1_cmd_064_4,tsc_v1_sg_064,reordered_new,pehle close karo phir living room ke camera ko confirm karo,camera,living_room,close,,unsupported_action
+tsc_v1_cmd_064_5,tsc_v1_sg_064,conversational_new,ghar ki setting mein living room ka camera close ho sakta hai kya,camera,living_room,close,,unsupported_action
+tsc_v1_cmd_064_6,tsc_v1_sg_064,urdu_emphasis_new,bas living room mein maujood camera ko close hi rakhna,camera,living_room,close,,unsupported_action
+tsc_v1_cmd_065_1,tsc_v1_sg_065,canonical_new,abhi living room ka camera lock kar dena,camera,living_room,lock,,unsupported_action
+tsc_v1_cmd_065_2,tsc_v1_sg_065,compact_new,foran livingroom camera lock krdena,camera,living_room,lock,,unsupported_action
+tsc_v1_cmd_065_3,tsc_v1_sg_065,polite_new,meherbani karke living room wale camera ko lock kar dein,camera,living_room,lock,,unsupported_action
+tsc_v1_cmd_065_4,tsc_v1_sg_065,reordered_new,pehle lock karo phir living room ke camera ko confirm karo,camera,living_room,lock,,unsupported_action
+tsc_v1_cmd_065_5,tsc_v1_sg_065,conversational_new,ghar ki setting mein living room ka camera lock ho sakta hai kya,camera,living_room,lock,,unsupported_action
+tsc_v1_cmd_065_6,tsc_v1_sg_065,urdu_emphasis_new,bas living room mein maujood camera ko lock hi rakhna,camera,living_room,lock,,unsupported_action
+tsc_v1_cmd_066_1,tsc_v1_sg_066,canonical_new,abhi living room ka camera open kar dena,camera,living_room,open,,unsupported_action
+tsc_v1_cmd_066_2,tsc_v1_sg_066,compact_new,foran livingroom camera open krdena,camera,living_room,open,,unsupported_action
+tsc_v1_cmd_066_3,tsc_v1_sg_066,polite_new,meherbani karke living room wale camera ko open kar dein,camera,living_room,open,,unsupported_action
+tsc_v1_cmd_066_4,tsc_v1_sg_066,reordered_new,pehle open karo phir living room ke camera ko confirm karo,camera,living_room,open,,unsupported_action
+tsc_v1_cmd_066_5,tsc_v1_sg_066,conversational_new,ghar ki setting mein living room ka camera open ho sakta hai kya,camera,living_room,open,,unsupported_action
+tsc_v1_cmd_066_6,tsc_v1_sg_066,urdu_emphasis_new,bas living room mein maujood camera ko open hi rakhna,camera,living_room,open,,unsupported_action
+tsc_v1_cmd_067_1,tsc_v1_sg_067,canonical_new,abhi living room ka camera pause kar dena,camera,living_room,pause,,unsupported_action
+tsc_v1_cmd_067_2,tsc_v1_sg_067,compact_new,foran livingroom camera pause krdena,camera,living_room,pause,,unsupported_action
+tsc_v1_cmd_067_3,tsc_v1_sg_067,polite_new,meherbani karke living room wale camera ko pause kar dein,camera,living_room,pause,,unsupported_action
+tsc_v1_cmd_067_4,tsc_v1_sg_067,reordered_new,pehle pause karo phir living room ke camera ko confirm karo,camera,living_room,pause,,unsupported_action
+tsc_v1_cmd_067_5,tsc_v1_sg_067,conversational_new,ghar ki setting mein living room ka camera pause ho sakta hai kya,camera,living_room,pause,,unsupported_action
+tsc_v1_cmd_067_6,tsc_v1_sg_067,urdu_emphasis_new,bas living room mein maujood camera ko pause hi rakhna,camera,living_room,pause,,unsupported_action
+tsc_v1_cmd_068_1,tsc_v1_sg_068,canonical_new,abhi living room ka camera play kar dena,camera,living_room,play,,unsupported_action
+tsc_v1_cmd_068_2,tsc_v1_sg_068,compact_new,foran livingroom camera play krdena,camera,living_room,play,,unsupported_action
+tsc_v1_cmd_068_3,tsc_v1_sg_068,polite_new,meherbani karke living room wale camera ko play kar dein,camera,living_room,play,,unsupported_action
+tsc_v1_cmd_068_4,tsc_v1_sg_068,reordered_new,pehle play karo phir living room ke camera ko confirm karo,camera,living_room,play,,unsupported_action
+tsc_v1_cmd_068_5,tsc_v1_sg_068,conversational_new,ghar ki setting mein living room ka camera play ho sakta hai kya,camera,living_room,play,,unsupported_action
+tsc_v1_cmd_068_6,tsc_v1_sg_068,urdu_emphasis_new,bas living room mein maujood camera ko play hi rakhna,camera,living_room,play,,unsupported_action
+tsc_v1_cmd_069_1,tsc_v1_sg_069,canonical_new,abhi living room ka camera brightness 50 kar dena,camera,living_room,set_brightness,50,unsupported_action
+tsc_v1_cmd_069_2,tsc_v1_sg_069,compact_new,foran livingroom camera brightness50 krdena,camera,living_room,set_brightness,50,unsupported_action
+tsc_v1_cmd_069_3,tsc_v1_sg_069,polite_new,meherbani karke living room wale camera ko brightness 50 kar dein,camera,living_room,set_brightness,50,unsupported_action
+tsc_v1_cmd_069_4,tsc_v1_sg_069,reordered_new,pehle brightness 50 karo phir living room ke camera ko confirm karo,camera,living_room,set_brightness,50,unsupported_action
+tsc_v1_cmd_069_5,tsc_v1_sg_069,conversational_new,ghar ki setting mein living room ka camera brightness 50 ho sakta hai kya,camera,living_room,set_brightness,50,unsupported_action
+tsc_v1_cmd_069_6,tsc_v1_sg_069,urdu_emphasis_new,bas living room mein maujood camera ko brightness 50 hi rakhna,camera,living_room,set_brightness,50,unsupported_action
+tsc_v1_cmd_070_1,tsc_v1_sg_070,canonical_new,abhi living room ka camera channel 50 kar dena,camera,living_room,set_channel,50,unsupported_action
+tsc_v1_cmd_070_2,tsc_v1_sg_070,compact_new,foran livingroom camera channel50 krdena,camera,living_room,set_channel,50,unsupported_action
+tsc_v1_cmd_070_3,tsc_v1_sg_070,polite_new,meherbani karke living room wale camera ko channel 50 kar dein,camera,living_room,set_channel,50,unsupported_action
+tsc_v1_cmd_070_4,tsc_v1_sg_070,reordered_new,pehle channel 50 karo phir living room ke camera ko confirm karo,camera,living_room,set_channel,50,unsupported_action
+tsc_v1_cmd_070_5,tsc_v1_sg_070,conversational_new,ghar ki setting mein living room ka camera channel 50 ho sakta hai kya,camera,living_room,set_channel,50,unsupported_action
+tsc_v1_cmd_070_6,tsc_v1_sg_070,urdu_emphasis_new,bas living room mein maujood camera ko channel 50 hi rakhna,camera,living_room,set_channel,50,unsupported_action
+tsc_v1_cmd_071_1,tsc_v1_sg_071,canonical_new,abhi living room ka camera mode 50 kar dena,camera,living_room,set_mode,50,unsupported_action
+tsc_v1_cmd_071_2,tsc_v1_sg_071,compact_new,foran livingroom camera mode50 krdena,camera,living_room,set_mode,50,unsupported_action
+tsc_v1_cmd_071_3,tsc_v1_sg_071,polite_new,meherbani karke living room wale camera ko mode 50 kar dein,camera,living_room,set_mode,50,unsupported_action
+tsc_v1_cmd_071_4,tsc_v1_sg_071,reordered_new,pehle mode 50 karo phir living room ke camera ko confirm karo,camera,living_room,set_mode,50,unsupported_action
+tsc_v1_cmd_071_5,tsc_v1_sg_071,conversational_new,ghar ki setting mein living room ka camera mode 50 ho sakta hai kya,camera,living_room,set_mode,50,unsupported_action
+tsc_v1_cmd_071_6,tsc_v1_sg_071,urdu_emphasis_new,bas living room mein maujood camera ko mode 50 hi rakhna,camera,living_room,set_mode,50,unsupported_action
+tsc_v1_cmd_072_1,tsc_v1_sg_072,canonical_new,abhi living room ka camera position 50 kar dena,camera,living_room,set_position,50,unsupported_action
+tsc_v1_cmd_072_2,tsc_v1_sg_072,compact_new,foran livingroom camera position50 krdena,camera,living_room,set_position,50,unsupported_action
+tsc_v1_cmd_072_3,tsc_v1_sg_072,polite_new,meherbani karke living room wale camera ko position 50 kar dein,camera,living_room,set_position,50,unsupported_action
+tsc_v1_cmd_072_4,tsc_v1_sg_072,reordered_new,pehle position 50 karo phir living room ke camera ko confirm karo,camera,living_room,set_position,50,unsupported_action
+tsc_v1_cmd_072_5,tsc_v1_sg_072,conversational_new,ghar ki setting mein living room ka camera position 50 ho sakta hai kya,camera,living_room,set_position,50,unsupported_action
+tsc_v1_cmd_072_6,tsc_v1_sg_072,urdu_emphasis_new,bas living room mein maujood camera ko position 50 hi rakhna,camera,living_room,set_position,50,unsupported_action
+tsc_v1_cmd_073_1,tsc_v1_sg_073,canonical_new,abhi living room ka camera speed 50 kar dena,camera,living_room,set_speed,50,unsupported_action
+tsc_v1_cmd_073_2,tsc_v1_sg_073,compact_new,foran livingroom camera speed50 krdena,camera,living_room,set_speed,50,unsupported_action
+tsc_v1_cmd_073_3,tsc_v1_sg_073,polite_new,meherbani karke living room wale camera ko speed 50 kar dein,camera,living_room,set_speed,50,unsupported_action
+tsc_v1_cmd_073_4,tsc_v1_sg_073,reordered_new,pehle speed 50 karo phir living room ke camera ko confirm karo,camera,living_room,set_speed,50,unsupported_action
+tsc_v1_cmd_073_5,tsc_v1_sg_073,conversational_new,ghar ki setting mein living room ka camera speed 50 ho sakta hai kya,camera,living_room,set_speed,50,unsupported_action
+tsc_v1_cmd_073_6,tsc_v1_sg_073,urdu_emphasis_new,bas living room mein maujood camera ko speed 50 hi rakhna,camera,living_room,set_speed,50,unsupported_action
+tsc_v1_cmd_074_1,tsc_v1_sg_074,canonical_new,abhi living room ka camera temperature 50 kar dena,camera,living_room,set_temperature,50,unsupported_action
+tsc_v1_cmd_074_2,tsc_v1_sg_074,compact_new,foran livingroom camera temperature50 krdena,camera,living_room,set_temperature,50,unsupported_action
+tsc_v1_cmd_074_3,tsc_v1_sg_074,polite_new,meherbani karke living room wale camera ko temperature 50 kar dein,camera,living_room,set_temperature,50,unsupported_action
+tsc_v1_cmd_074_4,tsc_v1_sg_074,reordered_new,pehle temperature 50 karo phir living room ke camera ko confirm karo,camera,living_room,set_temperature,50,unsupported_action
+tsc_v1_cmd_074_5,tsc_v1_sg_074,conversational_new,ghar ki setting mein living room ka camera temperature 50 ho sakta hai kya,camera,living_room,set_temperature,50,unsupported_action
+tsc_v1_cmd_074_6,tsc_v1_sg_074,urdu_emphasis_new,bas living room mein maujood camera ko temperature 50 hi rakhna,camera,living_room,set_temperature,50,unsupported_action
+tsc_v1_cmd_075_1,tsc_v1_sg_075,canonical_new,abhi living room ka camera volume 50 kar dena,camera,living_room,set_volume,50,unsupported_action
+tsc_v1_cmd_075_2,tsc_v1_sg_075,compact_new,foran livingroom camera volume50 krdena,camera,living_room,set_volume,50,unsupported_action
+tsc_v1_cmd_075_3,tsc_v1_sg_075,polite_new,meherbani karke living room wale camera ko volume 50 kar dein,camera,living_room,set_volume,50,unsupported_action
+tsc_v1_cmd_075_4,tsc_v1_sg_075,reordered_new,pehle volume 50 karo phir living room ke camera ko confirm karo,camera,living_room,set_volume,50,unsupported_action
+tsc_v1_cmd_075_5,tsc_v1_sg_075,conversational_new,ghar ki setting mein living room ka camera volume 50 ho sakta hai kya,camera,living_room,set_volume,50,unsupported_action
+tsc_v1_cmd_075_6,tsc_v1_sg_075,urdu_emphasis_new,bas living room mein maujood camera ko volume 50 hi rakhna,camera,living_room,set_volume,50,unsupported_action
+tsc_v1_cmd_076_1,tsc_v1_sg_076,canonical_new,abhi living room ka camera unlock kar dena,camera,living_room,unlock,,unsupported_action
+tsc_v1_cmd_076_2,tsc_v1_sg_076,compact_new,foran livingroom camera unlock krdena,camera,living_room,unlock,,unsupported_action
+tsc_v1_cmd_076_3,tsc_v1_sg_076,polite_new,meherbani karke living room wale camera ko unlock kar dein,camera,living_room,unlock,,unsupported_action
+tsc_v1_cmd_076_4,tsc_v1_sg_076,reordered_new,pehle unlock karo phir living room ke camera ko confirm karo,camera,living_room,unlock,,unsupported_action
+tsc_v1_cmd_076_5,tsc_v1_sg_076,conversational_new,ghar ki setting mein living room ka camera unlock ho sakta hai kya,camera,living_room,unlock,,unsupported_action
+tsc_v1_cmd_076_6,tsc_v1_sg_076,urdu_emphasis_new,bas living room mein maujood camera ko unlock hi rakhna,camera,living_room,unlock,,unsupported_action
+tsc_v1_cmd_077_1,tsc_v1_sg_077,canonical_new,abhi living room ka curtain lock kar dena,curtain,living_room,lock,,unsupported_action
+tsc_v1_cmd_077_2,tsc_v1_sg_077,compact_new,foran livingroom curtain lock krdena,curtain,living_room,lock,,unsupported_action
+tsc_v1_cmd_077_3,tsc_v1_sg_077,polite_new,meherbani karke living room wale curtain ko lock kar dein,curtain,living_room,lock,,unsupported_action
+tsc_v1_cmd_077_4,tsc_v1_sg_077,reordered_new,pehle lock karo phir living room ke curtain ko confirm karo,curtain,living_room,lock,,unsupported_action
+tsc_v1_cmd_077_5,tsc_v1_sg_077,conversational_new,ghar ki setting mein living room ka curtain lock ho sakta hai kya,curtain,living_room,lock,,unsupported_action
+tsc_v1_cmd_077_6,tsc_v1_sg_077,urdu_emphasis_new,bas living room mein maujood curtain ko lock hi rakhna,curtain,living_room,lock,,unsupported_action
+tsc_v1_cmd_078_1,tsc_v1_sg_078,canonical_new,abhi living room ka curtain pause kar dena,curtain,living_room,pause,,unsupported_action
+tsc_v1_cmd_078_2,tsc_v1_sg_078,compact_new,foran livingroom curtain pause krdena,curtain,living_room,pause,,unsupported_action
+tsc_v1_cmd_078_3,tsc_v1_sg_078,polite_new,meherbani karke living room wale curtain ko pause kar dein,curtain,living_room,pause,,unsupported_action
+tsc_v1_cmd_078_4,tsc_v1_sg_078,reordered_new,pehle pause karo phir living room ke curtain ko confirm karo,curtain,living_room,pause,,unsupported_action
+tsc_v1_cmd_078_5,tsc_v1_sg_078,conversational_new,ghar ki setting mein living room ka curtain pause ho sakta hai kya,curtain,living_room,pause,,unsupported_action
+tsc_v1_cmd_078_6,tsc_v1_sg_078,urdu_emphasis_new,bas living room mein maujood curtain ko pause hi rakhna,curtain,living_room,pause,,unsupported_action
+tsc_v1_cmd_079_1,tsc_v1_sg_079,canonical_new,abhi living room ka curtain play kar dena,curtain,living_room,play,,unsupported_action
+tsc_v1_cmd_079_2,tsc_v1_sg_079,compact_new,foran livingroom curtain play krdena,curtain,living_room,play,,unsupported_action
+tsc_v1_cmd_079_3,tsc_v1_sg_079,polite_new,meherbani karke living room wale curtain ko play kar dein,curtain,living_room,play,,unsupported_action
+tsc_v1_cmd_079_4,tsc_v1_sg_079,reordered_new,pehle play karo phir living room ke curtain ko confirm karo,curtain,living_room,play,,unsupported_action
+tsc_v1_cmd_079_5,tsc_v1_sg_079,conversational_new,ghar ki setting mein living room ka curtain play ho sakta hai kya,curtain,living_room,play,,unsupported_action
+tsc_v1_cmd_079_6,tsc_v1_sg_079,urdu_emphasis_new,bas living room mein maujood curtain ko play hi rakhna,curtain,living_room,play,,unsupported_action
+tsc_v1_cmd_080_1,tsc_v1_sg_080,canonical_new,abhi living room ka curtain brightness 50 kar dena,curtain,living_room,set_brightness,50,unsupported_action
+tsc_v1_cmd_080_2,tsc_v1_sg_080,compact_new,foran livingroom curtain brightness50 krdena,curtain,living_room,set_brightness,50,unsupported_action
+tsc_v1_cmd_080_3,tsc_v1_sg_080,polite_new,meherbani karke living room wale curtain ko brightness 50 kar dein,curtain,living_room,set_brightness,50,unsupported_action
+tsc_v1_cmd_080_4,tsc_v1_sg_080,reordered_new,pehle brightness 50 karo phir living room ke curtain ko confirm karo,curtain,living_room,set_brightness,50,unsupported_action
+tsc_v1_cmd_080_5,tsc_v1_sg_080,conversational_new,ghar ki setting mein living room ka curtain brightness 50 ho sakta hai kya,curtain,living_room,set_brightness,50,unsupported_action
+tsc_v1_cmd_080_6,tsc_v1_sg_080,urdu_emphasis_new,bas living room mein maujood curtain ko brightness 50 hi rakhna,curtain,living_room,set_brightness,50,unsupported_action

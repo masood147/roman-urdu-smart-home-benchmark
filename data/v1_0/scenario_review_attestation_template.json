@@ -1,0 +1,9 @@
+{
+  "status": "pending",
+  "reviewer_name": "",
+  "reviewer_role": "",
+  "review_date": "",
+  "decision": "pending",
+  "attestation": "",
+  "required_attestation_text": "I reviewed every proposed semantic scenario against the study protocol and candidate simulator policy without using model predictions."
+}

@@ -1,0 +1,54 @@
+{
+  "benchmark_id": "llm-zero-shot-v1.0-freeze-1",
+  "dataset_freeze_id": "synthetic-v1.0-freeze-2",
+  "status": "protocol_frozen_models_not_executed",
+  "task": "zero-shot action and validity classification",
+  "planned_local_models": [
+    {
+      "id": "qwen2.5-0.5b-instruct-q4-k-m",
+      "runtime_model_name": "qwen2.5-0.5b-instruct-q4-k-m",
+      "parameters": "0.5B",
+      "quantization": "Q4_K_M",
+      "model_file": "models/llm/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "execution_status": "runtime_and_weights_not_installed"
+    },
+    {
+      "id": "llama-3.2-1b-instruct-q4-k-m",
+      "runtime_model_name": "llama-3.2-1b-instruct-q4-k-m",
+      "parameters": "1B",
+      "quantization": "Q4_K_M",
+      "model_file": "models/llm/Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+      "execution_status": "runtime_and_weights_not_installed"
+    }
+  ],
+  "inference": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_output_tokens": 96,
+    "seed": 2026,
+    "retries": 0,
+    "one_command_per_request": true
+  },
+  "allowed_actions": [
+    "", "close", "lock", "open", "pause", "set_brightness", "set_channel",
+    "set_mode", "set_position", "set_speed", "set_temperature", "set_volume",
+    "start_recording", "turn_off", "turn_on", "unlock"
+  ],
+  "allowed_validity_labels": [
+    "ambiguous", "invalid_parameter", "malformed", "unavailable_device",
+    "unsupported_action", "valid"
+  ],
+  "output_schema": {
+    "action": "one allowed action label",
+    "validity": "one allowed validity label"
+  },
+  "prompt_policy": {
+    "zero_shot": true,
+    "examples": false,
+    "gold_metadata_exposed": false,
+    "system_predictions_exposed": false
+  },
+  "selection_policy": "Both named LLMs must be reported; no selection or prompt tuning from held-out outcomes.",
+  "test_policy": "Predictions are append-only research artifacts. Invalid JSON counts as an error; no retry or manual correction.",
+  "post_test_tuning_prohibited": true
+}

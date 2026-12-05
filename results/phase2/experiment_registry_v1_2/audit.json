@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "experiments": 58,
+  "tier_counts": {
+    "A-confirmatory": 2,
+    "B-frozen-validation-diagnostic": 11,
+    "C-post-hoc-exploratory": 45
+  },
+  "missing_artifacts": [],
+  "all_human_authored_flags_false": true,
+  "registry_sha256": "01255a4b6659af91fccd2e0775062463cd124a495a54776334af935cb0ac03ca",
+  "table_sha256": "284e65903a4b1526950be217e4e113b87d08521617a4a9c8ca267837ecef3e78",
+  "runner_sha256": "c4e47293a58d9441642c1076e48e2997ad50984ac75eb5438d7f0bd571dd4bf9"
+}

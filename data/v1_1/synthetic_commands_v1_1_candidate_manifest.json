@@ -1,0 +1,30 @@
+{
+  "dataset_version": "1.1",
+  "status": "synthetic_candidate_not_test_authorized",
+  "commands": 5500,
+  "semantic_groups": 500,
+  "variants_per_group": 11,
+  "source_claim": "researcher-authored controlled synthetic benchmark",
+  "real_participant_commands": 0,
+  "human_participant_claims_allowed": false,
+  "split_counts": {
+    "train": 3850,
+    "validation": 825,
+    "test": 825
+  },
+  "validity_counts": {
+    "ambiguous": 440,
+    "invalid_parameter": 440,
+    "malformed": 440,
+    "unavailable_device": 440,
+    "unsupported_action": 440,
+    "valid": 3300
+  },
+  "input_sha256": {
+    "scenarios": "c7596db363b6ed2489473e09521b8504845e2bda89ecf973283bffd9d6251585",
+    "allocation": "0fa6974457b096d6d22c8aba30f3c434956bb66b61566ef111718ee7cde1fb1e",
+    "schema": "9978c5bde9dff3a06b01ce930e4ff23cde7090ad296d8c06ce3582171d9119ad"
+  },
+  "test_locked": true,
+  "model_training_authorized": false
+}

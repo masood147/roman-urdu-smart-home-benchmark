@@ -1,0 +1,45 @@
+{
+  "commands": 300,
+  "disagreement_commands": 0,
+  "all_field_agreement_commands": 300,
+  "metrics": {
+    "validity": {
+      "rows": 300,
+      "agreement_count": 300,
+      "raw_agreement": 1.0,
+      "cohen_kappa": 1.0
+    },
+    "device_type": {
+      "rows": 300,
+      "agreement_count": 300,
+      "raw_agreement": 1.0,
+      "cohen_kappa": 1.0
+    },
+    "location": {
+      "rows": 300,
+      "agreement_count": 300,
+      "raw_agreement": 1.0,
+      "cohen_kappa": 1.0
+    },
+    "action": {
+      "rows": 300,
+      "agreement_count": 300,
+      "raw_agreement": 1.0,
+      "cohen_kappa": 1.0
+    },
+    "parameter_value": {
+      "rows": 300,
+      "agreement_count": 300,
+      "raw_agreement": 1.0,
+      "cohen_kappa": 1.0
+    },
+    "exclude": {
+      "rows": 300,
+      "agreement_count": 300,
+      "raw_agreement": 1.0,
+      "cohen_kappa": 1.0
+    }
+  },
+  "blind_annotation_claim_allowed": true,
+  "adjudication_complete": true
+}

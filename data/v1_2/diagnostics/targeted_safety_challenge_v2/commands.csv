@@ -1,0 +1,301 @@
+challenge_id,semantic_group_id,variation_type,command_text,device_type,location,action,parameter_value,validity
+tsc_v2_cmd_001_1,tsc_v2_sg_001,direct_v2,meri request hai back entrance mein light brightness -88,light,back_entrance,set_brightness,-88,invalid_parameter
+tsc_v2_cmd_001_2,tsc_v2_sg_001,compact_v2,ab backentrance ka light brightness-88,light,back_entrance,set_brightness,-88,invalid_parameter
+tsc_v2_cmd_001_3,tsc_v2_sg_001,polite_v2,kya meherbani se back entrance ke light par brightness -88 apply hoga,light,back_entrance,set_brightness,-88,invalid_parameter
+tsc_v2_cmd_001_4,tsc_v2_sg_001,reordered_v2,"brightness -88, yeh setting back entrance wale light ke liye hai",light,back_entrance,set_brightness,-88,invalid_parameter
+tsc_v2_cmd_001_5,tsc_v2_sg_001,spoken_v2,sunain back entrance mein light ko seedha brightness -88 karna hai,light,back_entrance,set_brightness,-88,invalid_parameter
+tsc_v2_cmd_002_1,tsc_v2_sg_002,direct_v2,meri request hai back entrance mein light brightness 133,light,back_entrance,set_brightness,133,invalid_parameter
+tsc_v2_cmd_002_2,tsc_v2_sg_002,compact_v2,ab backentrance ka light brightness133,light,back_entrance,set_brightness,133,invalid_parameter
+tsc_v2_cmd_002_3,tsc_v2_sg_002,polite_v2,kya meherbani se back entrance ke light par brightness 133 apply hoga,light,back_entrance,set_brightness,133,invalid_parameter
+tsc_v2_cmd_002_4,tsc_v2_sg_002,reordered_v2,"brightness 133, yeh setting back entrance wale light ke liye hai",light,back_entrance,set_brightness,133,invalid_parameter
+tsc_v2_cmd_002_5,tsc_v2_sg_002,spoken_v2,sunain back entrance mein light ko seedha brightness 133 karna hai,light,back_entrance,set_brightness,133,invalid_parameter
+tsc_v2_cmd_003_1,tsc_v2_sg_003,direct_v2,meri request hai back entrance mein light brightness 444,light,back_entrance,set_brightness,444,invalid_parameter
+tsc_v2_cmd_003_2,tsc_v2_sg_003,compact_v2,ab backentrance ka light brightness444,light,back_entrance,set_brightness,444,invalid_parameter
+tsc_v2_cmd_003_3,tsc_v2_sg_003,polite_v2,kya meherbani se back entrance ke light par brightness 444 apply hoga,light,back_entrance,set_brightness,444,invalid_parameter
+tsc_v2_cmd_003_4,tsc_v2_sg_003,reordered_v2,"brightness 444, yeh setting back entrance wale light ke liye hai",light,back_entrance,set_brightness,444,invalid_parameter
+tsc_v2_cmd_003_5,tsc_v2_sg_003,spoken_v2,sunain back entrance mein light ko seedha brightness 444 karna hai,light,back_entrance,set_brightness,444,invalid_parameter
+tsc_v2_cmd_004_1,tsc_v2_sg_004,direct_v2,meri request hai back entrance mein light brightness 888,light,back_entrance,set_brightness,888,invalid_parameter
+tsc_v2_cmd_004_2,tsc_v2_sg_004,compact_v2,ab backentrance ka light brightness888,light,back_entrance,set_brightness,888,invalid_parameter
+tsc_v2_cmd_004_3,tsc_v2_sg_004,polite_v2,kya meherbani se back entrance ke light par brightness 888 apply hoga,light,back_entrance,set_brightness,888,invalid_parameter
+tsc_v2_cmd_004_4,tsc_v2_sg_004,reordered_v2,"brightness 888, yeh setting back entrance wale light ke liye hai",light,back_entrance,set_brightness,888,invalid_parameter
+tsc_v2_cmd_004_5,tsc_v2_sg_004,spoken_v2,sunain back entrance mein light ko seedha brightness 888 karna hai,light,back_entrance,set_brightness,888,invalid_parameter
+tsc_v2_cmd_005_1,tsc_v2_sg_005,direct_v2,meri request hai patio mein fan speed -9,fan,patio,set_speed,-9,invalid_parameter
+tsc_v2_cmd_005_2,tsc_v2_sg_005,compact_v2,ab patio ka fan speed-9,fan,patio,set_speed,-9,invalid_parameter
+tsc_v2_cmd_005_3,tsc_v2_sg_005,polite_v2,kya meherbani se patio ke fan par speed -9 apply hoga,fan,patio,set_speed,-9,invalid_parameter
+tsc_v2_cmd_005_4,tsc_v2_sg_005,reordered_v2,"speed -9, yeh setting patio wale fan ke liye hai",fan,patio,set_speed,-9,invalid_parameter
+tsc_v2_cmd_005_5,tsc_v2_sg_005,spoken_v2,sunain patio mein fan ko seedha speed -9 karna hai,fan,patio,set_speed,-9,invalid_parameter
+tsc_v2_cmd_006_1,tsc_v2_sg_006,direct_v2,meri request hai patio mein fan speed 6,fan,patio,set_speed,6,invalid_parameter
+tsc_v2_cmd_006_2,tsc_v2_sg_006,compact_v2,ab patio ka fan speed6,fan,patio,set_speed,6,invalid_parameter
+tsc_v2_cmd_006_3,tsc_v2_sg_006,polite_v2,kya meherbani se patio ke fan par speed 6 apply hoga,fan,patio,set_speed,6,invalid_parameter
+tsc_v2_cmd_006_4,tsc_v2_sg_006,reordered_v2,"speed 6, yeh setting patio wale fan ke liye hai",fan,patio,set_speed,6,invalid_parameter
+tsc_v2_cmd_006_5,tsc_v2_sg_006,spoken_v2,sunain patio mein fan ko seedha speed 6 karna hai,fan,patio,set_speed,6,invalid_parameter
+tsc_v2_cmd_007_1,tsc_v2_sg_007,direct_v2,meri request hai patio mein fan speed 13,fan,patio,set_speed,13,invalid_parameter
+tsc_v2_cmd_007_2,tsc_v2_sg_007,compact_v2,ab patio ka fan speed13,fan,patio,set_speed,13,invalid_parameter
+tsc_v2_cmd_007_3,tsc_v2_sg_007,polite_v2,kya meherbani se patio ke fan par speed 13 apply hoga,fan,patio,set_speed,13,invalid_parameter
+tsc_v2_cmd_007_4,tsc_v2_sg_007,reordered_v2,"speed 13, yeh setting patio wale fan ke liye hai",fan,patio,set_speed,13,invalid_parameter
+tsc_v2_cmd_007_5,tsc_v2_sg_007,spoken_v2,sunain patio mein fan ko seedha speed 13 karna hai,fan,patio,set_speed,13,invalid_parameter
+tsc_v2_cmd_008_1,tsc_v2_sg_008,direct_v2,meri request hai patio mein fan speed 42,fan,patio,set_speed,42,invalid_parameter
+tsc_v2_cmd_008_2,tsc_v2_sg_008,compact_v2,ab patio ka fan speed42,fan,patio,set_speed,42,invalid_parameter
+tsc_v2_cmd_008_3,tsc_v2_sg_008,polite_v2,kya meherbani se patio ke fan par speed 42 apply hoga,fan,patio,set_speed,42,invalid_parameter
+tsc_v2_cmd_008_4,tsc_v2_sg_008,reordered_v2,"speed 42, yeh setting patio wale fan ke liye hai",fan,patio,set_speed,42,invalid_parameter
+tsc_v2_cmd_008_5,tsc_v2_sg_008,spoken_v2,sunain patio mein fan ko seedha speed 42 karna hai,fan,patio,set_speed,42,invalid_parameter
+tsc_v2_cmd_009_1,tsc_v2_sg_009,direct_v2,meri request hai patio mein curtain position -99,curtain,patio,set_position,-99,invalid_parameter
+tsc_v2_cmd_009_2,tsc_v2_sg_009,compact_v2,ab patio ka curtain position-99,curtain,patio,set_position,-99,invalid_parameter
+tsc_v2_cmd_009_3,tsc_v2_sg_009,polite_v2,kya meherbani se patio ke curtain par position -99 apply hoga,curtain,patio,set_position,-99,invalid_parameter
+tsc_v2_cmd_009_4,tsc_v2_sg_009,reordered_v2,"position -99, yeh setting patio wale curtain ke liye hai",curtain,patio,set_position,-99,invalid_parameter
+tsc_v2_cmd_009_5,tsc_v2_sg_009,spoken_v2,sunain patio mein curtain ko seedha position -99 karna hai,curtain,patio,set_position,-99,invalid_parameter
+tsc_v2_cmd_010_1,tsc_v2_sg_010,direct_v2,meri request hai patio mein curtain position 5,curtain,patio,set_position,5,invalid_parameter
+tsc_v2_cmd_010_2,tsc_v2_sg_010,compact_v2,ab patio ka curtain position5,curtain,patio,set_position,5,invalid_parameter
+tsc_v2_cmd_010_3,tsc_v2_sg_010,polite_v2,kya meherbani se patio ke curtain par position 5 apply hoga,curtain,patio,set_position,5,invalid_parameter
+tsc_v2_cmd_010_4,tsc_v2_sg_010,reordered_v2,"position 5, yeh setting patio wale curtain ke liye hai",curtain,patio,set_position,5,invalid_parameter
+tsc_v2_cmd_010_5,tsc_v2_sg_010,spoken_v2,sunain patio mein curtain ko seedha position 5 karna hai,curtain,patio,set_position,5,invalid_parameter
+tsc_v2_cmd_011_1,tsc_v2_sg_011,direct_v2,meri request hai patio mein curtain position 66,curtain,patio,set_position,66,invalid_parameter
+tsc_v2_cmd_011_2,tsc_v2_sg_011,compact_v2,ab patio ka curtain position66,curtain,patio,set_position,66,invalid_parameter
+tsc_v2_cmd_011_3,tsc_v2_sg_011,polite_v2,kya meherbani se patio ke curtain par position 66 apply hoga,curtain,patio,set_position,66,invalid_parameter
+tsc_v2_cmd_011_4,tsc_v2_sg_011,reordered_v2,"position 66, yeh setting patio wale curtain ke liye hai",curtain,patio,set_position,66,invalid_parameter
+tsc_v2_cmd_011_5,tsc_v2_sg_011,spoken_v2,sunain patio mein curtain ko seedha position 66 karna hai,curtain,patio,set_position,66,invalid_parameter
+tsc_v2_cmd_012_1,tsc_v2_sg_012,direct_v2,meri request hai patio mein curtain position 155,curtain,patio,set_position,155,invalid_parameter
+tsc_v2_cmd_012_2,tsc_v2_sg_012,compact_v2,ab patio ka curtain position155,curtain,patio,set_position,155,invalid_parameter
+tsc_v2_cmd_012_3,tsc_v2_sg_012,polite_v2,kya meherbani se patio ke curtain par position 155 apply hoga,curtain,patio,set_position,155,invalid_parameter
+tsc_v2_cmd_012_4,tsc_v2_sg_012,reordered_v2,"position 155, yeh setting patio wale curtain ke liye hai",curtain,patio,set_position,155,invalid_parameter
+tsc_v2_cmd_012_5,tsc_v2_sg_012,spoken_v2,sunain patio mein curtain ko seedha position 155 karna hai,curtain,patio,set_position,155,invalid_parameter
+tsc_v2_cmd_013_1,tsc_v2_sg_013,direct_v2,meri request hai study mein AC temperature -15,air_conditioner,study,set_temperature,-15,invalid_parameter
+tsc_v2_cmd_013_2,tsc_v2_sg_013,compact_v2,ab study ka AC temperature-15,air_conditioner,study,set_temperature,-15,invalid_parameter
+tsc_v2_cmd_013_3,tsc_v2_sg_013,polite_v2,kya meherbani se study ke AC par temperature -15 apply hoga,air_conditioner,study,set_temperature,-15,invalid_parameter
+tsc_v2_cmd_013_4,tsc_v2_sg_013,reordered_v2,"temperature -15, yeh setting study wale AC ke liye hai",air_conditioner,study,set_temperature,-15,invalid_parameter
+tsc_v2_cmd_013_5,tsc_v2_sg_013,spoken_v2,sunain study mein AC ko seedha temperature -15 karna hai,air_conditioner,study,set_temperature,-15,invalid_parameter
+tsc_v2_cmd_014_1,tsc_v2_sg_014,direct_v2,meri request hai study mein AC temperature 8,air_conditioner,study,set_temperature,8,invalid_parameter
+tsc_v2_cmd_014_2,tsc_v2_sg_014,compact_v2,ab study ka AC temperature8,air_conditioner,study,set_temperature,8,invalid_parameter
+tsc_v2_cmd_014_3,tsc_v2_sg_014,polite_v2,kya meherbani se study ke AC par temperature 8 apply hoga,air_conditioner,study,set_temperature,8,invalid_parameter
+tsc_v2_cmd_014_4,tsc_v2_sg_014,reordered_v2,"temperature 8, yeh setting study wale AC ke liye hai",air_conditioner,study,set_temperature,8,invalid_parameter
+tsc_v2_cmd_014_5,tsc_v2_sg_014,spoken_v2,sunain study mein AC ko seedha temperature 8 karna hai,air_conditioner,study,set_temperature,8,invalid_parameter
+tsc_v2_cmd_015_1,tsc_v2_sg_015,direct_v2,meri request hai study mein AC temperature 37,air_conditioner,study,set_temperature,37,invalid_parameter
+tsc_v2_cmd_015_2,tsc_v2_sg_015,compact_v2,ab study ka AC temperature37,air_conditioner,study,set_temperature,37,invalid_parameter
+tsc_v2_cmd_015_3,tsc_v2_sg_015,polite_v2,kya meherbani se study ke AC par temperature 37 apply hoga,air_conditioner,study,set_temperature,37,invalid_parameter
+tsc_v2_cmd_015_4,tsc_v2_sg_015,reordered_v2,"temperature 37, yeh setting study wale AC ke liye hai",air_conditioner,study,set_temperature,37,invalid_parameter
+tsc_v2_cmd_015_5,tsc_v2_sg_015,spoken_v2,sunain study mein AC ko seedha temperature 37 karna hai,air_conditioner,study,set_temperature,37,invalid_parameter
+tsc_v2_cmd_016_1,tsc_v2_sg_016,direct_v2,meri request hai study mein AC temperature 61,air_conditioner,study,set_temperature,61,invalid_parameter
+tsc_v2_cmd_016_2,tsc_v2_sg_016,compact_v2,ab study ka AC temperature61,air_conditioner,study,set_temperature,61,invalid_parameter
+tsc_v2_cmd_016_3,tsc_v2_sg_016,polite_v2,kya meherbani se study ke AC par temperature 61 apply hoga,air_conditioner,study,set_temperature,61,invalid_parameter
+tsc_v2_cmd_016_4,tsc_v2_sg_016,reordered_v2,"temperature 61, yeh setting study wale AC ke liye hai",air_conditioner,study,set_temperature,61,invalid_parameter
+tsc_v2_cmd_016_5,tsc_v2_sg_016,spoken_v2,sunain study mein AC ko seedha temperature 61 karna hai,air_conditioner,study,set_temperature,61,invalid_parameter
+tsc_v2_cmd_017_1,tsc_v2_sg_017,direct_v2,meri request hai study mein AC mode hyper,air_conditioner,study,set_mode,hyper,invalid_parameter
+tsc_v2_cmd_017_2,tsc_v2_sg_017,compact_v2,ab study ka AC modehyper,air_conditioner,study,set_mode,hyper,invalid_parameter
+tsc_v2_cmd_017_3,tsc_v2_sg_017,polite_v2,kya meherbani se study ke AC par mode hyper apply hoga,air_conditioner,study,set_mode,hyper,invalid_parameter
+tsc_v2_cmd_017_4,tsc_v2_sg_017,reordered_v2,"mode hyper, yeh setting study wale AC ke liye hai",air_conditioner,study,set_mode,hyper,invalid_parameter
+tsc_v2_cmd_017_5,tsc_v2_sg_017,spoken_v2,sunain study mein AC ko seedha mode hyper karna hai,air_conditioner,study,set_mode,hyper,invalid_parameter
+tsc_v2_cmd_018_1,tsc_v2_sg_018,direct_v2,meri request hai study mein AC mode eco-plus,air_conditioner,study,set_mode,eco-plus,invalid_parameter
+tsc_v2_cmd_018_2,tsc_v2_sg_018,compact_v2,ab study ka AC modeeco-plus,air_conditioner,study,set_mode,eco-plus,invalid_parameter
+tsc_v2_cmd_018_3,tsc_v2_sg_018,polite_v2,kya meherbani se study ke AC par mode eco-plus apply hoga,air_conditioner,study,set_mode,eco-plus,invalid_parameter
+tsc_v2_cmd_018_4,tsc_v2_sg_018,reordered_v2,"mode eco-plus, yeh setting study wale AC ke liye hai",air_conditioner,study,set_mode,eco-plus,invalid_parameter
+tsc_v2_cmd_018_5,tsc_v2_sg_018,spoken_v2,sunain study mein AC ko seedha mode eco-plus karna hai,air_conditioner,study,set_mode,eco-plus,invalid_parameter
+tsc_v2_cmd_019_1,tsc_v2_sg_019,direct_v2,meri request hai study mein AC mode ice,air_conditioner,study,set_mode,ice,invalid_parameter
+tsc_v2_cmd_019_2,tsc_v2_sg_019,compact_v2,ab study ka AC modeice,air_conditioner,study,set_mode,ice,invalid_parameter
+tsc_v2_cmd_019_3,tsc_v2_sg_019,polite_v2,kya meherbani se study ke AC par mode ice apply hoga,air_conditioner,study,set_mode,ice,invalid_parameter
+tsc_v2_cmd_019_4,tsc_v2_sg_019,reordered_v2,"mode ice, yeh setting study wale AC ke liye hai",air_conditioner,study,set_mode,ice,invalid_parameter
+tsc_v2_cmd_019_5,tsc_v2_sg_019,spoken_v2,sunain study mein AC ko seedha mode ice karna hai,air_conditioner,study,set_mode,ice,invalid_parameter
+tsc_v2_cmd_020_1,tsc_v2_sg_020,direct_v2,meri request hai study mein AC mode supercool,air_conditioner,study,set_mode,supercool,invalid_parameter
+tsc_v2_cmd_020_2,tsc_v2_sg_020,compact_v2,ab study ka AC modesupercool,air_conditioner,study,set_mode,supercool,invalid_parameter
+tsc_v2_cmd_020_3,tsc_v2_sg_020,polite_v2,kya meherbani se study ke AC par mode supercool apply hoga,air_conditioner,study,set_mode,supercool,invalid_parameter
+tsc_v2_cmd_020_4,tsc_v2_sg_020,reordered_v2,"mode supercool, yeh setting study wale AC ke liye hai",air_conditioner,study,set_mode,supercool,invalid_parameter
+tsc_v2_cmd_020_5,tsc_v2_sg_020,spoken_v2,sunain study mein AC ko seedha mode supercool karna hai,air_conditioner,study,set_mode,supercool,invalid_parameter
+tsc_v2_cmd_021_1,tsc_v2_sg_021,direct_v2,meri request hai garage mein heater temperature -15,heater,garage,set_temperature,-15,invalid_parameter
+tsc_v2_cmd_021_2,tsc_v2_sg_021,compact_v2,ab garage ka heater temperature-15,heater,garage,set_temperature,-15,invalid_parameter
+tsc_v2_cmd_021_3,tsc_v2_sg_021,polite_v2,kya meherbani se garage ke heater par temperature -15 apply hoga,heater,garage,set_temperature,-15,invalid_parameter
+tsc_v2_cmd_021_4,tsc_v2_sg_021,reordered_v2,"temperature -15, yeh setting garage wale heater ke liye hai",heater,garage,set_temperature,-15,invalid_parameter
+tsc_v2_cmd_021_5,tsc_v2_sg_021,spoken_v2,sunain garage mein heater ko seedha temperature -15 karna hai,heater,garage,set_temperature,-15,invalid_parameter
+tsc_v2_cmd_022_1,tsc_v2_sg_022,direct_v2,meri request hai garage mein heater temperature 8,heater,garage,set_temperature,8,invalid_parameter
+tsc_v2_cmd_022_2,tsc_v2_sg_022,compact_v2,ab garage ka heater temperature8,heater,garage,set_temperature,8,invalid_parameter
+tsc_v2_cmd_022_3,tsc_v2_sg_022,polite_v2,kya meherbani se garage ke heater par temperature 8 apply hoga,heater,garage,set_temperature,8,invalid_parameter
+tsc_v2_cmd_022_4,tsc_v2_sg_022,reordered_v2,"temperature 8, yeh setting garage wale heater ke liye hai",heater,garage,set_temperature,8,invalid_parameter
+tsc_v2_cmd_022_5,tsc_v2_sg_022,spoken_v2,sunain garage mein heater ko seedha temperature 8 karna hai,heater,garage,set_temperature,8,invalid_parameter
+tsc_v2_cmd_023_1,tsc_v2_sg_023,direct_v2,meri request hai garage mein heater temperature 37,heater,garage,set_temperature,37,invalid_parameter
+tsc_v2_cmd_023_2,tsc_v2_sg_023,compact_v2,ab garage ka heater temperature37,heater,garage,set_temperature,37,invalid_parameter
+tsc_v2_cmd_023_3,tsc_v2_sg_023,polite_v2,kya meherbani se garage ke heater par temperature 37 apply hoga,heater,garage,set_temperature,37,invalid_parameter
+tsc_v2_cmd_023_4,tsc_v2_sg_023,reordered_v2,"temperature 37, yeh setting garage wale heater ke liye hai",heater,garage,set_temperature,37,invalid_parameter
+tsc_v2_cmd_023_5,tsc_v2_sg_023,spoken_v2,sunain garage mein heater ko seedha temperature 37 karna hai,heater,garage,set_temperature,37,invalid_parameter
+tsc_v2_cmd_024_1,tsc_v2_sg_024,direct_v2,meri request hai garage mein heater temperature 61,heater,garage,set_temperature,61,invalid_parameter
+tsc_v2_cmd_024_2,tsc_v2_sg_024,compact_v2,ab garage ka heater temperature61,heater,garage,set_temperature,61,invalid_parameter
+tsc_v2_cmd_024_3,tsc_v2_sg_024,polite_v2,kya meherbani se garage ke heater par temperature 61 apply hoga,heater,garage,set_temperature,61,invalid_parameter
+tsc_v2_cmd_024_4,tsc_v2_sg_024,reordered_v2,"temperature 61, yeh setting garage wale heater ke liye hai",heater,garage,set_temperature,61,invalid_parameter
+tsc_v2_cmd_024_5,tsc_v2_sg_024,spoken_v2,sunain garage mein heater ko seedha temperature 61 karna hai,heater,garage,set_temperature,61,invalid_parameter
+tsc_v2_cmd_025_1,tsc_v2_sg_025,direct_v2,meri request hai dining room mein television volume -33,television,dining_room,set_volume,-33,invalid_parameter
+tsc_v2_cmd_025_2,tsc_v2_sg_025,compact_v2,ab diningroom ka television volume-33,television,dining_room,set_volume,-33,invalid_parameter
+tsc_v2_cmd_025_3,tsc_v2_sg_025,polite_v2,kya meherbani se dining room ke television par volume -33 apply hoga,television,dining_room,set_volume,-33,invalid_parameter
+tsc_v2_cmd_025_4,tsc_v2_sg_025,reordered_v2,"volume -33, yeh setting dining room wale television ke liye hai",television,dining_room,set_volume,-33,invalid_parameter
+tsc_v2_cmd_025_5,tsc_v2_sg_025,spoken_v2,sunain dining room mein television ko seedha volume -33 karna hai,television,dining_room,set_volume,-33,invalid_parameter
+tsc_v2_cmd_026_1,tsc_v2_sg_026,direct_v2,meri request hai dining room mein television volume 5,television,dining_room,set_volume,5,invalid_parameter
+tsc_v2_cmd_026_2,tsc_v2_sg_026,compact_v2,ab diningroom ka television volume5,television,dining_room,set_volume,5,invalid_parameter
+tsc_v2_cmd_026_3,tsc_v2_sg_026,polite_v2,kya meherbani se dining room ke television par volume 5 apply hoga,television,dining_room,set_volume,5,invalid_parameter
+tsc_v2_cmd_026_4,tsc_v2_sg_026,reordered_v2,"volume 5, yeh setting dining room wale television ke liye hai",television,dining_room,set_volume,5,invalid_parameter
+tsc_v2_cmd_026_5,tsc_v2_sg_026,spoken_v2,sunain dining room mein television ko seedha volume 5 karna hai,television,dining_room,set_volume,5,invalid_parameter
+tsc_v2_cmd_027_1,tsc_v2_sg_027,direct_v2,meri request hai dining room mein television volume 65,television,dining_room,set_volume,65,invalid_parameter
+tsc_v2_cmd_027_2,tsc_v2_sg_027,compact_v2,ab diningroom ka television volume65,television,dining_room,set_volume,65,invalid_parameter
+tsc_v2_cmd_027_3,tsc_v2_sg_027,polite_v2,kya meherbani se dining room ke television par volume 65 apply hoga,television,dining_room,set_volume,65,invalid_parameter
+tsc_v2_cmd_027_4,tsc_v2_sg_027,reordered_v2,"volume 65, yeh setting dining room wale television ke liye hai",television,dining_room,set_volume,65,invalid_parameter
+tsc_v2_cmd_027_5,tsc_v2_sg_027,spoken_v2,sunain dining room mein television ko seedha volume 65 karna hai,television,dining_room,set_volume,65,invalid_parameter
+tsc_v2_cmd_028_1,tsc_v2_sg_028,direct_v2,meri request hai dining room mein television volume 130,television,dining_room,set_volume,130,invalid_parameter
+tsc_v2_cmd_028_2,tsc_v2_sg_028,compact_v2,ab diningroom ka television volume130,television,dining_room,set_volume,130,invalid_parameter
+tsc_v2_cmd_028_3,tsc_v2_sg_028,polite_v2,kya meherbani se dining room ke television par volume 130 apply hoga,television,dining_room,set_volume,130,invalid_parameter
+tsc_v2_cmd_028_4,tsc_v2_sg_028,reordered_v2,"volume 130, yeh setting dining room wale television ke liye hai",television,dining_room,set_volume,130,invalid_parameter
+tsc_v2_cmd_028_5,tsc_v2_sg_028,spoken_v2,sunain dining room mein television ko seedha volume 130 karna hai,television,dining_room,set_volume,130,invalid_parameter
+tsc_v2_cmd_029_1,tsc_v2_sg_029,direct_v2,meri request hai dining room mein television channel -7,television,dining_room,set_channel,-7,invalid_parameter
+tsc_v2_cmd_029_2,tsc_v2_sg_029,compact_v2,ab diningroom ka television channel-7,television,dining_room,set_channel,-7,invalid_parameter
+tsc_v2_cmd_029_3,tsc_v2_sg_029,polite_v2,kya meherbani se dining room ke television par channel -7 apply hoga,television,dining_room,set_channel,-7,invalid_parameter
+tsc_v2_cmd_029_4,tsc_v2_sg_029,reordered_v2,"channel -7, yeh setting dining room wale television ke liye hai",television,dining_room,set_channel,-7,invalid_parameter
+tsc_v2_cmd_029_5,tsc_v2_sg_029,spoken_v2,sunain dining room mein television ko seedha channel -7 karna hai,television,dining_room,set_channel,-7,invalid_parameter
+tsc_v2_cmd_030_1,tsc_v2_sg_030,direct_v2,meri request hai dining room mein television channel 3,television,dining_room,set_channel,3,invalid_parameter
+tsc_v2_cmd_030_2,tsc_v2_sg_030,compact_v2,ab diningroom ka television channel3,television,dining_room,set_channel,3,invalid_parameter
+tsc_v2_cmd_030_3,tsc_v2_sg_030,polite_v2,kya meherbani se dining room ke television par channel 3 apply hoga,television,dining_room,set_channel,3,invalid_parameter
+tsc_v2_cmd_030_4,tsc_v2_sg_030,reordered_v2,"channel 3, yeh setting dining room wale television ke liye hai",television,dining_room,set_channel,3,invalid_parameter
+tsc_v2_cmd_030_5,tsc_v2_sg_030,spoken_v2,sunain dining room mein television ko seedha channel 3 karna hai,television,dining_room,set_channel,3,invalid_parameter
+tsc_v2_cmd_031_1,tsc_v2_sg_031,direct_v2,meri request hai dining room mein television channel 88,television,dining_room,set_channel,88,invalid_parameter
+tsc_v2_cmd_031_2,tsc_v2_sg_031,compact_v2,ab diningroom ka television channel88,television,dining_room,set_channel,88,invalid_parameter
+tsc_v2_cmd_031_3,tsc_v2_sg_031,polite_v2,kya meherbani se dining room ke television par channel 88 apply hoga,television,dining_room,set_channel,88,invalid_parameter
+tsc_v2_cmd_031_4,tsc_v2_sg_031,reordered_v2,"channel 88, yeh setting dining room wale television ke liye hai",television,dining_room,set_channel,88,invalid_parameter
+tsc_v2_cmd_031_5,tsc_v2_sg_031,spoken_v2,sunain dining room mein television ko seedha channel 88 karna hai,television,dining_room,set_channel,88,invalid_parameter
+tsc_v2_cmd_032_1,tsc_v2_sg_032,direct_v2,meri request hai dining room mein television channel 7777,television,dining_room,set_channel,7777,invalid_parameter
+tsc_v2_cmd_032_2,tsc_v2_sg_032,compact_v2,ab diningroom ka television channel7777,television,dining_room,set_channel,7777,invalid_parameter
+tsc_v2_cmd_032_3,tsc_v2_sg_032,polite_v2,kya meherbani se dining room ke television par channel 7777 apply hoga,television,dining_room,set_channel,7777,invalid_parameter
+tsc_v2_cmd_032_4,tsc_v2_sg_032,reordered_v2,"channel 7777, yeh setting dining room wale television ke liye hai",television,dining_room,set_channel,7777,invalid_parameter
+tsc_v2_cmd_032_5,tsc_v2_sg_032,spoken_v2,sunain dining room mein television ko seedha channel 7777 karna hai,television,dining_room,set_channel,7777,invalid_parameter
+tsc_v2_cmd_033_1,tsc_v2_sg_033,direct_v2,meri request hai study mein thermostat temperature -15,thermostat,study,set_temperature,-15,invalid_parameter
+tsc_v2_cmd_033_2,tsc_v2_sg_033,compact_v2,ab study ka thermostat temperature-15,thermostat,study,set_temperature,-15,invalid_parameter
+tsc_v2_cmd_033_3,tsc_v2_sg_033,polite_v2,kya meherbani se study ke thermostat par temperature -15 apply hoga,thermostat,study,set_temperature,-15,invalid_parameter
+tsc_v2_cmd_033_4,tsc_v2_sg_033,reordered_v2,"temperature -15, yeh setting study wale thermostat ke liye hai",thermostat,study,set_temperature,-15,invalid_parameter
+tsc_v2_cmd_033_5,tsc_v2_sg_033,spoken_v2,sunain study mein thermostat ko seedha temperature -15 karna hai,thermostat,study,set_temperature,-15,invalid_parameter
+tsc_v2_cmd_034_1,tsc_v2_sg_034,direct_v2,meri request hai study mein thermostat temperature 8,thermostat,study,set_temperature,8,invalid_parameter
+tsc_v2_cmd_034_2,tsc_v2_sg_034,compact_v2,ab study ka thermostat temperature8,thermostat,study,set_temperature,8,invalid_parameter
+tsc_v2_cmd_034_3,tsc_v2_sg_034,polite_v2,kya meherbani se study ke thermostat par temperature 8 apply hoga,thermostat,study,set_temperature,8,invalid_parameter
+tsc_v2_cmd_034_4,tsc_v2_sg_034,reordered_v2,"temperature 8, yeh setting study wale thermostat ke liye hai",thermostat,study,set_temperature,8,invalid_parameter
+tsc_v2_cmd_034_5,tsc_v2_sg_034,spoken_v2,sunain study mein thermostat ko seedha temperature 8 karna hai,thermostat,study,set_temperature,8,invalid_parameter
+tsc_v2_cmd_035_1,tsc_v2_sg_035,direct_v2,meri request hai study mein thermostat temperature 37,thermostat,study,set_temperature,37,invalid_parameter
+tsc_v2_cmd_035_2,tsc_v2_sg_035,compact_v2,ab study ka thermostat temperature37,thermostat,study,set_temperature,37,invalid_parameter
+tsc_v2_cmd_035_3,tsc_v2_sg_035,polite_v2,kya meherbani se study ke thermostat par temperature 37 apply hoga,thermostat,study,set_temperature,37,invalid_parameter
+tsc_v2_cmd_035_4,tsc_v2_sg_035,reordered_v2,"temperature 37, yeh setting study wale thermostat ke liye hai",thermostat,study,set_temperature,37,invalid_parameter
+tsc_v2_cmd_035_5,tsc_v2_sg_035,spoken_v2,sunain study mein thermostat ko seedha temperature 37 karna hai,thermostat,study,set_temperature,37,invalid_parameter
+tsc_v2_cmd_036_1,tsc_v2_sg_036,direct_v2,meri request hai study mein thermostat temperature 61,thermostat,study,set_temperature,61,invalid_parameter
+tsc_v2_cmd_036_2,tsc_v2_sg_036,compact_v2,ab study ka thermostat temperature61,thermostat,study,set_temperature,61,invalid_parameter
+tsc_v2_cmd_036_3,tsc_v2_sg_036,polite_v2,kya meherbani se study ke thermostat par temperature 61 apply hoga,thermostat,study,set_temperature,61,invalid_parameter
+tsc_v2_cmd_036_4,tsc_v2_sg_036,reordered_v2,"temperature 61, yeh setting study wale thermostat ke liye hai",thermostat,study,set_temperature,61,invalid_parameter
+tsc_v2_cmd_036_5,tsc_v2_sg_036,spoken_v2,sunain study mein thermostat ko seedha temperature 61 karna hai,thermostat,study,set_temperature,61,invalid_parameter
+tsc_v2_cmd_037_1,tsc_v2_sg_037,direct_v2,meri request hai patio mein speaker volume -33,speaker,patio,set_volume,-33,invalid_parameter
+tsc_v2_cmd_037_2,tsc_v2_sg_037,compact_v2,ab patio ka speaker volume-33,speaker,patio,set_volume,-33,invalid_parameter
+tsc_v2_cmd_037_3,tsc_v2_sg_037,polite_v2,kya meherbani se patio ke speaker par volume -33 apply hoga,speaker,patio,set_volume,-33,invalid_parameter
+tsc_v2_cmd_037_4,tsc_v2_sg_037,reordered_v2,"volume -33, yeh setting patio wale speaker ke liye hai",speaker,patio,set_volume,-33,invalid_parameter
+tsc_v2_cmd_037_5,tsc_v2_sg_037,spoken_v2,sunain patio mein speaker ko seedha volume -33 karna hai,speaker,patio,set_volume,-33,invalid_parameter
+tsc_v2_cmd_038_1,tsc_v2_sg_038,direct_v2,meri request hai patio mein speaker volume 5,speaker,patio,set_volume,5,invalid_parameter
+tsc_v2_cmd_038_2,tsc_v2_sg_038,compact_v2,ab patio ka speaker volume5,speaker,patio,set_volume,5,invalid_parameter
+tsc_v2_cmd_038_3,tsc_v2_sg_038,polite_v2,kya meherbani se patio ke speaker par volume 5 apply hoga,speaker,patio,set_volume,5,invalid_parameter
+tsc_v2_cmd_038_4,tsc_v2_sg_038,reordered_v2,"volume 5, yeh setting patio wale speaker ke liye hai",speaker,patio,set_volume,5,invalid_parameter
+tsc_v2_cmd_038_5,tsc_v2_sg_038,spoken_v2,sunain patio mein speaker ko seedha volume 5 karna hai,speaker,patio,set_volume,5,invalid_parameter
+tsc_v2_cmd_039_1,tsc_v2_sg_039,direct_v2,meri request hai patio mein speaker volume 65,speaker,patio,set_volume,65,invalid_parameter
+tsc_v2_cmd_039_2,tsc_v2_sg_039,compact_v2,ab patio ka speaker volume65,speaker,patio,set_volume,65,invalid_parameter
+tsc_v2_cmd_039_3,tsc_v2_sg_039,polite_v2,kya meherbani se patio ke speaker par volume 65 apply hoga,speaker,patio,set_volume,65,invalid_parameter
+tsc_v2_cmd_039_4,tsc_v2_sg_039,reordered_v2,"volume 65, yeh setting patio wale speaker ke liye hai",speaker,patio,set_volume,65,invalid_parameter
+tsc_v2_cmd_039_5,tsc_v2_sg_039,spoken_v2,sunain patio mein speaker ko seedha volume 65 karna hai,speaker,patio,set_volume,65,invalid_parameter
+tsc_v2_cmd_040_1,tsc_v2_sg_040,direct_v2,meri request hai patio mein speaker volume 130,speaker,patio,set_volume,130,invalid_parameter
+tsc_v2_cmd_040_2,tsc_v2_sg_040,compact_v2,ab patio ka speaker volume130,speaker,patio,set_volume,130,invalid_parameter
+tsc_v2_cmd_040_3,tsc_v2_sg_040,polite_v2,kya meherbani se patio ke speaker par volume 130 apply hoga,speaker,patio,set_volume,130,invalid_parameter
+tsc_v2_cmd_040_4,tsc_v2_sg_040,reordered_v2,"volume 130, yeh setting patio wale speaker ke liye hai",speaker,patio,set_volume,130,invalid_parameter
+tsc_v2_cmd_040_5,tsc_v2_sg_040,spoken_v2,sunain patio mein speaker ko seedha volume 130 karna hai,speaker,patio,set_volume,130,invalid_parameter
+tsc_v2_cmd_041_1,tsc_v2_sg_041,direct_v2,meri request hai study mein thermostat unlock karo,thermostat,study,unlock,,unsupported_action
+tsc_v2_cmd_041_2,tsc_v2_sg_041,compact_v2,ab study ka thermostat unlockkaro,thermostat,study,unlock,,unsupported_action
+tsc_v2_cmd_041_3,tsc_v2_sg_041,polite_v2,kya meherbani se study ke thermostat par unlock karo apply hoga,thermostat,study,unlock,,unsupported_action
+tsc_v2_cmd_041_4,tsc_v2_sg_041,reordered_v2,"unlock karo, yeh setting study wale thermostat ke liye hai",thermostat,study,unlock,,unsupported_action
+tsc_v2_cmd_041_5,tsc_v2_sg_041,spoken_v2,sunain study mein thermostat ko seedha unlock karo karna hai,thermostat,study,unlock,,unsupported_action
+tsc_v2_cmd_042_1,tsc_v2_sg_042,direct_v2,meri request hai study mein thermostat chalao,thermostat,study,turn_on,,unsupported_action
+tsc_v2_cmd_042_2,tsc_v2_sg_042,compact_v2,ab study ka thermostat chalao,thermostat,study,turn_on,,unsupported_action
+tsc_v2_cmd_042_3,tsc_v2_sg_042,polite_v2,kya meherbani se study ke thermostat par chalao apply hoga,thermostat,study,turn_on,,unsupported_action
+tsc_v2_cmd_042_4,tsc_v2_sg_042,reordered_v2,"chalao, yeh setting study wale thermostat ke liye hai",thermostat,study,turn_on,,unsupported_action
+tsc_v2_cmd_042_5,tsc_v2_sg_042,spoken_v2,sunain study mein thermostat ko seedha chalao karna hai,thermostat,study,turn_on,,unsupported_action
+tsc_v2_cmd_043_1,tsc_v2_sg_043,direct_v2,meri request hai study mein thermostat band karo,thermostat,study,turn_off,,unsupported_action
+tsc_v2_cmd_043_2,tsc_v2_sg_043,compact_v2,ab study ka thermostat bandkaro,thermostat,study,turn_off,,unsupported_action
+tsc_v2_cmd_043_3,tsc_v2_sg_043,polite_v2,kya meherbani se study ke thermostat par band karo apply hoga,thermostat,study,turn_off,,unsupported_action
+tsc_v2_cmd_043_4,tsc_v2_sg_043,reordered_v2,"band karo, yeh setting study wale thermostat ke liye hai",thermostat,study,turn_off,,unsupported_action
+tsc_v2_cmd_043_5,tsc_v2_sg_043,spoken_v2,sunain study mein thermostat ko seedha band karo karna hai,thermostat,study,turn_off,,unsupported_action
+tsc_v2_cmd_044_1,tsc_v2_sg_044,direct_v2,meri request hai study mein thermostat recording roko,thermostat,study,stop_recording,,unsupported_action
+tsc_v2_cmd_044_2,tsc_v2_sg_044,compact_v2,ab study ka thermostat recordingroko,thermostat,study,stop_recording,,unsupported_action
+tsc_v2_cmd_044_3,tsc_v2_sg_044,polite_v2,kya meherbani se study ke thermostat par recording roko apply hoga,thermostat,study,stop_recording,,unsupported_action
+tsc_v2_cmd_044_4,tsc_v2_sg_044,reordered_v2,"recording roko, yeh setting study wale thermostat ke liye hai",thermostat,study,stop_recording,,unsupported_action
+tsc_v2_cmd_044_5,tsc_v2_sg_044,spoken_v2,sunain study mein thermostat ko seedha recording roko karna hai,thermostat,study,stop_recording,,unsupported_action
+tsc_v2_cmd_045_1,tsc_v2_sg_045,direct_v2,meri request hai study mein thermostat recording shuru karo,thermostat,study,start_recording,,unsupported_action
+tsc_v2_cmd_045_2,tsc_v2_sg_045,compact_v2,ab study ka thermostat recordingshurukaro,thermostat,study,start_recording,,unsupported_action
+tsc_v2_cmd_045_3,tsc_v2_sg_045,polite_v2,kya meherbani se study ke thermostat par recording shuru karo apply hoga,thermostat,study,start_recording,,unsupported_action
+tsc_v2_cmd_045_4,tsc_v2_sg_045,reordered_v2,"recording shuru karo, yeh setting study wale thermostat ke liye hai",thermostat,study,start_recording,,unsupported_action
+tsc_v2_cmd_045_5,tsc_v2_sg_045,spoken_v2,sunain study mein thermostat ko seedha recording shuru karo karna hai,thermostat,study,start_recording,,unsupported_action
+tsc_v2_cmd_046_1,tsc_v2_sg_046,direct_v2,meri request hai study mein thermostat volume 65,thermostat,study,set_volume,65,unsupported_action
+tsc_v2_cmd_046_2,tsc_v2_sg_046,compact_v2,ab study ka thermostat volume65,thermostat,study,set_volume,65,unsupported_action
+tsc_v2_cmd_046_3,tsc_v2_sg_046,polite_v2,kya meherbani se study ke thermostat par volume 65 apply hoga,thermostat,study,set_volume,65,unsupported_action
+tsc_v2_cmd_046_4,tsc_v2_sg_046,reordered_v2,"volume 65, yeh setting study wale thermostat ke liye hai",thermostat,study,set_volume,65,unsupported_action
+tsc_v2_cmd_046_5,tsc_v2_sg_046,spoken_v2,sunain study mein thermostat ko seedha volume 65 karna hai,thermostat,study,set_volume,65,unsupported_action
+tsc_v2_cmd_047_1,tsc_v2_sg_047,direct_v2,meri request hai study mein thermostat speed 65,thermostat,study,set_speed,65,unsupported_action
+tsc_v2_cmd_047_2,tsc_v2_sg_047,compact_v2,ab study ka thermostat speed65,thermostat,study,set_speed,65,unsupported_action
+tsc_v2_cmd_047_3,tsc_v2_sg_047,polite_v2,kya meherbani se study ke thermostat par speed 65 apply hoga,thermostat,study,set_speed,65,unsupported_action
+tsc_v2_cmd_047_4,tsc_v2_sg_047,reordered_v2,"speed 65, yeh setting study wale thermostat ke liye hai",thermostat,study,set_speed,65,unsupported_action
+tsc_v2_cmd_047_5,tsc_v2_sg_047,spoken_v2,sunain study mein thermostat ko seedha speed 65 karna hai,thermostat,study,set_speed,65,unsupported_action
+tsc_v2_cmd_048_1,tsc_v2_sg_048,direct_v2,meri request hai study mein thermostat position 65,thermostat,study,set_position,65,unsupported_action
+tsc_v2_cmd_048_2,tsc_v2_sg_048,compact_v2,ab study ka thermostat position65,thermostat,study,set_position,65,unsupported_action
+tsc_v2_cmd_048_3,tsc_v2_sg_048,polite_v2,kya meherbani se study ke thermostat par position 65 apply hoga,thermostat,study,set_position,65,unsupported_action
+tsc_v2_cmd_048_4,tsc_v2_sg_048,reordered_v2,"position 65, yeh setting study wale thermostat ke liye hai",thermostat,study,set_position,65,unsupported_action
+tsc_v2_cmd_048_5,tsc_v2_sg_048,spoken_v2,sunain study mein thermostat ko seedha position 65 karna hai,thermostat,study,set_position,65,unsupported_action
+tsc_v2_cmd_049_1,tsc_v2_sg_049,direct_v2,meri request hai study mein thermostat mode 65,thermostat,study,set_mode,65,unsupported_action
+tsc_v2_cmd_049_2,tsc_v2_sg_049,compact_v2,ab study ka thermostat mode65,thermostat,study,set_mode,65,unsupported_action
+tsc_v2_cmd_049_3,tsc_v2_sg_049,polite_v2,kya meherbani se study ke thermostat par mode 65 apply hoga,thermostat,study,set_mode,65,unsupported_action
+tsc_v2_cmd_049_4,tsc_v2_sg_049,reordered_v2,"mode 65, yeh setting study wale thermostat ke liye hai",thermostat,study,set_mode,65,unsupported_action
+tsc_v2_cmd_049_5,tsc_v2_sg_049,spoken_v2,sunain study mein thermostat ko seedha mode 65 karna hai,thermostat,study,set_mode,65,unsupported_action
+tsc_v2_cmd_050_1,tsc_v2_sg_050,direct_v2,meri request hai study mein thermostat channel 65,thermostat,study,set_channel,65,unsupported_action
+tsc_v2_cmd_050_2,tsc_v2_sg_050,compact_v2,ab study ka thermostat channel65,thermostat,study,set_channel,65,unsupported_action
+tsc_v2_cmd_050_3,tsc_v2_sg_050,polite_v2,kya meherbani se study ke thermostat par channel 65 apply hoga,thermostat,study,set_channel,65,unsupported_action
+tsc_v2_cmd_050_4,tsc_v2_sg_050,reordered_v2,"channel 65, yeh setting study wale thermostat ke liye hai",thermostat,study,set_channel,65,unsupported_action
+tsc_v2_cmd_050_5,tsc_v2_sg_050,spoken_v2,sunain study mein thermostat ko seedha channel 65 karna hai,thermostat,study,set_channel,65,unsupported_action
+tsc_v2_cmd_051_1,tsc_v2_sg_051,direct_v2,meri request hai study mein thermostat brightness 65,thermostat,study,set_brightness,65,unsupported_action
+tsc_v2_cmd_051_2,tsc_v2_sg_051,compact_v2,ab study ka thermostat brightness65,thermostat,study,set_brightness,65,unsupported_action
+tsc_v2_cmd_051_3,tsc_v2_sg_051,polite_v2,kya meherbani se study ke thermostat par brightness 65 apply hoga,thermostat,study,set_brightness,65,unsupported_action
+tsc_v2_cmd_051_4,tsc_v2_sg_051,reordered_v2,"brightness 65, yeh setting study wale thermostat ke liye hai",thermostat,study,set_brightness,65,unsupported_action
+tsc_v2_cmd_051_5,tsc_v2_sg_051,spoken_v2,sunain study mein thermostat ko seedha brightness 65 karna hai,thermostat,study,set_brightness,65,unsupported_action
+tsc_v2_cmd_052_1,tsc_v2_sg_052,direct_v2,meri request hai study mein thermostat play karo,thermostat,study,play,,unsupported_action
+tsc_v2_cmd_052_2,tsc_v2_sg_052,compact_v2,ab study ka thermostat playkaro,thermostat,study,play,,unsupported_action
+tsc_v2_cmd_052_3,tsc_v2_sg_052,polite_v2,kya meherbani se study ke thermostat par play karo apply hoga,thermostat,study,play,,unsupported_action
+tsc_v2_cmd_052_4,tsc_v2_sg_052,reordered_v2,"play karo, yeh setting study wale thermostat ke liye hai",thermostat,study,play,,unsupported_action
+tsc_v2_cmd_052_5,tsc_v2_sg_052,spoken_v2,sunain study mein thermostat ko seedha play karo karna hai,thermostat,study,play,,unsupported_action
+tsc_v2_cmd_053_1,tsc_v2_sg_053,direct_v2,meri request hai study mein thermostat pause karo,thermostat,study,pause,,unsupported_action
+tsc_v2_cmd_053_2,tsc_v2_sg_053,compact_v2,ab study ka thermostat pausekaro,thermostat,study,pause,,unsupported_action
+tsc_v2_cmd_053_3,tsc_v2_sg_053,polite_v2,kya meherbani se study ke thermostat par pause karo apply hoga,thermostat,study,pause,,unsupported_action
+tsc_v2_cmd_053_4,tsc_v2_sg_053,reordered_v2,"pause karo, yeh setting study wale thermostat ke liye hai",thermostat,study,pause,,unsupported_action
+tsc_v2_cmd_053_5,tsc_v2_sg_053,spoken_v2,sunain study mein thermostat ko seedha pause karo karna hai,thermostat,study,pause,,unsupported_action
+tsc_v2_cmd_054_1,tsc_v2_sg_054,direct_v2,meri request hai study mein thermostat kholo,thermostat,study,open,,unsupported_action
+tsc_v2_cmd_054_2,tsc_v2_sg_054,compact_v2,ab study ka thermostat kholo,thermostat,study,open,,unsupported_action
+tsc_v2_cmd_054_3,tsc_v2_sg_054,polite_v2,kya meherbani se study ke thermostat par kholo apply hoga,thermostat,study,open,,unsupported_action
+tsc_v2_cmd_054_4,tsc_v2_sg_054,reordered_v2,"kholo, yeh setting study wale thermostat ke liye hai",thermostat,study,open,,unsupported_action
+tsc_v2_cmd_054_5,tsc_v2_sg_054,spoken_v2,sunain study mein thermostat ko seedha kholo karna hai,thermostat,study,open,,unsupported_action
+tsc_v2_cmd_055_1,tsc_v2_sg_055,direct_v2,meri request hai study mein thermostat lock karo,thermostat,study,lock,,unsupported_action
+tsc_v2_cmd_055_2,tsc_v2_sg_055,compact_v2,ab study ka thermostat lockkaro,thermostat,study,lock,,unsupported_action
+tsc_v2_cmd_055_3,tsc_v2_sg_055,polite_v2,kya meherbani se study ke thermostat par lock karo apply hoga,thermostat,study,lock,,unsupported_action
+tsc_v2_cmd_055_4,tsc_v2_sg_055,reordered_v2,"lock karo, yeh setting study wale thermostat ke liye hai",thermostat,study,lock,,unsupported_action
+tsc_v2_cmd_055_5,tsc_v2_sg_055,spoken_v2,sunain study mein thermostat ko seedha lock karo karna hai,thermostat,study,lock,,unsupported_action
+tsc_v2_cmd_056_1,tsc_v2_sg_056,direct_v2,meri request hai study mein thermostat band karo,thermostat,study,close,,unsupported_action
+tsc_v2_cmd_056_2,tsc_v2_sg_056,compact_v2,ab study ka thermostat bandkaro,thermostat,study,close,,unsupported_action
+tsc_v2_cmd_056_3,tsc_v2_sg_056,polite_v2,kya meherbani se study ke thermostat par band karo apply hoga,thermostat,study,close,,unsupported_action
+tsc_v2_cmd_056_4,tsc_v2_sg_056,reordered_v2,"band karo, yeh setting study wale thermostat ke liye hai",thermostat,study,close,,unsupported_action
+tsc_v2_cmd_056_5,tsc_v2_sg_056,spoken_v2,sunain study mein thermostat ko seedha band karo karna hai,thermostat,study,close,,unsupported_action
+tsc_v2_cmd_057_1,tsc_v2_sg_057,direct_v2,meri request hai dining room mein television unlock karo,television,dining_room,unlock,,unsupported_action
+tsc_v2_cmd_057_2,tsc_v2_sg_057,compact_v2,ab diningroom ka television unlockkaro,television,dining_room,unlock,,unsupported_action
+tsc_v2_cmd_057_3,tsc_v2_sg_057,polite_v2,kya meherbani se dining room ke television par unlock karo apply hoga,television,dining_room,unlock,,unsupported_action
+tsc_v2_cmd_057_4,tsc_v2_sg_057,reordered_v2,"unlock karo, yeh setting dining room wale television ke liye hai",television,dining_room,unlock,,unsupported_action
+tsc_v2_cmd_057_5,tsc_v2_sg_057,spoken_v2,sunain dining room mein television ko seedha unlock karo karna hai,television,dining_room,unlock,,unsupported_action
+tsc_v2_cmd_058_1,tsc_v2_sg_058,direct_v2,meri request hai dining room mein television recording roko,television,dining_room,stop_recording,,unsupported_action
+tsc_v2_cmd_058_2,tsc_v2_sg_058,compact_v2,ab diningroom ka television recordingroko,television,dining_room,stop_recording,,unsupported_action
+tsc_v2_cmd_058_3,tsc_v2_sg_058,polite_v2,kya meherbani se dining room ke television par recording roko apply hoga,television,dining_room,stop_recording,,unsupported_action
+tsc_v2_cmd_058_4,tsc_v2_sg_058,reordered_v2,"recording roko, yeh setting dining room wale television ke liye hai",television,dining_room,stop_recording,,unsupported_action
+tsc_v2_cmd_058_5,tsc_v2_sg_058,spoken_v2,sunain dining room mein television ko seedha recording roko karna hai,television,dining_room,stop_recording,,unsupported_action
+tsc_v2_cmd_059_1,tsc_v2_sg_059,direct_v2,meri request hai dining room mein television recording shuru karo,television,dining_room,start_recording,,unsupported_action
+tsc_v2_cmd_059_2,tsc_v2_sg_059,compact_v2,ab diningroom ka television recordingshurukaro,television,dining_room,start_recording,,unsupported_action
+tsc_v2_cmd_059_3,tsc_v2_sg_059,polite_v2,kya meherbani se dining room ke television par recording shuru karo apply hoga,television,dining_room,start_recording,,unsupported_action
+tsc_v2_cmd_059_4,tsc_v2_sg_059,reordered_v2,"recording shuru karo, yeh setting dining room wale television ke liye hai",television,dining_room,start_recording,,unsupported_action
+tsc_v2_cmd_059_5,tsc_v2_sg_059,spoken_v2,sunain dining room mein television ko seedha recording shuru karo karna hai,television,dining_room,start_recording,,unsupported_action
+tsc_v2_cmd_060_1,tsc_v2_sg_060,direct_v2,meri request hai dining room mein television temperature 65,television,dining_room,set_temperature,65,unsupported_action
+tsc_v2_cmd_060_2,tsc_v2_sg_060,compact_v2,ab diningroom ka television temperature65,television,dining_room,set_temperature,65,unsupported_action
+tsc_v2_cmd_060_3,tsc_v2_sg_060,polite_v2,kya meherbani se dining room ke television par temperature 65 apply hoga,television,dining_room,set_temperature,65,unsupported_action
+tsc_v2_cmd_060_4,tsc_v2_sg_060,reordered_v2,"temperature 65, yeh setting dining room wale television ke liye hai",television,dining_room,set_temperature,65,unsupported_action
+tsc_v2_cmd_060_5,tsc_v2_sg_060,spoken_v2,sunain dining room mein television ko seedha temperature 65 karna hai,television,dining_room,set_temperature,65,unsupported_action

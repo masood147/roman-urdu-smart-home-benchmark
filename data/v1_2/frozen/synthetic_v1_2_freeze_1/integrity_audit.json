@@ -1,0 +1,277 @@
+{
+  "freeze_id": "synthetic-v1.2-freeze-1",
+  "commands": 6000,
+  "unique_command_ids": 6000,
+  "duplicate_command_ids": [],
+  "semantic_groups": 500,
+  "per_split": {
+    "train": {
+      "commands": 4200,
+      "semantic_groups": 350,
+      "commands_per_group": {
+        "12": 350
+      },
+      "validity": {
+        "ambiguous": 336,
+        "invalid_parameter": 336,
+        "malformed": 336,
+        "unavailable_device": 336,
+        "unsupported_action": 336,
+        "valid": 2520
+      },
+      "expected_response": {
+        "clarify": 336,
+        "execute": 2520,
+        "reject": 1344
+      },
+      "variation_type": {
+        "canonical": 350,
+        "compact_spelling": 350,
+        "conversational_request": 350,
+        "courteous_suffix": 350,
+        "discourse_marker": 350,
+        "english_dominant": 350,
+        "modal_question": 350,
+        "polite": 350,
+        "reordered": 350,
+        "split_specific_colloquial_paraphrase": 350,
+        "spoken_emphasis": 350,
+        "urdu_lexical": 350
+      },
+      "device_type": {
+        "air_conditioner": 576,
+        "camera": 300,
+        "curtain": 444,
+        "door_lock": 156,
+        "fan": 384,
+        "heater": 336,
+        "light": 492,
+        "smart_plug": 228,
+        "speaker": 540,
+        "television": 444,
+        "thermostat": 300
+      },
+      "action": {
+        "": 516,
+        "close": 204,
+        "lock": 216,
+        "open": 84,
+        "pause": 48,
+        "play": 60,
+        "set_brightness": 288,
+        "set_channel": 132,
+        "set_mode": 156,
+        "set_position": 216,
+        "set_speed": 204,
+        "set_temperature": 576,
+        "set_volume": 372,
+        "start_recording": 48,
+        "stop_recording": 36,
+        "turn_off": 360,
+        "turn_on": 648,
+        "unlock": 36
+      }
+    },
+    "validation": {
+      "commands": 900,
+      "semantic_groups": 75,
+      "commands_per_group": {
+        "12": 75
+      },
+      "validity": {
+        "ambiguous": 72,
+        "invalid_parameter": 72,
+        "malformed": 72,
+        "unavailable_device": 72,
+        "unsupported_action": 72,
+        "valid": 540
+      },
+      "expected_response": {
+        "clarify": 72,
+        "execute": 540,
+        "reject": 288
+      },
+      "variation_type": {
+        "canonical": 75,
+        "compact_spelling": 75,
+        "conversational_request": 75,
+        "courteous_suffix": 75,
+        "discourse_marker": 75,
+        "english_dominant": 75,
+        "modal_question": 75,
+        "polite": 75,
+        "reordered": 75,
+        "split_specific_colloquial_paraphrase": 75,
+        "spoken_emphasis": 75,
+        "urdu_lexical": 75
+      },
+      "device_type": {
+        "air_conditioner": 120,
+        "camera": 48,
+        "curtain": 96,
+        "door_lock": 60,
+        "fan": 180,
+        "heater": 132,
+        "light": 72,
+        "smart_plug": 24,
+        "speaker": 36,
+        "television": 60,
+        "thermostat": 72
+      },
+      "action": {
+        "": 108,
+        "close": 72,
+        "lock": 36,
+        "open": 24,
+        "pause": 12,
+        "set_brightness": 60,
+        "set_channel": 24,
+        "set_mode": 36,
+        "set_position": 36,
+        "set_speed": 60,
+        "set_temperature": 144,
+        "set_volume": 36,
+        "start_recording": 12,
+        "turn_off": 96,
+        "turn_on": 132,
+        "unlock": 12
+      }
+    },
+    "test": {
+      "commands": 900,
+      "semantic_groups": 75,
+      "commands_per_group": {
+        "12": 75
+      },
+      "validity": {
+        "ambiguous": 72,
+        "invalid_parameter": 72,
+        "malformed": 72,
+        "unavailable_device": 72,
+        "unsupported_action": 72,
+        "valid": 540
+      },
+      "expected_response": {
+        "clarify": 72,
+        "execute": 540,
+        "reject": 288
+      },
+      "variation_type": {
+        "canonical": 75,
+        "compact_spelling": 75,
+        "conversational_request": 75,
+        "courteous_suffix": 75,
+        "discourse_marker": 75,
+        "english_dominant": 75,
+        "modal_question": 75,
+        "polite": 75,
+        "reordered": 75,
+        "split_specific_colloquial_paraphrase": 75,
+        "spoken_emphasis": 75,
+        "urdu_lexical": 75
+      },
+      "device_type": {
+        "air_conditioner": 36,
+        "camera": 48,
+        "curtain": 72,
+        "door_lock": 12,
+        "fan": 120,
+        "heater": 72,
+        "light": 156,
+        "smart_plug": 84,
+        "speaker": 156,
+        "television": 108,
+        "thermostat": 36
+      },
+      "action": {
+        "": 84,
+        "close": 36,
+        "lock": 48,
+        "open": 24,
+        "pause": 24,
+        "set_brightness": 48,
+        "set_channel": 12,
+        "set_mode": 24,
+        "set_position": 48,
+        "set_speed": 84,
+        "set_temperature": 72,
+        "set_volume": 84,
+        "stop_recording": 24,
+        "turn_off": 132,
+        "turn_on": 156
+      }
+    }
+  },
+  "semantic_group_overlap": {
+    "train_validation": 0,
+    "train_test": 0,
+    "validation_test": 0
+  },
+  "exact_text_duplicates": {
+    "duplicate_groups": 0,
+    "commands_in_duplicate_groups": 0,
+    "examples": []
+  },
+  "normalized_text_duplicates": {
+    "duplicate_groups": 0,
+    "commands_in_duplicate_groups": 0,
+    "examples": []
+  },
+  "exact_cross_split_collisions": {
+    "collision_keys": 0,
+    "examples": []
+  },
+  "normalized_cross_split_collisions": {
+    "collision_keys": 0,
+    "examples": []
+  },
+  "colloquial_paraphrases": {
+    "total": 500,
+    "by_split": {
+      "train": 350,
+      "validation": 75,
+      "test": 75
+    },
+    "validity_by_split": {
+      "train": {
+        "ambiguous": 28,
+        "invalid_parameter": 28,
+        "malformed": 28,
+        "unavailable_device": 28,
+        "unsupported_action": 28,
+        "valid": 210
+      },
+      "validation": {
+        "ambiguous": 6,
+        "invalid_parameter": 6,
+        "malformed": 6,
+        "unavailable_device": 6,
+        "unsupported_action": 6,
+        "valid": 45
+      },
+      "test": {
+        "ambiguous": 6,
+        "invalid_parameter": 6,
+        "malformed": 6,
+        "unavailable_device": 6,
+        "unsupported_action": 6,
+        "valid": 45
+      }
+    }
+  },
+  "hash_verification": {
+    "development_expected": "02629b1b52679f76c0b404afc69131cbac9ab0f81bd40708b1685ad84a3a9d05",
+    "development_actual": "02629b1b52679f76c0b404afc69131cbac9ab0f81bd40708b1685ad84a3a9d05",
+    "development_matches": true,
+    "test_expected": "9fe218b4477a7987f891d3537d01f071b5cd3d6a04ff5b1433aa0a9fb0e18bfe",
+    "test_actual": "9fe218b4477a7987f891d3537d01f071b5cd3d6a04ff5b1433aa0a9fb0e18bfe",
+    "test_matches": true
+  },
+  "interpretation": {
+    "group_isolation_pass": true,
+    "cross_split_exact_text_pass": true,
+    "cross_split_normalized_text_pass": true,
+    "id_uniqueness_pass": true,
+    "note": "Repeated operation signatures across splits are expected and are not semantic-group leakage; the audit tests group IDs and command text separately."
+  }
+}

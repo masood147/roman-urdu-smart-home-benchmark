@@ -1,0 +1,16 @@
+{
+  "config_version": "0.4.0-active-locked",
+  "random_seed": 2026,
+  "dataset_version": "pilot-0.4.0-candidate",
+  "dataset_path": "data/versions/pilot_commands_v0_4_candidate.csv",
+  "home_config_path": "config/versions/virtual_home_v0_2_candidate.json",
+  "conditions_planned": ["C1_raw", "C2_normalized", "C3_normalized_validated"],
+  "development_splits": ["train", "validation"],
+  "held_out_split": "test",
+  "test_locked": true,
+  "normalization_rule_version": "pilot-0.2-train-v1",
+  "runner_version": "0.1.0",
+  "freeze_id": "pilot-v0.4.0-candidate-freeze-1",
+  "activation_id": "pilot-v0.4.0-activation-1",
+  "status": "active_for_controlled_pilot_test_locked"
+}

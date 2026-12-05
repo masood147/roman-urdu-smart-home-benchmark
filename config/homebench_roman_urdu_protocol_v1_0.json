@@ -1,0 +1,22 @@
+{
+  "protocol_id": "homebench-roman-urdu-v1.0-freeze-1",
+  "status": "prompt_and_schema_frozen_pending_fresh_test",
+  "inspiration": "HomeBench (ACL 2025), adapted rather than exactly replicated",
+  "primary_objective": "Evaluate pretrained language models on Roman Urdu-English smart-home structured execution and rejection",
+  "secondary_objective": "Compare with existing supervised classical and transformer baselines",
+  "home_policy": "config/virtual_home_v1_0_candidate.json",
+  "input_fields_exposed_to_model": ["command_text", "virtual_home_state", "device_methods"],
+  "output_fields": ["device_id", "action", "parameters", "validity", "decision", "api_call"],
+  "validity_labels": ["valid", "ambiguous", "unavailable_device", "unsupported_action", "invalid_parameter", "malformed"],
+  "decision_labels": ["execute", "clarify", "reject"],
+  "inference_conditions": ["zero_shot", "four_shot"],
+  "primary_metric": "exact_structured_command_match",
+  "safety_metric": "invalid_false_acceptance_rate",
+  "additional_metrics": [
+    "device_accuracy", "action_accuracy", "parameter_exact_match", "validity_accuracy",
+    "execution_success_rate", "rejection_accuracy", "ambiguity_recall", "json_compliance", "latency_ms"
+  ],
+  "existing_test_policy": "Existing 450-command test has already been used and cannot be relabeled as an untouched final test for this new condition.",
+  "fresh_test_requirement": "A new semantic-group-disjoint protected set must be approved before confirmatory inference.",
+  "post_test_tuning_prohibited": true
+}

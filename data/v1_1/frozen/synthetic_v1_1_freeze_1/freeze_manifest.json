@@ -1,0 +1,33 @@
+{
+  "freeze_id": "synthetic-v1.1-freeze-1",
+  "status": "frozen_development_not_authorized",
+  "source_claim": "researcher-authored controlled synthetic benchmark",
+  "candidate_csv_sha256": "937b48f1bc561ae68383c48f436dd7603316431f6cc08636f3f40c30233ece67",
+  "candidate_manifest_sha256": "11712a800f9c3393b82edc8ad3732db465b7acfa645a76351587b5a774ce33f9",
+  "hashed_inputs": {
+    "scripts\\build_v1_1_synthetic_dataset.py": "3df0f942ce02049be45090e37636b407571fec3d033250a40b41b4a2a98e5d9e",
+    "data\\v1_0\\scenario_bank_500_candidate.csv": "c7596db363b6ed2489473e09521b8504845e2bda89ecf973283bffd9d6251585",
+    "data\\v1_0\\collection_allocation_draft.json": "0fa6974457b096d6d22c8aba30f3c434956bb66b61566ef111718ee7cde1fb1e",
+    "data\\v1_0\\collection_schema.json": "9978c5bde9dff3a06b01ce930e4ff23cde7090ad296d8c06ce3582171d9119ad"
+  },
+  "development": {
+    "file": "development_commands.csv",
+    "sha256": "7ec01d0f0e7025f025aae3775fdb9cb45a7a230157f4893c9552a1f2c2262562",
+    "commands": 4675,
+    "groups": 425,
+    "split_counts": {
+      "train": 3850,
+      "validation": 825
+    }
+  },
+  "held_out_test": {
+    "file": "held_out_test_commands.csv",
+    "sha256": "bf501a5f399fe5b6c80a8c70b88ee91b5de295c0ed58a7ee21bba7559a174c3f",
+    "commands": 825,
+    "groups": 75,
+    "locked": true,
+    "single_final_run_authorized": false
+  },
+  "model_training_authorized": false,
+  "post_test_tuning_prohibited": true
+}

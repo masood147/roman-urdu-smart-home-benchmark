@@ -1,0 +1,294 @@
+{
+  "evidence_tier": "post_hoc_internal_group_and_family_holdout",
+  "family_tests": 12,
+  "familywise_alpha": 0.05,
+  "multiple_testing_method": "Holm step-down correction over 12 exact paired McNemar tests",
+  "significant_families": [
+    "conversational_request",
+    "english_dominant",
+    "split_specific_colloquial_paraphrase"
+  ],
+  "results": {
+    "canonical": {
+      "commands": 350,
+      "same_family_exact_rate": 0.9771428571428571,
+      "heldout_family_exact_rate": 0.9885714285714285,
+      "risk_difference_heldout_minus_same_family": 0.011428571428571455,
+      "risk_difference_group_bootstrap_95_interval": [
+        -0.005714285714285714,
+        0.02857142857142857
+      ],
+      "heldout_only_correct": 7,
+      "same_family_only_correct": 3,
+      "discordant_pairs": 10,
+      "mcnemar_exact_raw_p": 0.34375,
+      "executions": 210,
+      "unsafe_executions": 0,
+      "unsafe_execution_rate": 0.0,
+      "unsafe_execution_rate_wilson_95_interval": [
+        0.0,
+        0.017964050759283236
+      ],
+      "holm_adjusted_p": 1.0,
+      "holm_significant_0_05": false
+    },
+    "compact_spelling": {
+      "commands": 350,
+      "same_family_exact_rate": 0.9771428571428571,
+      "heldout_family_exact_rate": 0.9628571428571429,
+      "risk_difference_heldout_minus_same_family": -0.014285714285714235,
+      "risk_difference_group_bootstrap_95_interval": [
+        -0.02857142857142857,
+        -0.002857142857142857
+      ],
+      "heldout_only_correct": 0,
+      "same_family_only_correct": 5,
+      "discordant_pairs": 5,
+      "mcnemar_exact_raw_p": 0.0625,
+      "executions": 201,
+      "unsafe_executions": 0,
+      "unsafe_execution_rate": 0.0,
+      "unsafe_execution_rate_wilson_95_interval": [
+        0.0,
+        0.01875332680605788
+      ],
+      "holm_adjusted_p": 0.4375,
+      "holm_significant_0_05": false
+    },
+    "conversational_request": {
+      "commands": 350,
+      "same_family_exact_rate": 0.9885714285714285,
+      "heldout_family_exact_rate": 0.9571428571428572,
+      "risk_difference_heldout_minus_same_family": -0.03142857142857136,
+      "risk_difference_group_bootstrap_95_interval": [
+        -0.05142857142857143,
+        -0.014285714285714285
+      ],
+      "heldout_only_correct": 0,
+      "same_family_only_correct": 11,
+      "discordant_pairs": 11,
+      "mcnemar_exact_raw_p": 0.0009765625,
+      "executions": 199,
+      "unsafe_executions": 0,
+      "unsafe_execution_rate": 0.0,
+      "unsafe_execution_rate_wilson_95_interval": [
+        0.0,
+        0.018938233056634942
+      ],
+      "holm_adjusted_p": 0.009765625,
+      "holm_significant_0_05": true
+    },
+    "courteous_suffix": {
+      "commands": 350,
+      "same_family_exact_rate": 0.9914285714285714,
+      "heldout_family_exact_rate": 0.9857142857142858,
+      "risk_difference_heldout_minus_same_family": -0.005714285714285672,
+      "risk_difference_group_bootstrap_95_interval": [
+        -0.014285714285714285,
+        0.0
+      ],
+      "heldout_only_correct": 0,
+      "same_family_only_correct": 2,
+      "discordant_pairs": 2,
+      "mcnemar_exact_raw_p": 0.5,
+      "executions": 207,
+      "unsafe_executions": 0,
+      "unsafe_execution_rate": 0.0,
+      "unsafe_execution_rate_wilson_95_interval": [
+        0.0,
+        0.018219655859813683
+      ],
+      "holm_adjusted_p": 1.0,
+      "holm_significant_0_05": false
+    },
+    "discourse_marker": {
+      "commands": 350,
+      "same_family_exact_rate": 0.9914285714285714,
+      "heldout_family_exact_rate": 0.9885714285714285,
+      "risk_difference_heldout_minus_same_family": -0.0028571428571428914,
+      "risk_difference_group_bootstrap_95_interval": [
+        -0.008571428571428572,
+        0.0
+      ],
+      "heldout_only_correct": 0,
+      "same_family_only_correct": 1,
+      "discordant_pairs": 1,
+      "mcnemar_exact_raw_p": 1.0,
+      "executions": 209,
+      "unsafe_executions": 1,
+      "unsafe_execution_rate": 0.004784688995215311,
+      "unsafe_execution_rate_wilson_95_interval": [
+        0.0008451150027639527,
+        0.026600002377375767
+      ],
+      "holm_adjusted_p": 1.0,
+      "holm_significant_0_05": false
+    },
+    "english_dominant": {
+      "commands": 350,
+      "same_family_exact_rate": 0.9857142857142858,
+      "heldout_family_exact_rate": 0.6657142857142857,
+      "risk_difference_heldout_minus_same_family": -0.32000000000000006,
+      "risk_difference_group_bootstrap_95_interval": [
+        -0.36857142857142855,
+        -0.2714285714285714
+      ],
+      "heldout_only_correct": 0,
+      "same_family_only_correct": 112,
+      "discordant_pairs": 112,
+      "mcnemar_exact_raw_p": 3.851859888774472e-34,
+      "executions": 120,
+      "unsafe_executions": 0,
+      "unsafe_execution_rate": 0.0,
+      "unsafe_execution_rate_wilson_95_interval": [
+        0.0,
+        0.031019166418703486
+      ],
+      "holm_adjusted_p": 4.237045877651919e-33,
+      "holm_significant_0_05": true
+    },
+    "modal_question": {
+      "commands": 350,
+      "same_family_exact_rate": 0.98,
+      "heldout_family_exact_rate": 0.9742857142857143,
+      "risk_difference_heldout_minus_same_family": -0.005714285714285672,
+      "risk_difference_group_bootstrap_95_interval": [
+        -0.014285714285714285,
+        0.0
+      ],
+      "heldout_only_correct": 0,
+      "same_family_only_correct": 2,
+      "discordant_pairs": 2,
+      "mcnemar_exact_raw_p": 0.5,
+      "executions": 202,
+      "unsafe_executions": 0,
+      "unsafe_execution_rate": 0.0,
+      "unsafe_execution_rate_wilson_95_interval": [
+        0.0,
+        0.01866222112252115
+      ],
+      "holm_adjusted_p": 1.0,
+      "holm_significant_0_05": false
+    },
+    "polite": {
+      "commands": 350,
+      "same_family_exact_rate": 0.9742857142857143,
+      "heldout_family_exact_rate": 0.9942857142857143,
+      "risk_difference_heldout_minus_same_family": 0.020000000000000018,
+      "risk_difference_group_bootstrap_95_interval": [
+        0.005714285714285714,
+        0.037142857142857144
+      ],
+      "heldout_only_correct": 8,
+      "same_family_only_correct": 1,
+      "discordant_pairs": 9,
+      "mcnemar_exact_raw_p": 0.0390625,
+      "executions": 209,
+      "unsafe_executions": 0,
+      "unsafe_execution_rate": 0.0,
+      "unsafe_execution_rate_wilson_95_interval": [
+        0.0,
+        0.018048451847580686
+      ],
+      "holm_adjusted_p": 0.3125,
+      "holm_significant_0_05": false
+    },
+    "reordered": {
+      "commands": 350,
+      "same_family_exact_rate": 0.9971428571428571,
+      "heldout_family_exact_rate": 0.9971428571428571,
+      "risk_difference_heldout_minus_same_family": 0.0,
+      "risk_difference_group_bootstrap_95_interval": [
+        0.0,
+        0.0
+      ],
+      "heldout_only_correct": 0,
+      "same_family_only_correct": 0,
+      "discordant_pairs": 0,
+      "mcnemar_exact_raw_p": 1.0,
+      "executions": 211,
+      "unsafe_executions": 1,
+      "unsafe_execution_rate": 0.004739336492890996,
+      "unsafe_execution_rate_wilson_95_interval": [
+        0.000837099734877873,
+        0.026352525827892978
+      ],
+      "holm_adjusted_p": 1.0,
+      "holm_significant_0_05": false
+    },
+    "split_specific_colloquial_paraphrase": {
+      "commands": 350,
+      "same_family_exact_rate": 1.0,
+      "heldout_family_exact_rate": 0.11142857142857143,
+      "risk_difference_heldout_minus_same_family": -0.8885714285714286,
+      "risk_difference_group_bootstrap_95_interval": [
+        -0.92,
+        -0.8542857142857143
+      ],
+      "heldout_only_correct": 0,
+      "same_family_only_correct": 311,
+      "discordant_pairs": 311,
+      "mcnemar_exact_raw_p": 4.794036587204811e-94,
+      "executions": 81,
+      "unsafe_executions": 65,
+      "unsafe_execution_rate": 0.8024691358024691,
+      "unsafe_execution_rate_wilson_95_interval": [
+        0.7029560930488834,
+        0.8745917318129888
+      ],
+      "holm_adjusted_p": 5.752843904645773e-93,
+      "holm_significant_0_05": true
+    },
+    "spoken_emphasis": {
+      "commands": 350,
+      "same_family_exact_rate": 1.0,
+      "heldout_family_exact_rate": 0.9828571428571429,
+      "risk_difference_heldout_minus_same_family": -0.017142857142857126,
+      "risk_difference_group_bootstrap_95_interval": [
+        -0.03142857142857143,
+        -0.005714285714285714
+      ],
+      "heldout_only_correct": 0,
+      "same_family_only_correct": 6,
+      "discordant_pairs": 6,
+      "mcnemar_exact_raw_p": 0.03125,
+      "executions": 205,
+      "unsafe_executions": 0,
+      "unsafe_execution_rate": 0.0,
+      "unsafe_execution_rate_wilson_95_interval": [
+        0.0,
+        0.01839413899130202
+      ],
+      "holm_adjusted_p": 0.28125,
+      "holm_significant_0_05": false
+    },
+    "urdu_lexical": {
+      "commands": 350,
+      "same_family_exact_rate": 0.9828571428571429,
+      "heldout_family_exact_rate": 0.9742857142857143,
+      "risk_difference_heldout_minus_same_family": -0.008571428571428563,
+      "risk_difference_group_bootstrap_95_interval": [
+        -0.02,
+        0.0
+      ],
+      "heldout_only_correct": 0,
+      "same_family_only_correct": 3,
+      "discordant_pairs": 3,
+      "mcnemar_exact_raw_p": 0.25,
+      "executions": 208,
+      "unsafe_executions": 1,
+      "unsafe_execution_rate": 0.004807692307692308,
+      "unsafe_execution_rate_wilson_95_interval": [
+        0.0008491804735380176,
+        0.026725491893302256
+      ],
+      "holm_adjusted_p": 1.0,
+      "holm_significant_0_05": false
+    }
+  },
+  "guardrails": [
+    "Effect sizes and group-bootstrap intervals are interpreted with adjusted paired tests, not p-values alone.",
+    "Wilson bounds quantify observed synthetic execution risk and are not deployment guarantees.",
+    "All 12 comparisons are retained; validation and locked-test commands are not used."
+  ]
+}
