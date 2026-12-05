@@ -125,8 +125,15 @@ def main() -> None:
     metadata = {
         "target_journal": "IEEE Access",
         "manuscript_type": "Research Article",
-        "title": "Safety-Aware Roman Urdu–English Smart-Home Command Understanding with Group-Isolated and Human Evaluation",
+        "title": "Safety-Aware Roman Urdu-English Smart-Home Command Understanding with Group-Isolated and Human Evaluation",
         "authors_in_order": ["Muhammad Masood", "Hafiz Wasif Ali", "Hassan Ahmad Bin Hyderi"],
+        "author_emails": {
+            "Muhammad Masood": "masood.da01@gmail.com",
+            "Hafiz Wasif Ali": "wasif.alieu@gmail.com",
+            "Hassan Ahmad Bin Hyderi": "hassanbinhyderi9211@gmail.com",
+        },
+        "corresponding_author": "Muhammad Masood",
+        "corresponding_author_email": "masood.da01@gmail.com",
         "affiliation": "Department of Data Science, University of Engineering and Technology, Lahore, Pakistan",
         "keywords": ["Code-mixed language", "Internet of Things", "Natural language understanding", "Roman Urdu", "Safety validation", "Smart home", "Support vector machine", "Tool use"],
         "pages": 16,
@@ -147,8 +154,8 @@ graphical abstract if the portal requests or permits it. `Cover_Letter.docx` con
 the editor cover letter.
 
 The publisher-owned date, volume, and DOI placeholders in the IEEE template are
-intentionally retained. The bundle contains no claimed corresponding-author email,
-funding declaration, competing-interest declaration, or individual CRediT assignment.
+intentionally retained. Muhammad Masood is the corresponding author, and the supplied
+e-mail addresses for all three authors are included in the manuscript and metadata.
 """
     (OUT / "README.md").write_text(readme, encoding="utf-8")
     entries = []

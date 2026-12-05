@@ -5,10 +5,13 @@ type: software
 authors:
   - family-names: "Masood"
     given-names: "Muhammad"
+    email: "masood.da01@gmail.com"
   - family-names: "Ali"
     given-names: "Hafiz Wasif"
+    email: "wasif.alieu@gmail.com"
   - family-names: "Bin Hyderi"
     given-names: "Hassan Ahmad"
+    email: "hassanbinhyderi9211@gmail.com"
 version: "1.2"
 date-released: "2026-12-01"
 repository-code: "https://github.com/masood147/roman-urdu-smart-home-benchmark"

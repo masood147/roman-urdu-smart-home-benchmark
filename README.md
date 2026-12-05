@@ -81,3 +81,5 @@ Please use the metadata in [`CITATION.cff`](CITATION.cff). A versioned archival 
 
 Department of Data Science, University of Engineering and Technology, Lahore, Pakistan.
 
+Correspondence: Muhammad Masood, `masood.da01@gmail.com`. Co-author contacts: Hafiz Wasif Ali, `wasif.alieu@gmail.com`; Hassan Ahmad Bin Hyderi, `hassanbinhyderi9211@gmail.com`.
+
