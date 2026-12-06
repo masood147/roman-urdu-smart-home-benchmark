@@ -138,7 +138,7 @@ def main() -> None:
         "keywords": ["Code-mixed language", "Internet of Things", "Natural language understanding", "Roman Urdu", "Safety validation", "Smart home", "Support vector machine", "Tool use"],
         "pages": 16,
         "figures": 7,
-        "tables": 12,
+        "tables": 13,
         "references": 30,
         "supplementary_artifact": "Confidential review artifact with controlled synthetic commands, documentation, configurations, scripts, principal saved outputs, and SHA-256 manifest",
         "claim_boundary": "Participant-authored sampled external performance only; no population-wide or physical-deployment safety claim",
